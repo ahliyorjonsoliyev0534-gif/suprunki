@@ -30,7 +30,7 @@ const useBeat = (bpm: number) => {
 const Title: React.FC<{ text: string; top: number; color?: string; size?: number }> = ({ text, top, color = "#FFE600", size }) => {
   const frame = useCurrentFrame();
   const { fps, width } = useVideoConfig();
-  const pop = spring({ frame, fps, config: { damping: 9 } });
+  const pop = 0.55 + 0.45 * spring({ frame, fps, config: { damping: 9 } });
   return (
     <div
       style={{
@@ -60,14 +60,30 @@ const Party: React.FC<CrewProps> = ({ featured, members, bpm, seed }) => {
   const cols = 5;
   const rows = 3;
   const cell = width / cols;
-  const gridTop = height * 0.42;
+  const gridTop = height * 0.43;
   const cellH = (height * 0.54) / rows;
   const charSize = cell * 0.86;
 
   return (
     <AbsoluteFill>
       <Background seed={seed} />
-      <Title text="COLOR PARTY!" top={height * 0.035} />
+      {/* HOOK: birinchi soniyadan savol + progress, oxirida "LAST ONE" taranglik */}
+      {(() => {
+        const turned = Math.max(0, Math.min(15, Math.floor(frame / beatLen + 0.5)));
+        const lastOne = turned === 14;
+        const done = turned >= 15;
+        return (
+          <>
+            <Title text={done ? `ALL ${star.name.toUpperCase()}!` : lastOne ? "LAST ONE..." : `ALL 15 → ${star.name.toUpperCase()}?`} top={height * 0.03} size={width * 0.088} color={lastOne ? "#FF4D6D" : "#FFE600"} />
+            <div style={{ position: "absolute", top: height * 0.345, left: width * 0.12, width: width * 0.76, height: height * 0.022, borderRadius: 999, background: "rgba(0,0,0,0.45)", border: "4px solid black", overflow: "hidden" }}>
+              <div style={{ width: `${(turned / 15) * 100}%`, height: "100%", background: star.color }} />
+            </div>
+            <div style={{ position: "absolute", top: height * 0.372, width: "100%", textAlign: "center", fontFamily: TITLE_FONT, fontSize: width * 0.05, color: "white", WebkitTextStroke: `${width * 0.004}px black`, paintOrder: "stroke fill" }}>
+              {turned}/15
+            </div>
+          </>
+        );
+      })()}
       <div style={{ position: "absolute", top: height * 0.13, width: "100%", display: "flex", justifyContent: "center" }}>
         <div style={{ transform: `translateY(${-bump * 30}px) scale(${1 + bump * 0.05}, ${1 - bump * 0.05})`, transformOrigin: "50% 100%" }}>
           <CrewSvg member={star} size={width * 0.3} mouthOpen={bump} blink={frame % 90 < 3 ? 1 : 0} />
@@ -75,7 +91,7 @@ const Party: React.FC<CrewProps> = ({ featured, members, bpm, seed }) => {
       </div>
       {new Array(cols * rows).fill(0).map((_, i) => {
         const flipBeat = i + 1;
-        const flipStart = flipBeat * beatLen;
+        const flipStart = (flipBeat - 0.6) * beatLen;
         const t = (frame - flipStart) / 6; // 6 kadrda aylanadi
         const flipped = t >= 0.5;
         const scaleX = t >= 0 && t <= 1 ? Math.abs(Math.cos(t * Math.PI)) : 1;
@@ -1273,7 +1289,7 @@ const sfxEvents = (style: CrewProps["style"]): SfxEvent[] => {
     case "party":
       add("whoosh", 0, 0.35);
       // 15 ta qahramon birin-ketin rang almashtiradi: ohangi ko'tariluvchi "pop"lar
-      for (let i = 1; i <= 15; i++) add(`pop${(i - 1) % 11}`, i, 0.75);
+      for (let i = 1; i <= 15; i++) add(`pop${(i - 1) % 11}`, i - 0.5, 0.75);
       add("magic", 15.5, 0.4);
       add("cheer", 16, 0.45);
       break;
