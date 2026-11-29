@@ -18,7 +18,9 @@
       "tiko",
       "pluma",
       "grimm",
-      "bongo"
+      "bongo",
+      "coree",
+      "zappi"
     ],
     "party_pending": [],
     "pick_trios": [
@@ -272,6 +274,27 @@
         "title": "What If 15 Friends Became Barky? 🎵",
         "style": "party",
         "featured": "barky"
+      },
+      {
+        "id": "bbD4wKKjblU",
+        "publishAt": "2026-11-29T15:00:00Z",
+        "title": "New Character: Nova! Guess in 3 Seconds 😱",
+        "style": "hero",
+        "featured": "nova"
+      },
+      {
+        "id": "enbY3qLj5wI",
+        "publishAt": "2026-11-30T13:00:00Z",
+        "title": "15 Friends Turn Into Coree! 🎨",
+        "style": "party",
+        "featured": "coree"
+      },
+      {
+        "id": "gAwb0RocV8k",
+        "publishAt": "2026-11-30T15:00:00Z",
+        "title": "15 Friends Turn Into Zappi! 🎨",
+        "style": "party",
+        "featured": "zappi"
       }
     ],
     "pick_pending": [],
@@ -290,33 +313,6 @@
     "schedule": "har kuni 2 ta Short: 13:00Z (Toshkent 18:00) va 15:00Z (20:00)",
     "ready_videos": [
       {
-        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_coree.mp4",
-        "style": "party",
-        "featured": "coree",
-        "title": "15 Friends Turn Into Coree! 🎨",
-        "slot": "2026-11-29T13:00:00Z",
-        "approved": true,
-        "approvedOn": "2026-11-29"
-      },
-      {
-        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hero_nova.mp4",
-        "style": "hero",
-        "featured": "nova",
-        "title": "New Character: Nova! Guess in 3 Seconds 😱",
-        "slot": "2026-11-29T15:00:00Z",
-        "approved": true,
-        "approvedOn": "2026-11-29"
-      },
-      {
-        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_zappi.mp4",
-        "style": "party",
-        "featured": "zappi",
-        "title": "15 Friends Turn Into Zappi! 🎨",
-        "slot": "2026-11-30T13:00:00Z",
-        "approved": true,
-        "approvedOn": "2026-11-29"
-      },
-      {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/game_1.mp4",
         "style": "game",
         "members": [
@@ -329,13 +325,14 @@
           "bloop"
         ],
         "title": "7 Sounds, 1 Beat! Make the Mix 🎶",
-        "slot": "2026-11-30T15:00:00Z",
+        "slot": "2026-12-01T15:00:00Z",
         "approved": true,
         "approvedOn": "2026-11-29"
       }
     ],
     "hero_featured": [
-      "pluma"
+      "pluma",
+      "nova"
     ],
     "schedule_note": "2026-11-25: foydalanuvchi faqat belgilangan jadvalni xohlaydi (levels/survive/story formatlari jadvalga qo'shilmaydi).",
     "title_rule": "2026-11-26: foydalanuvchi sarlavhaga raqam qo'shishni tasdiqladi (masalan '15 Friends Turn Into <Name>!', 'Find the Odd <Name> in 3 Seconds!')."
