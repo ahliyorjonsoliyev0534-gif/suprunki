@@ -295,6 +295,12 @@
         "title": "15 Friends Turn Into Zappi! 🎨",
         "style": "party",
         "featured": "zappi"
+      },
+      {
+        "id": "CTXpt3lvhc8",
+        "publishAt": "2026-12-02T15:00:00Z",
+        "title": "7 Sounds, 1 Beat! Make the Mix 🎶",
+        "style": "game"
       }
     ],
     "pick_pending": [],
@@ -313,21 +319,12 @@
     "schedule": "har kuni 2 ta Short: 13:00Z (Toshkent 18:00) va 15:00Z (20:00)",
     "ready_videos": [
       {
-        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/game_1.mp4",
-        "style": "game",
-        "members": [
-          "tiko",
-          "leafy",
-          "grimm",
-          "bongo",
-          "rexo",
-          "moxi",
-          "bloop"
-        ],
-        "title": "7 Sounds, 1 Beat! Make the Mix 🎶",
-        "slot": "2026-12-01T15:00:00Z",
-        "approved": true,
-        "approvedOn": "2026-11-29"
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_moxi.mp4",
+        "style": "party",
+        "featured": "moxi",
+        "title": "15 Friends Turn Into Moxi! 🎨",
+        "slot": "2026-12-02T13:00:00Z",
+        "approved": false
       }
     ],
     "hero_featured": [
@@ -335,7 +332,18 @@
       "nova"
     ],
     "schedule_note": "2026-11-25: foydalanuvchi faqat belgilangan jadvalni xohlaydi (levels/survive/story formatlari jadvalga qo'shilmaydi).",
-    "title_rule": "2026-11-26: foydalanuvchi sarlavhaga raqam qo'shishni tasdiqladi (masalan '15 Friends Turn Into <Name>!', 'Find the Odd <Name> in 3 Seconds!')."
+    "title_rule": "2026-11-26: foydalanuvchi sarlavhaga raqam qo'shishni tasdiqladi (masalan '15 Friends Turn Into <Name>!', 'Find the Odd <Name> in 3 Seconds!').",
+    "game_members": [
+      [
+        "tiko",
+        "leafy",
+        "grimm",
+        "bongo",
+        "rexo",
+        "moxi",
+        "bloop"
+      ]
+    ]
   },
   "hopnova": {
     "channelId": "UCvmMDLhG63Qia9mKUs5-6XA",
@@ -514,6 +522,11 @@
         "id": "HZ7fgq2S4Ow",
         "title": "🟣 Purple vs 🧡 Orange | Grimm or Bloop? Who Wins? #shorts",
         "publishAt": "2026-11-27T16:00:00Z"
+      },
+      {
+        "id": "4cgTFBQx4ZM",
+        "publishAt": "2026-12-05T16:00:00Z",
+        "title": "🔴 Red vs 🩵 Mint vs 💙 Blue vs 💗 Pink | Neon Hop Race #10 – Who Wins?"
       }
     ],
     "short_pairs": [
@@ -574,16 +587,7 @@
         "bloop"
       ]
     ],
-    "ready_videos": [
-      {
-        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hop_race10.mp4",
-        "thumbnail": "thumbnails/hopnova-race-10.jpg",
-        "title": "🔴 Red vs 🩵 Mint vs 💙 Blue vs 💗 Pink | Neon Hop Race #10 – Who Wins?",
-        "slot": "2026-12-01T16:00:00Z",
-        "approved": true,
-        "approvedOn": "2026-11-29"
-      }
-    ],
+    "ready_videos": [],
     "thumbnails_set": [
       "PALdKmbHI2o"
     ],
