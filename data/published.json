@@ -301,6 +301,13 @@
         "publishAt": "2026-12-02T15:00:00Z",
         "title": "7 Sounds, 1 Beat! Make the Mix 🎶",
         "style": "game"
+      },
+      {
+        "id": "yc1EJwMfNL8",
+        "publishAt": "2026-12-05T13:00:00Z",
+        "title": "15 Friends Turn Into Moxi! 🎨",
+        "style": "party",
+        "featured": "moxi"
       }
     ],
     "pick_pending": [],
@@ -319,11 +326,19 @@
     "schedule": "har kuni 2 ta Short: 13:00Z (Toshkent 18:00) va 15:00Z (20:00)",
     "ready_videos": [
       {
-        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_moxi.mp4",
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hero_grimm.mp4",
+        "style": "hero",
+        "featured": "grimm",
+        "title": "New Character: Grimm! Guess in 3 Seconds 😱",
+        "slot": "2026-12-05T15:00:00Z",
+        "approved": false
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_leafy.mp4",
         "style": "party",
-        "featured": "moxi",
-        "title": "15 Friends Turn Into Moxi! 🎨",
-        "slot": "2026-12-02T13:00:00Z",
+        "featured": "leafy",
+        "title": "15 Friends Turn Into Leafy! 🎨",
+        "slot": "2026-12-06T13:00:00Z",
         "approved": false
       }
     ],
@@ -614,5 +629,6 @@
     "0lrQx6QHs-0",
     "qmbeDkxfZW4"
   ],
-  "hidden_note": "2026-11-28: 18 ta qayta yuklangan video private qilindi (qaytarish mumkin: Studio > Visibility > Public)."
+  "hidden_note": "2026-11-28: 18 ta qayta yuklangan video private qilindi (qaytarish mumkin: Studio > Visibility > Public).",
+  "outage_note": "2026-12-02..12-04: server ishlamadi, kundalik vazifalar bajarilmadi."
 }
