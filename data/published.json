@@ -338,7 +338,16 @@
       "zappi"
     ],
     "schedule": "har kuni 2 ta Short: 13:00Z (Toshkent 18:00) va 15:00Z (20:00)",
-    "ready_videos": [],
+    "ready_videos": [
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_bloop.mp4",
+        "style": "party",
+        "featured": "bloop",
+        "title": "15 Friends Turn Into Bloop! 🎨",
+        "slot": "2026-12-07T13:00:00Z",
+        "approved": false
+      }
+    ],
     "hero_featured": [
       "pluma",
       "nova",
