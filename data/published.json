@@ -329,6 +329,13 @@
         "title": "15 Friends Turn Into Bloop! 🎨",
         "style": "party",
         "featured": "bloop"
+      },
+      {
+        "id": "IUpf3VQg5g4",
+        "publishAt": "2026-12-08T15:00:00Z",
+        "title": "15 Friends Turn Into Rexo! 🎨",
+        "style": "party",
+        "featured": "rexo"
       }
     ],
     "pick_pending": [],
@@ -427,6 +434,12 @@
         "mintz",
         "bloop",
         "pluma"
+      ],
+      [
+        "tiko",
+        "coree",
+        "leafy",
+        "brie"
       ]
     ],
     "videos": [
@@ -607,7 +620,15 @@
         "bloop"
       ]
     ],
-    "ready_videos": [],
+    "ready_videos": [
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hop_race11.mp4",
+        "thumbnail": "thumbnails/hopnova-race-11.jpg",
+        "title": "🧡 Orange vs 🩵 Cyan vs 🟢 Green vs 💛 Yellow | Neon Hop Race #11 – Who Wins?",
+        "slot": "2026-12-08T16:00:00Z",
+        "approved": false
+      }
+    ],
     "thumbnails_set": [
       "PALdKmbHI2o"
     ],
