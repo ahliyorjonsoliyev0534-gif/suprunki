@@ -352,7 +352,24 @@
       "zappi"
     ],
     "schedule": "har kuni 2 ta Short: 13:00Z (Toshkent 18:00) va 15:00Z (20:00)",
-    "ready_videos": [],
+    "ready_videos": [
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_tiko.mp4",
+        "style": "party",
+        "featured": "tiko",
+        "title": "15 Friends Turn Into Tiko! 🎨",
+        "slot": "2026-12-09T13:00:00Z",
+        "approved": false
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_grimm.mp4",
+        "style": "party",
+        "featured": "grimm",
+        "title": "15 Friends Turn Into Grimm! 🎨",
+        "slot": "2026-12-09T15:00:00Z",
+        "approved": false
+      }
+    ],
     "hero_featured": [
       "pluma",
       "nova",
