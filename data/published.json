@@ -620,19 +620,16 @@
         "bloop"
       ]
     ],
-    "ready_videos": [
-      {
-        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hop_race11.mp4",
-        "thumbnail": "thumbnails/hopnova-race-11.jpg",
-        "title": "🧡 Orange vs 🩵 Cyan vs 🟢 Green vs 💛 Yellow | Neon Hop Race #11 – Who Wins?",
-        "slot": "2026-12-08T16:00:00Z",
-        "approved": false
-      }
-    ],
+    "ready_videos": [],
     "thumbnails_set": [
       "PALdKmbHI2o"
     ],
-    "note": "2026-11-28: Shorts to'xtatildi (audit: 0-6 ko'rish). Seshanba va shanba 21:00 da uzun poyga."
+    "note": "2026-11-28: Shorts to'xtatildi (audit: 0-6 ko'rish). Seshanba va shanba 21:00 da uzun poyga.",
+    "pending": {
+      "postId": "15fa6fad-3dac-4763-b291-8fce0b6c8480",
+      "publishAt": "2026-12-08T16:00:00Z",
+      "title": "Neon Hop Race #11"
+    }
   },
   "vidiq_limit_note": "vidIQ bepul tarif: kuniga jami 3 ta YouTube yuklash (ikkala kanal uchun birga), 08:00Z da yangilanadi",
   "hidden_reuploads": [
