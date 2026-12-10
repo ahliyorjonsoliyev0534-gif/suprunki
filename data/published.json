@@ -366,7 +366,48 @@
       "zappi"
     ],
     "schedule": "har kuni 2 ta Short: 13:00Z (Toshkent 18:00) va 15:00Z (20:00)",
-    "ready_videos": [],
+    "ready_videos": [
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_pluma.mp4",
+        "style": "party",
+        "featured": "pluma",
+        "title": "15 Friends Turn Into Pluma! 🎨",
+        "slot": "2026-12-11T13:00:00Z",
+        "approved": false
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/game_2.mp4",
+        "style": "game",
+        "members": [
+          "coree",
+          "zappi",
+          "pluma",
+          "nova",
+          "mintz",
+          "uku",
+          "brie"
+        ],
+        "title": "7 Sounds, 1 Beat! Make the Mix 🎶",
+        "slot": "2026-12-11T15:00:00Z",
+        "approved": false
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_nova.mp4",
+        "style": "party",
+        "featured": "nova",
+        "title": "15 Friends Turn Into Nova! 🎨",
+        "slot": "2026-12-12T13:00:00Z",
+        "approved": false
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hero_mintz.mp4",
+        "style": "hero",
+        "featured": "mintz",
+        "title": "New Character: Mintz! Guess in 3 Seconds 😱",
+        "slot": "2026-12-12T15:00:00Z",
+        "approved": false
+      }
+    ],
     "hero_featured": [
       "pluma",
       "nova",
