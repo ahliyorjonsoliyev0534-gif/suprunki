@@ -373,7 +373,8 @@
         "featured": "pluma",
         "title": "15 Friends Turn Into Pluma! 🎨",
         "slot": "2026-12-11T13:00:00Z",
-        "approved": false
+        "approved": true,
+        "approvedOn": "2026-12-10"
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/game_2.mp4",
@@ -389,7 +390,8 @@
         ],
         "title": "7 Sounds, 1 Beat! Make the Mix 🎶",
         "slot": "2026-12-11T15:00:00Z",
-        "approved": false
+        "approved": true,
+        "approvedOn": "2026-12-10"
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_nova.mp4",
@@ -397,7 +399,8 @@
         "featured": "nova",
         "title": "15 Friends Turn Into Nova! 🎨",
         "slot": "2026-12-12T13:00:00Z",
-        "approved": false
+        "approved": true,
+        "approvedOn": "2026-12-10"
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hero_mintz.mp4",
@@ -405,7 +408,8 @@
         "featured": "mintz",
         "title": "New Character: Mintz! Guess in 3 Seconds 😱",
         "slot": "2026-12-12T15:00:00Z",
-        "approved": false
+        "approved": true,
+        "approvedOn": "2026-12-10"
       }
     ],
     "hero_featured": [
@@ -692,7 +696,8 @@
         "thumbnail": "thumbnails/hopnova-race-12.jpg",
         "title": "🟤 Brown vs 🟣 Purple vs 💛 Yellow vs 🟠 Gold | Neon Hop Race #12 – Who Wins?",
         "slot": "2026-12-12T16:00:00Z",
-        "approved": false
+        "approved": true,
+        "approvedOn": "2026-12-10"
       }
     ],
     "thumbnails_set": [
