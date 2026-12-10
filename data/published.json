@@ -495,6 +495,12 @@
         "coree",
         "leafy",
         "brie"
+      ],
+      [
+        "bongo",
+        "moxi",
+        "zappi",
+        "saxo"
       ]
     ],
     "videos": [
@@ -680,7 +686,15 @@
         "bloop"
       ]
     ],
-    "ready_videos": [],
+    "ready_videos": [
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hop_race12.mp4",
+        "thumbnail": "thumbnails/hopnova-race-12.jpg",
+        "title": "🟤 Brown vs 🟣 Purple vs 💛 Yellow vs 🟠 Gold | Neon Hop Race #12 – Who Wins?",
+        "slot": "2026-12-12T16:00:00Z",
+        "approved": false
+      }
+    ],
     "thumbnails_set": [
       "PALdKmbHI2o"
     ],
