@@ -402,7 +402,7 @@
         "featured": "bongo",
         "title": "15 Friends Turn Into Bongo! 🎨",
         "slot": "2026-12-15T13:00:00Z",
-        "approved": false
+        "approved": true
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_saxo.mp4",
@@ -410,7 +410,7 @@
         "featured": "saxo",
         "title": "15 Friends Turn Into Saxo! 🎨",
         "slot": "2026-12-15T15:00:00Z",
-        "approved": false
+        "approved": true
       }
     ],
     "hero_featured": [
