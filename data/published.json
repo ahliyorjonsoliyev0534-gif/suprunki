@@ -418,7 +418,7 @@
         "featured": "brie",
         "title": "15 Friends Turn Into Brie! 🎨",
         "slot": "2026-12-16T13:00:00Z",
-        "approved": false
+        "approved": true
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/mix_2.mp4",
@@ -432,7 +432,7 @@
         ],
         "title": "5 Sounds Wake Up! Which Is Best? 🎶",
         "slot": "2026-12-16T15:00:00Z",
-        "approved": false
+        "approved": true
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_zappi2.mp4",
@@ -440,7 +440,7 @@
         "featured": "zappi",
         "title": "15 Friends Turn Into Zappi! 🎨",
         "slot": "2026-12-17T13:00:00Z",
-        "approved": false
+        "approved": true
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/game_3.mp4",
@@ -456,7 +456,7 @@
         ],
         "title": "7 Sounds, 1 Beat! Make the Mix 🎶",
         "slot": "2026-12-17T15:00:00Z",
-        "approved": false
+        "approved": true
       }
     ],
     "hero_featured": [
@@ -757,7 +757,7 @@
         "thumbnail": "thumbnails/hopnova-race-13.jpg",
         "title": "🟤 Brown vs 🌳 Green vs 💗 Pink vs ⚫ Gray | Neon Hop Race #13 – Who Wins?",
         "slot": "2026-12-19T16:00:00Z",
-        "approved": false
+        "approved": true
       }
     ],
     "thumbnails_set": [
