@@ -356,7 +356,23 @@
     "daily_uploads": {
       "2026-11-27(PT)": 2
     },
-    "pending_posts": [],
+    "pending_posts": [
+      {
+        "postId": "d6f6d328-c258-4366-9110-bb7fff8fd026",
+        "title": "15 Friends Turn Into Nova! 🎨",
+        "publishAt": "2026-12-13T13:00:00Z"
+      },
+      {
+        "postId": "3dd6eb40-e1b0-430a-ab50-25626ba8353e",
+        "title": "15 Friends Turn Into Pluma! 🎨",
+        "publishAt": "2026-12-13T15:00:00Z"
+      },
+      {
+        "postId": "dee11632-f203-47a6-ae5b-0cdb271fba48",
+        "title": "7 Sounds, 1 Beat! Make the Mix 🎶",
+        "publishAt": "2026-12-14T13:00:00Z"
+      }
+    ],
     "shadow_answers": [
       "saxo",
       "bongo"
@@ -368,46 +384,11 @@
     "schedule": "har kuni 2 ta Short: 13:00Z (Toshkent 18:00) va 15:00Z (20:00)",
     "ready_videos": [
       {
-        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_pluma.mp4",
-        "style": "party",
-        "featured": "pluma",
-        "title": "15 Friends Turn Into Pluma! 🎨",
-        "slot": "2026-12-11T13:00:00Z",
-        "approved": true,
-        "approvedOn": "2026-12-10"
-      },
-      {
-        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/game_2.mp4",
-        "style": "game",
-        "members": [
-          "coree",
-          "zappi",
-          "pluma",
-          "nova",
-          "mintz",
-          "uku",
-          "brie"
-        ],
-        "title": "7 Sounds, 1 Beat! Make the Mix 🎶",
-        "slot": "2026-12-11T15:00:00Z",
-        "approved": true,
-        "approvedOn": "2026-12-10"
-      },
-      {
-        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_nova.mp4",
-        "style": "party",
-        "featured": "nova",
-        "title": "15 Friends Turn Into Nova! 🎨",
-        "slot": "2026-12-12T13:00:00Z",
-        "approved": true,
-        "approvedOn": "2026-12-10"
-      },
-      {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hero_mintz.mp4",
         "style": "hero",
         "featured": "mintz",
         "title": "New Character: Mintz! Guess in 3 Seconds 😱",
-        "slot": "2026-12-12T15:00:00Z",
+        "slot": "2026-12-14T15:00:00Z",
         "approved": true,
         "approvedOn": "2026-12-10"
       }
@@ -695,7 +676,7 @@
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hop_race12.mp4",
         "thumbnail": "thumbnails/hopnova-race-12.jpg",
         "title": "🟤 Brown vs 🟣 Purple vs 💛 Yellow vs 🟠 Gold | Neon Hop Race #12 – Who Wins?",
-        "slot": "2026-12-12T16:00:00Z",
+        "slot": "2026-12-15T16:00:00Z",
         "approved": true,
         "approvedOn": "2026-12-10"
       }
