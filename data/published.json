@@ -395,6 +395,22 @@
         "slot": "2026-12-14T15:00:00Z",
         "approved": true,
         "approvedOn": "2026-12-10"
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_bongo.mp4",
+        "style": "party",
+        "featured": "bongo",
+        "title": "15 Friends Turn Into Bongo! 🎨",
+        "slot": "2026-12-15T13:00:00Z",
+        "approved": false
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_saxo.mp4",
+        "style": "party",
+        "featured": "saxo",
+        "title": "15 Friends Turn Into Saxo! 🎨",
+        "slot": "2026-12-15T15:00:00Z",
+        "approved": false
       }
     ],
     "hero_featured": [
