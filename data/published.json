@@ -350,29 +350,33 @@
         "title": "15 Friends Turn Into Grimm! 🎨",
         "style": "party",
         "featured": "grimm"
+      },
+      {
+        "id": "QFqd1PhK3kY",
+        "publishAt": "2026-12-13T13:00:00Z",
+        "title": "15 Friends Turn Into Nova! 🎨",
+        "style": "party",
+        "featured": "nova"
+      },
+      {
+        "id": "hws2TZM1hTQ",
+        "publishAt": "2026-12-13T15:00:00Z",
+        "title": "15 Friends Turn Into Pluma! 🎨",
+        "style": "party",
+        "featured": "pluma"
+      },
+      {
+        "id": "DD8AL7vXw-Q",
+        "publishAt": "2026-12-14T13:00:00Z",
+        "title": "7 Sounds, 1 Beat! Make the Mix 🎶",
+        "style": "game"
       }
     ],
     "pick_pending": [],
     "daily_uploads": {
       "2026-11-27(PT)": 2
     },
-    "pending_posts": [
-      {
-        "postId": "d6f6d328-c258-4366-9110-bb7fff8fd026",
-        "title": "15 Friends Turn Into Nova! 🎨",
-        "publishAt": "2026-12-13T13:00:00Z"
-      },
-      {
-        "postId": "3dd6eb40-e1b0-430a-ab50-25626ba8353e",
-        "title": "15 Friends Turn Into Pluma! 🎨",
-        "publishAt": "2026-12-13T15:00:00Z"
-      },
-      {
-        "postId": "dee11632-f203-47a6-ae5b-0cdb271fba48",
-        "title": "7 Sounds, 1 Beat! Make the Mix 🎶",
-        "publishAt": "2026-12-14T13:00:00Z"
-      }
-    ],
+    "pending_posts": [],
     "shadow_answers": [
       "saxo",
       "bongo"
