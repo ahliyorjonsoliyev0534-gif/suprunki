@@ -5,7 +5,7 @@ i=0
 for v in $(ls -d $D/2*/ | sort); do
   [ -f $v/video.mp4 ] || continue
   st=$(basename $v | sed 's/.*-crew-//'); st=${st%/}
-  case $st in party) L="COLOR PARTY";; hero) L="NEW CHARACTER";; game) L="MAKE THE BEAT";; mix) L="WAKE UP MIX";; band) L="BUILD THE BAND";; shadow) L="GUESS THE SHADOW";; *) L="COREE CREW";; esac
+  case $st in party) L="COLOR PARTY";; hero) L="NEW CHARACTER";; game) L="MAKE THE BEAT";; mix) L="WAKE UP MIX";; band) L="BUILD THE BAND";; shadow) L="GUESS THE SHADOW";; odd) L="FIND THE ODD ONE";; *) L="COREE CREW";; esac
   i=$((i+1)); n=$(printf %03d $i)
   ffmpeg -loglevel error -y -i $v/video.mp4 -filter_complex "\
 [0:v]split[a][b];[a]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,boxblur=30:3,eq=brightness=-0.15[bg];\
