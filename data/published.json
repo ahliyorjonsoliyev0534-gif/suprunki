@@ -370,6 +370,20 @@
         "publishAt": "2026-12-14T13:00:00Z",
         "title": "7 Sounds, 1 Beat! Make the Mix 🎶",
         "style": "game"
+      },
+      {
+        "id": "t3HO-qoM-tQ",
+        "publishAt": "2026-12-14T15:00:00Z",
+        "title": "New Character: Mintz! Guess in 3 Seconds 😱",
+        "style": "hero",
+        "featured": "mintz"
+      },
+      {
+        "id": "ZwUa_nbMu-E",
+        "publishAt": "2026-12-15T13:00:00Z",
+        "title": "15 Friends Turn Into Bongo! 🎨",
+        "style": "party",
+        "featured": "bongo"
       }
     ],
     "pick_pending": [],
@@ -387,23 +401,6 @@
     ],
     "schedule": "har kuni 2 ta Short: 13:00Z (Toshkent 18:00) va 15:00Z (20:00)",
     "ready_videos": [
-      {
-        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hero_mintz.mp4",
-        "style": "hero",
-        "featured": "mintz",
-        "title": "New Character: Mintz! Guess in 3 Seconds 😱",
-        "slot": "2026-12-14T15:00:00Z",
-        "approved": true,
-        "approvedOn": "2026-12-10"
-      },
-      {
-        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_bongo.mp4",
-        "style": "party",
-        "featured": "bongo",
-        "title": "15 Friends Turn Into Bongo! 🎨",
-        "slot": "2026-12-15T13:00:00Z",
-        "approved": true
-      },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_saxo.mp4",
         "style": "party",
@@ -683,6 +680,11 @@
         "id": "xM48fMfqvmQ",
         "publishAt": "2026-12-08T16:00:00Z",
         "title": "🧡 Orange vs 🩵 Cyan vs 🟢 Green vs 💛 Yellow | Neon Hop Race #11 – Who Wins?"
+      },
+      {
+        "id": "Y1k5oiAydc0",
+        "publishAt": "2026-12-15T16:00:00Z",
+        "title": "🟤 Brown vs 🟣 Purple vs 💛 Yellow vs 🟠 Gold | Neon Hop Race #12 – Who Wins?"
       }
     ],
     "short_pairs": [
@@ -744,14 +746,6 @@
       ]
     ],
     "ready_videos": [
-      {
-        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hop_race12.mp4",
-        "thumbnail": "thumbnails/hopnova-race-12.jpg",
-        "title": "🟤 Brown vs 🟣 Purple vs 💛 Yellow vs 🟠 Gold | Neon Hop Race #12 – Who Wins?",
-        "slot": "2026-12-15T16:00:00Z",
-        "approved": true,
-        "approvedOn": "2026-12-10"
-      },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hop_race13.mp4",
         "thumbnail": "thumbnails/hopnova-race-13.jpg",
