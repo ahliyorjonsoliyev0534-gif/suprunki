@@ -493,6 +493,17 @@
         "slot": "2026-12-19T15:00:00Z",
         "approved": true,
         "approvedOn": "2026-12-13"
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/compilation_1.mp4",
+        "style": "compilation",
+        "format": "long",
+        "thumbnail": "thumbnails/coree-compilation-1.jpg",
+        "title": "15 Friends Change Color! 🎨 Color Party, New Characters & Make the Beat | Coree Crew Compilation #1",
+        "slot": "2026-12-19T11:00:00Z",
+        "approved": true,
+        "approvedOn": "2026-12-13",
+        "upload_on": "2026-12-17"
       }
     ],
     "hero_featured": [
