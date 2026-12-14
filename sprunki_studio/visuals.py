@@ -143,7 +143,7 @@ def _bold_font() -> str:
 
 
 # ---------------------------------------------------------------- AI images
-def pollinations(prompt: str, size: tuple[int, int], seed: int, retries: int = 4) -> Image.Image | None:
+def pollinations(prompt: str, size: tuple[int, int], seed: int, retries: int = 6) -> Image.Image | None:
     full_prompt = f"{prompt}. {settings.image_style}. no text, no watermark"
     # Pollinations katta rasmlarni sekin beradi, shuning uchun o'rtacha o'lchamda so'raymiz
     scale = 1280 / max(size)
@@ -154,15 +154,20 @@ def pollinations(prompt: str, size: tuple[int, int], seed: int, retries: int = 4
         + f"?width={width}&height={height}&seed={seed}&nologo=true&model=flux"
     )
     for attempt in range(retries):
+        # Har ikkinchi urinishda standart modelni so'raymiz: flux band bo'lsa ham rasm chiqadi
+        attempt_url = url if attempt % 2 == 0 else url.replace("&model=flux", "")
+        wait = 5 * (attempt + 1)
         try:
-            response = requests.get(url, timeout=120)
+            response = requests.get(attempt_url, timeout=120)
             if response.ok and response.headers.get("content-type", "").startswith("image"):
                 from io import BytesIO
 
                 return Image.open(BytesIO(response.content)).convert("RGB")
+            if response.status_code == 429:  # bepul xizmat: navbat to'lgan, ko'proq kutamiz
+                wait = int(response.headers.get("retry-after") or 0) or 15 * (attempt + 1)
         except requests.RequestException:
             pass
-        time.sleep(5 * (attempt + 1))
+        time.sleep(min(wait, 60))
     return None
 
 

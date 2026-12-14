@@ -33,6 +33,13 @@ class Settings:
     # --- OpenAI (ssenariy) ---
     openai_api_key: str = _env("OPENAI_API_KEY")
     openai_model: str = _env("OPENAI_MODEL", "gpt-4o-mini")
+    # Kalit bo'lmasa bepul Pollinations matn API'si ishlatiladi (kalit kerak emas)
+    free_llm_url: str = _env("FREE_LLM_URL", "https://text.pollinations.ai/openai")
+    free_llm_model: str = _env("FREE_LLM_MODEL", "openai")
+
+    @property
+    def llm_name(self) -> str:
+        return "OpenAI" if self.openai_api_key else "Pollinations (bepul)"
 
     # --- Ovoz (Edge-TTS, bepul) ---
     voice: str = _env("TTS_VOICE", "en-US-AndrewMultilingualNeural")
