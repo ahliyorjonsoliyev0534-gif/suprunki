@@ -1349,6 +1349,45 @@ const sfxEvents = (style: CrewProps["style"]): SfxEvent[] => {
   return ev;
 };
 
+// ------------------------------------------------------------------ outro: obuna chaqiruvi
+const SubscribeOutro: React.FC<{ featured: string; frames: number; sfx?: boolean }> = ({ featured, frames, sfx }) => {
+  const frame = useCurrentFrame();
+  const { width, height, fps } = useVideoConfig();
+  const hero = memberById(featured);
+  const fade = interpolate(frame, [0, 6], [0, 1], { extrapolateRight: "clamp" });
+  const pop = spring({ frame, fps, config: { damping: 8 } });
+  const btn = spring({ frame: frame - 8, fps, config: { damping: 6 } });
+  const pulse = 1 + Math.sin(frame / 3) * 0.04;
+  const tap = frame > frames * 0.55 ? interpolate(frame - frames * 0.55, [0, 5, 10], [1, 0.9, 1], { extrapolateRight: "clamp" }) : 1;
+  const subscribed = frame > frames * 0.55 + 4;
+  return (
+    <AbsoluteFill style={{ opacity: fade }}>
+      <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 45%, ${hero.color}66 0%, #0A0612ee 60%, #000000f5 100%)` }} />
+      <div style={{ position: "absolute", top: height * 0.1, width: "100%", textAlign: "center", fontFamily: TITLE_FONT, fontSize: width * 0.1, color: "#FFE600", WebkitTextStroke: `${width * 0.008}px black`, paintOrder: "stroke fill", lineHeight: 1.1, transform: `scale(${0.6 + pop * 0.4})` }}>
+        NEW FRIEND
+        <br />
+        <span style={{ color: "#FF3DB4" }}>TOMORROW!</span>
+      </div>
+      <div style={{ position: "absolute", top: height * 0.34, width: "100%", display: "flex", justifyContent: "center", transform: `translateY(${Math.sin(frame / 4) * 10}px) scale(${pop})` }}>
+        <CrewSvg member={hero} size={width * 0.42} mouthOpen={Math.abs(Math.sin(frame / 3))} mood="smile" />
+      </div>
+      <div style={{ position: "absolute", top: height * 0.72, width: "100%", display: "flex", justifyContent: "center", transform: `scale(${btn * pulse * tap})` }}>
+        <div style={{ background: subscribed ? "#3A3A3A" : "#FF0033", color: "white", fontFamily: TITLE_FONT, fontSize: width * 0.085, padding: `${width * 0.025}px ${width * 0.07}px`, borderRadius: width * 0.03, border: `${width * 0.008}px solid white`, boxShadow: `0 0 40px ${subscribed ? "#888" : "#FF0033"}` }}>
+          {subscribed ? "SUBSCRIBED ✓" : "SUBSCRIBE"}
+        </div>
+      </div>
+      {sfx ? (
+        <>
+          <Audio src={staticFile("sfx/whoosh.wav")} volume={0.35} />
+          <Sequence from={Math.round(frames * 0.55)} layout="none">
+            <Audio src={staticFile("sfx/pop1.wav")} volume={0.7} />
+          </Sequence>
+        </>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
 // ------------------------------------------------------------------ root
 export const CrewShort: React.FC<CrewProps> = (props) => {
   const { durationInFrames, fps } = useVideoConfig();
@@ -1399,6 +1438,11 @@ export const CrewShort: React.FC<CrewProps> = (props) => {
             })
           }
         />
+      ) : null}
+      {props.outroFrames ? (
+        <Sequence from={durationInFrames - props.outroFrames} durationInFrames={props.outroFrames}>
+          <SubscribeOutro featured={props.featured} frames={props.outroFrames} sfx={props.sfx} />
+        </Sequence>
       ) : null}
     </AbsoluteFill>
   );

@@ -16,6 +16,8 @@ export type CrewProps = {
   pickIndex: number;
   /** Ovoz effektlari (sfx/*.wav ish papkasida bo'lsa) */
   sfx?: boolean;
+  /** Oxirgi N kadr: "SUBSCRIBE" chaqiruvi (durationInFrames ichida) */
+  outroFrames?: number;
 };
 
 /** Har bir format necha zarbdan (beat) iborat */

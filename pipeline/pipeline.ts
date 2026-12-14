@@ -276,6 +276,8 @@ export const makeCrew = async (opts: {
   const { bpm } = await generateMusic(path.join(jobDir, "music.wav"), seed);
   log(`Coree Crew: ${style}, ${bpm} BPM`);
 
+  // Shorts oxirida 1.5 s "SUBSCRIBE" kadri; kompilyatsiya sahnalari uchun CREW_OUTRO=0
+  const outroFrames = process.env.CREW_OUTRO === "0" ? 0 : Math.round(1.5 * FPS);
   const props: CrewProps = {
     style,
     featured,
@@ -285,9 +287,10 @@ export const makeCrew = async (opts: {
     music: "music.wav",
     musicVolume: 0.9,
     channelName: settings.channelName,
-    durationInFrames: Math.ceil(((CREW_BEATS[style] * 60) / bpm) * FPS),
+    durationInFrames: Math.ceil(((CREW_BEATS[style] * 60) / bpm) * FPS) + outroFrames,
     pickIndex: seed % 3,
     sfx: process.env.CREW_SFX !== "0",
+    outroFrames,
   };
   if (props.sfx) {
     const { writeSfxLibrary } = await import("./sfx");
