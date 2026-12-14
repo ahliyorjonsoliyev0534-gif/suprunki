@@ -23,7 +23,9 @@
       "zappi",
       "grimm",
       "bloop",
-      "tiko"
+      "tiko",
+      "uku",
+      "barky"
     ],
     "party_pending": [],
     "pick_trios": [
@@ -508,6 +510,48 @@
         "approvedOn": "2026-12-13",
         "upload_on": "2026-12-17",
         "title_old": "15 Friends Change Color! 🎨 Color Party, New Characters & Make the Beat | Coree Crew Compilation #1"
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_uku2.mp4",
+        "style": "party",
+        "title": "I Turned 15 Friends Into Uku! 🎨 #shorts",
+        "slot": "2026-12-20T13:00:00Z",
+        "approved": true,
+        "approvedOn": "2026-12-14",
+        "featured": "uku"
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/mix_3.mp4",
+        "style": "mix",
+        "title": "5 Sleepy Friends Make A Song! 😴🎶 #shorts",
+        "slot": "2026-12-20T15:00:00Z",
+        "approved": true,
+        "approvedOn": "2026-12-14",
+        "members": [
+          "coree",
+          "nova",
+          "barky",
+          "mintz",
+          "saxo"
+        ]
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_barky2.mp4",
+        "style": "party",
+        "title": "One By One They Become Barky! 😱 #shorts",
+        "slot": "2026-12-21T13:00:00Z",
+        "approved": true,
+        "approvedOn": "2026-12-14",
+        "featured": "barky"
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/shadow_pluma.mp4",
+        "style": "shadow",
+        "title": "Guess the Shadow in 3 Seconds! 🕵️ #shorts",
+        "slot": "2026-12-21T15:00:00Z",
+        "approved": true,
+        "approvedOn": "2026-12-14",
+        "featured": "pluma"
       }
     ],
     "hero_featured": [
@@ -616,6 +660,18 @@
         "leafy",
         "rexo",
         "mintz"
+      ],
+      [
+        "coree",
+        "zappi",
+        "bloop",
+        "tiko"
+      ],
+      [
+        "moxi",
+        "grimm",
+        "brie",
+        "nova"
       ]
     ],
     "videos": [
@@ -829,6 +885,36 @@
           "mintz"
         ],
         "title_old": "⚪ White vs 🌳 Green vs 🔴 Red vs 🩵 Mint | Neon Hop Race #14 – Who Wins?"
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hop_race15.mp4",
+        "thumbnail": "thumbnails/hopnova-race-15.jpg",
+        "title": "🩵 vs 💛 vs 💙 vs 🧡 | Only 1 Can Win! Neon Hop Race #15",
+        "color_words": "cyan vs yellow vs blue vs orange",
+        "slot": "2026-12-20T16:00:00Z",
+        "approved": true,
+        "approvedOn": "2026-12-14",
+        "lanes": [
+          "coree",
+          "zappi",
+          "bloop",
+          "tiko"
+        ]
+      },
+      {
+        "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hop_race16.mp4",
+        "thumbnail": "thumbnails/hopnova-race-16.jpg",
+        "title": "Choose Before The Start! 🟣 vs ⚫ vs 💛 vs ⚪ | Race #16 🏁",
+        "color_words": "purple vs gray vs yellow vs white",
+        "slot": "2026-12-21T16:00:00Z",
+        "approved": true,
+        "approvedOn": "2026-12-14",
+        "lanes": [
+          "moxi",
+          "grimm",
+          "brie",
+          "nova"
+        ]
       }
     ],
     "thumbnails_set": [
