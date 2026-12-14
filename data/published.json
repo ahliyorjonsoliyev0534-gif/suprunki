@@ -435,9 +435,10 @@
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_zappi2.mp4",
         "style": "party",
         "featured": "zappi",
-        "title": "15 Friends Turn Into Zappi! 🎨",
+        "title": "ALL 15 Turned Into Zappi?! 😱🎨",
         "slot": "2026-12-17T13:00:00Z",
-        "approved": true
+        "approved": true,
+        "title_old": "15 Friends Turn Into Zappi! 🎨"
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/game_3.mp4",
@@ -451,56 +452,62 @@
           "tiko",
           "pluma"
         ],
-        "title": "7 Sounds, 1 Beat! Make the Mix 🎶",
+        "title": "Build The Perfect Beat With 7 Friends! 🎧",
         "slot": "2026-12-17T15:00:00Z",
-        "approved": true
+        "approved": true,
+        "title_old": "7 Sounds, 1 Beat! Make the Mix 🎶"
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_grimm2.mp4",
         "style": "party",
         "featured": "grimm",
-        "title": "15 Friends Turn Into Grimm! 🎨",
+        "title": "15 Friends Become Grimm... Who's Last? 🎨",
         "slot": "2026-12-18T13:00:00Z",
         "approved": true,
-        "approvedOn": "2026-12-13"
+        "approvedOn": "2026-12-13",
+        "title_old": "15 Friends Turn Into Grimm! 🎨"
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hero_rexo.mp4",
         "style": "hero",
         "featured": "rexo",
-        "title": "New Character: Rexo! Guess in 3 Seconds 😱",
+        "title": "Who Is This New Friend? 🤔 Guess in 3 Seconds!",
         "slot": "2026-12-18T15:00:00Z",
         "approved": true,
-        "approvedOn": "2026-12-13"
+        "approvedOn": "2026-12-13",
+        "title_old": "New Character: Rexo! Guess in 3 Seconds 😱"
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_bloop2.mp4",
         "style": "party",
         "featured": "bloop",
-        "title": "15 Friends Turn Into Bloop! 🎨",
+        "title": "Bloop Takes Over All 15 Friends! 😳🎨",
         "slot": "2026-12-19T13:00:00Z",
         "approved": true,
-        "approvedOn": "2026-12-13"
+        "approvedOn": "2026-12-13",
+        "title_old": "15 Friends Turn Into Bloop! 🎨"
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/party_tiko2.mp4",
         "style": "party",
         "featured": "tiko",
-        "title": "15 Friends Turn Into Tiko! 🎨",
+        "title": "Wait For The Last One... All Tiko! 🎨",
         "slot": "2026-12-19T15:00:00Z",
         "approved": true,
-        "approvedOn": "2026-12-13"
+        "approvedOn": "2026-12-13",
+        "title_old": "15 Friends Turn Into Tiko! 🎨"
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/compilation_1.mp4",
         "style": "compilation",
         "format": "long",
         "thumbnail": "thumbnails/coree-compilation-1.jpg",
-        "title": "15 Friends Change Color! 🎨 Color Party, New Characters & Make the Beat | Coree Crew Compilation #1",
+        "title": "15 Friends Change Color! 🎨 + 50 More Surprises | Coree Crew Compilation #1",
         "slot": "2026-12-19T11:00:00Z",
         "approved": true,
         "approvedOn": "2026-12-13",
-        "upload_on": "2026-12-17"
+        "upload_on": "2026-12-17",
+        "title_old": "15 Friends Change Color! 🎨 Color Party, New Characters & Make the Beat | Coree Crew Compilation #1"
       }
     ],
     "hero_featured": [
@@ -803,14 +810,15 @@
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hop_race13.mp4",
         "thumbnail": "thumbnails/hopnova-race-13.jpg",
-        "title": "🟤 Brown vs 🌳 Green vs 💗 Pink vs ⚫ Gray | Neon Hop Race #13 – Who Wins?",
+        "title": "Pick Your Color! 🟤 vs 🌳 vs 💗 vs ⚫ | Neon Hop Race #13 🏁",
         "slot": "2026-12-19T16:00:00Z",
-        "approved": true
+        "approved": true,
+        "title_old": "🟤 Brown vs 🌳 Green vs 💗 Pink vs ⚫ Gray | Neon Hop Race #13 – Who Wins?"
       },
       {
         "file": "/tmp/claude-0/-home-user-suprunki/70be69d5-6502-57cf-af12-5251fd7e5b92/scratchpad/ready/hop_race14.mp4",
         "thumbnail": "thumbnails/hopnova-race-14.jpg",
-        "title": "⚪ White vs 🌳 Green vs 🔴 Red vs 🩵 Mint | Neon Hop Race #14 – Who Wins?",
+        "title": "Which Ball Wins? ⚪ vs 🌳 vs 🔴 vs 🩵 | Neon Race #14 🏁",
         "slot": "2026-12-22T16:00:00Z",
         "approved": true,
         "approvedOn": "2026-12-13",
@@ -819,7 +827,8 @@
           "leafy",
           "rexo",
           "mintz"
-        ]
+        ],
+        "title_old": "⚪ White vs 🌳 Green vs 🔴 Red vs 🩵 Mint | Neon Hop Race #14 – Who Wins?"
       }
     ],
     "thumbnails_set": [
