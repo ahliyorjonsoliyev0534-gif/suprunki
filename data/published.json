@@ -697,7 +697,7 @@
         "featured": "zappi"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_uku_01-10.mp4",
         "style": "party",
         "title": "Uku Takes Over All 15 Friends! 😳🎨 #shorts",
         "slot": "2027-01-10T13:00:00Z",
@@ -705,7 +705,7 @@
         "featured": "uku"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/game_grp_01-10.mp4",
         "style": "game",
         "title": "Build The Perfect Beat With 7 Friends! 🎧 #shorts",
         "slot": "2027-01-10T15:00:00Z",
@@ -721,7 +721,7 @@
         ]
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_barky_01-11.mp4",
         "style": "party",
         "title": "Wait For The Last One... All Barky! 🎨 #shorts",
         "slot": "2027-01-11T13:00:00Z",
@@ -729,7 +729,7 @@
         "featured": "barky"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hero_moxi_01-11.mp4",
         "style": "hero",
         "title": "Secret Character Revealed... It's Moxi! 😱 #shorts",
         "slot": "2027-01-11T15:00:00Z",
@@ -737,7 +737,7 @@
         "featured": "moxi"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_coree_01-12.mp4",
         "style": "party",
         "title": "I Turned 15 Friends Into Coree! 🎨 #shorts",
         "slot": "2027-01-12T13:00:00Z",
@@ -745,7 +745,7 @@
         "featured": "coree"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/mix_grp_01-12.mp4",
         "style": "mix",
         "title": "5 Sleepy Friends Make A Song! 😴🎶 #shorts",
         "slot": "2027-01-12T15:00:00Z",
@@ -759,7 +759,7 @@
         ]
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_zappi_01-13.mp4",
         "style": "party",
         "title": "One By One They Become Zappi! 😱 #shorts",
         "slot": "2027-01-13T13:00:00Z",
@@ -767,7 +767,7 @@
         "featured": "zappi"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/band_grp_01-13.mp4",
         "style": "band",
         "title": "6 Friends Build a Band! 🎸 #shorts",
         "slot": "2027-01-13T15:00:00Z",
@@ -782,7 +782,7 @@
         ]
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_grimm_01-14.mp4",
         "style": "party",
         "title": "15 Colors → 1 Grimm! Watch Till The End 🎨 #shorts",
         "slot": "2027-01-14T13:00:00Z",
@@ -790,7 +790,7 @@
         "featured": "grimm"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hero_leafy_01-14.mp4",
         "style": "hero",
         "title": "Can You Guess Who Is Hiding? 🕵️ 3 Seconds! #shorts",
         "slot": "2027-01-14T15:00:00Z",
@@ -798,7 +798,7 @@
         "featured": "leafy"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_bloop_01-15.mp4",
         "style": "party",
         "title": "Everyone Is Bloop Now?! 🎨😂 #shorts",
         "slot": "2027-01-15T13:00:00Z",
@@ -806,7 +806,7 @@
         "featured": "bloop"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/shadow_mintz_01-15.mp4",
         "style": "shadow",
         "title": "Guess the Shadow in 3 Seconds! 🕵️ #shorts",
         "slot": "2027-01-15T15:00:00Z",
@@ -814,7 +814,7 @@
         "featured": "mintz"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_tiko_01-16.mp4",
         "style": "party",
         "title": "ALL 15 Turned Into Tiko?! 😱🎨 #shorts",
         "slot": "2027-01-16T13:00:00Z",
@@ -822,7 +822,7 @@
         "featured": "tiko"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hero_bongo_01-16.mp4",
         "style": "hero",
         "title": "Meet Bongo! The New Coree Crew Friend 🎉 #shorts",
         "slot": "2027-01-16T15:00:00Z",
@@ -861,21 +861,19 @@
         "note": "payshanba kuni tayyorla: ~54 sahna CREW_OUTRO=0"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_mintz_01-10.mp4",
         "style": "party",
         "title": "15 Friends Become Mintz... Who's Last? 🎨 #shorts",
         "slot": "2027-01-10T16:00:00Z",
         "approved": true,
-        "note": "audit: eng kuchli format, HopNova o'rniga 21:00",
         "featured": "mintz"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/game_grp_01-11.mp4",
         "style": "game",
         "title": "Which Sound Is Your Favorite? 7 Friends 🎶 #shorts",
         "slot": "2027-01-11T16:00:00Z",
         "approved": true,
-        "note": "audit: eng kuchli format, HopNova o'rniga 21:00",
         "members": [
           "pluma",
           "nova",
@@ -887,12 +885,11 @@
         ]
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/game_grp_01-13.mp4",
         "style": "game",
         "title": "7 Friends Make 1 Song! Wait For The Drop 🎶 #shorts",
         "slot": "2027-01-13T16:00:00Z",
         "approved": true,
-        "note": "audit: eng kuchli format, HopNova o'rniga 21:00",
         "members": [
           "rexo",
           "saxo",
@@ -1417,7 +1414,7 @@
         "approved": true
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_24.mp4",
         "lanes": [
           "brie",
           "zappi",
@@ -1430,7 +1427,7 @@
         "approved": true
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_25.mp4",
         "lanes": [
           "tiko",
           "saxo",
@@ -1443,7 +1440,7 @@
         "approved": true
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_26.mp4",
         "lanes": [
           "barky",
           "bloop",
