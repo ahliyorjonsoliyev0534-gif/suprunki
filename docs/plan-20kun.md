@@ -1,0 +1,52 @@
+# 20 kunlik reja: 2026-12-28 – 2027-01-16
+
+Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozinga". Kunlik vazifa (trig_01T6BVQ5JuafUhKja7aRYy42) shu faylni o'qib, navbatdagi slotlarni yuklaydi.
+
+## Qoidalar
+- Kuniga 3 ta yuklash (vidIQ limiti, 08:00Z da yangilanadi). Shanba 4 ta video → jumadagi bo'sh slotdan foydalanib bir kun oldin yuklanadi.
+- 2027-01-07 gacha: crew Shorts `CREW_THEME=newyear` (qor + Santa qalpog'i), poygalar "New Year/Holiday Race".
+- Hammasi navbatda: `data/published.json` → `ready_videos` (sarlavha, qahramon, slot). Fayl yo'q bo'lsa — shu parametrlar bilan qayta render.
+- Har dushanba: haftalik hisobot (obunachi/ko'rish farqi) → foydalanuvchiga va pastdagi jurnalga.
+- 12-27 dan keyin kredit bor: kanal auditi → kuchsiz formatni kamaytirib, kuchlisini ko'paytirish (navbatni shunga moslab o'zgartirish mumkin).
+
+## Kunma-kun jadval (Toshkent vaqti)
+
+| Sana | 16:00 | 18:00 Sprunki Core | 20:00 Sprunki Core | 21:00 HopNova |
+|---|---|---|---|---|
+| 12-28 Du |  | ✅ 15 Friends Turn Into Santa Zappi! 🎄 | ✅ Make A Christmas Beat With 7 Friends! 🎄🎧 | ✅ Pick Your Color! 🟣 vs 🔵 vs 🟢 vs 💗 / New Year Race #13 🎆 |
+| 12-29 Se |  | 15 Friends Become Santa Grimm... Who's Last? 🎄 | A New Friend Arrives For Christmas! 🎁 Guess Who? | Nova vs Leafy vs Rexo vs Mintz! Who Wins? / New Year Race #14 🎆 |
+| 12-30 Ch |  | Bloop Takes Over All 15 Santas! 😳🎄 | 5 Sleepy Santas Make A Song! 😴🎶 | Coree, Zappi, Bloop or Tiko? 🏁 New Year Race #15 🎆 |
+| 12-31 Pa |  | Countdown To 2027 With 15 Friends! 🎆 | Wait For The Last Santa... All Tiko! 🎄 | New Year Mega Race! 🎆 4 Balls, 6 Minutes, 1 Winner / Race #16 |
+| 01-01 Ju |  | Guess This Christmas Shadow in 3 Seconds! 🎄🕵️ | Happy New Year! 15 Friends Turn Into Moxi 🎆 | — |
+| 01-02 Sh | New Year Party! 🎄 15 Santas + 50 Surprises / Coree Crew Compilation #2 | All 15 Santas Become Leafy... Who's Last? 🎄 | Find The Odd Santa in 3 Seconds! 🎅 | First Race of 2027! 💗 vs 🟣 vs 🥁 vs 🩵 / Race #17 🎆 |
+| 01-03 Ya |  | Mintz Takes Over 15 Santas! 😱🎄 | Build A New Year Band, One By One! 🎆🥁 | New Year Race #18 🎆 🧡 vs 🧀 vs 🌳 vs 🎸 — Pick Yours! |
+| 01-04 Du |  | Snowy Color Party: All 15 Turn Into Nova! ❄️ | Make The New Year Beat! 7 Sounds 🎆🎧 | 🔴 vs 🌱 vs 🍬 vs 💙 / Which Color Wins in 2027? Race #19 |
+| 01-05 Se |  | 15 Friends Turn Into Santa Bongo! 🥁🎄 | Guess The Holiday Mystery Friend! 🎁 | Snow Race! ❄️ 🎸 vs ⚡ vs 🌳 vs 🌱 / Neon Hop #20 |
+| 01-06 Ch |  | Wait For It... All 15 Become Saxo! 🎷❄️ | 5 Snowy Friends Wake Up And Sing! ❄️🎶 | ⚪ vs 🟣 vs 🥁 vs 🔴 / Only 1 Wins The Holiday Race! #21 🎆 |
+| 01-07 Pa |  | Last Christmas Party: All Turn Into Brie! 🧀🎄 | Whose Shadow Is Under The Snow? ❄️🕵️ | Last Holiday Race! 🎄 🎷 vs 💗 vs ⚡ vs 🧀 / Race #22 |
+| 01-08 Ju |  | ALL 15 Turned Into Rexo?! 😱🎨 | Find the Odd One in 3 Seconds! 👀 | — |
+| 01-09 Sh | 15 Friends Change Color! 🎨 + 50 More Surprises / Coree Crew Compilation #3 | 15 Friends Become Pluma... Who's Last? 🎨 | Who Is This New Friend? 🤔 Guess in 3 Seconds! | Pick Your Color! 🎷 vs 🍬 vs ⚫ vs 🩵 / Neon Hop Race #23 🏁 |
+| 01-10 Ya |  | Uku Takes Over All 15 Friends! 😳🎨 | Build The Perfect Beat With 7 Friends! 🎧 | Which Ball Wins? 🌳 vs ⚪ vs 🎸 vs ⚫ / Neon Race #24 🏁 |
+| 01-11 Du |  | Wait For The Last One... All Barky! 🎨 | Secret Character Revealed... It's Moxi! 😱 | 🧡 vs 💙 vs 🍬 vs 🎸 / Only 1 Can Win! Neon Hop Race #25 |
+| 01-12 Se |  | I Turned 15 Friends Into Coree! 🎨 | 5 Sleepy Friends Make A Song! 😴🎶 | Choose Before The Start! 🧀 vs ⚡ vs 💗 vs 🟣 / Race #26 🏁 |
+| 01-13 Ch |  | One By One They Become Zappi! 😱 | 6 Friends Build a Band! 🎸 | Who Finishes First? 🔴 vs 💙 vs 🩵 vs 🌱 / Neon Hop #27 🏆 |
+| 01-14 Pa |  | 15 Colors → 1 Grimm! Watch Till The End 🎨 | Can You Guess Who Is Hiding? 🕵️ 3 Seconds! | Pick Your Color! 🧡 vs 🎷 vs 💗 vs 🥁 / Neon Hop Race #28 🏁 |
+| 01-15 Ju |  | Everyone Is Bloop Now?! 🎨😂 | Guess the Shadow in 3 Seconds! 🕵️ | — |
+| 01-16 Sh | Best Color Parties! 🎨 Top Coree Crew Moments / Compilation #4 | ALL 15 Turned Into Tiko?! 😱🎨 | Meet Bongo! The New Coree Crew Friend 🎉 | Which Ball Wins? 🌳 vs 💙 vs 🧀 vs 🌱 / Neon Race #29 🏁 |
+
+## Sanali vazifalar
+- [x] 12-27: Yangi yil mavzusi (qor, Santa qalpog'i) va "Countdown to 2027" formati qo'shildi
+- [ ] 12-28 (00:38 dan keyin): vidIQ krediti → Sprunki Core auditi + top videolar/trafik manbalari; natija shu faylga
+- [ ] 12-28 (dushanba): haftalik hisobot
+- [ ] 12-30: Mega Race #16 (6 daq.) tayyor bo'lsin
+- [ ] 12-31 (payshanba): kompilyatsiya #2 uchun ~54 ta Yangi yil sahnasini render qil (CREW_OUTRO=0 CREW_THEME=newyear) + muqova
+- [ ] 01-04 (dushanba): haftalik hisobot
+- [ ] 01-05: audit natijasiga ko'ra eng yaxshi formatlar ko'paytiriladi, eng ko'p ko'rilgan Short'ning "Part 2" si
+- [ ] 01-07 (payshanba): kompilyatsiya #3 sahnalari (oddiy mavzu)
+- [ ] 01-08: Yangi yil mavzusi tugaydi (CREW_THEME o'chiriladi)
+- [ ] 01-11 (dushanba): haftalik hisobot
+- [ ] 01-14 (payshanba): kompilyatsiya #4 sahnalari; oylik hisobot (docs/plan-2026-12.md)
+- [ ] 01-16: keyingi 20 kunlik reja
+
+## Natijalar jurnali
+- 2026-12-27: Sprunki Core 449 obunachi / 193 176 ko'rish; HopNova 10 / 7 839

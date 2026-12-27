@@ -1,6 +1,6 @@
 # usage: compile.sh <render_dir> <out.mp4>
 set -eu
-D=$1; OUT=$2; S=$(dirname $0); F=${FONT:-$S/LuckiestGuy.ttf}; W=$D/_seg; mkdir -p $W; rm -f $W/*.mp4 $W/list.txt
+D=$1; OUT=$2; S=$(dirname $0); F=${FONT:-$S/../assets/fonts/LuckiestGuy-Regular.ttf}; W=$D/_seg; mkdir -p $W; rm -f $W/*.mp4 $W/list.txt
 i=0
 for v in $(ls -d $D/2*/ | sort); do
   [ -f $v/video.mp4 ] || continue
