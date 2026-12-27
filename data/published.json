@@ -519,36 +519,347 @@
       },
       {
         "file": null,
+        "style": "countdown",
+        "title": "Countdown To 2027 With 15 Friends! 🎆 #shorts",
+        "slot": "2026-12-31T13:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "featured": "coree",
+        "note": "maxsus Short: yangi 'countdown' format"
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "Happy New Year! 15 Friends Turn Into Moxi 🎆 #shorts",
+        "slot": "2027-01-01T15:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "featured": "moxi"
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "All 15 Santas Become Leafy... Who's Last? 🎄 #shorts",
+        "slot": "2027-01-02T13:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "featured": "leafy"
+      },
+      {
+        "file": null,
+        "style": "odd",
+        "title": "Find The Odd Santa in 3 Seconds! 🎅 #shorts",
+        "slot": "2027-01-02T15:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "featured": "coree"
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "Mintz Takes Over 15 Santas! 😱🎄 #shorts",
+        "slot": "2027-01-03T13:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "featured": "mintz"
+      },
+      {
+        "file": null,
+        "style": "band",
+        "title": "Build A New Year Band, One By One! 🎆🥁 #shorts",
+        "slot": "2027-01-03T15:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "members": [
+          "bongo",
+          "saxo",
+          "pluma",
+          "nova",
+          "grimm",
+          "uku"
+        ]
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "Snowy Color Party: All 15 Turn Into Nova! ❄️ #shorts",
+        "slot": "2027-01-04T13:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "featured": "nova"
+      },
+      {
+        "file": null,
+        "style": "game",
+        "title": "Make The New Year Beat! 7 Sounds 🎆🎧 #shorts",
+        "slot": "2027-01-04T15:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "members": [
+          "zappi",
+          "leafy",
+          "rexo",
+          "mintz",
+          "brie",
+          "barky",
+          "nova"
+        ]
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "15 Friends Turn Into Santa Bongo! 🥁🎄 #shorts",
+        "slot": "2027-01-05T13:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "featured": "bongo"
+      },
+      {
+        "file": null,
+        "style": "hero",
+        "title": "Guess The Holiday Mystery Friend! 🎁 #shorts",
+        "slot": "2027-01-05T15:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "featured": "coree"
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "Wait For It... All 15 Become Saxo! 🎷❄️ #shorts",
+        "slot": "2027-01-06T13:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "featured": "saxo"
+      },
+      {
+        "file": null,
+        "style": "mix",
+        "title": "5 Snowy Friends Wake Up And Sing! ❄️🎶 #shorts",
+        "slot": "2027-01-06T15:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "members": [
+          "pluma",
+          "grimm",
+          "zappi",
+          "uku",
+          "brie"
+        ]
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "Last Christmas Party: All Turn Into Brie! 🧀🎄 #shorts",
+        "slot": "2027-01-07T13:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "featured": "brie"
+      },
+      {
+        "file": null,
+        "style": "shadow",
+        "title": "Whose Shadow Is Under The Snow? ❄️🕵️ #shorts",
+        "slot": "2027-01-07T15:00:00Z",
+        "approved": true,
+        "theme": "newyear",
+        "featured": "leafy"
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "ALL 15 Turned Into Rexo?! 😱🎨 #shorts",
+        "slot": "2027-01-08T13:00:00Z",
+        "approved": true,
+        "featured": "rexo"
+      },
+      {
+        "file": null,
+        "style": "odd",
+        "title": "Find the Odd One in 3 Seconds! 👀 #shorts",
+        "slot": "2027-01-08T15:00:00Z",
+        "approved": true,
+        "featured": "moxi"
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "15 Friends Become Pluma... Who's Last? 🎨 #shorts",
+        "slot": "2027-01-09T13:00:00Z",
+        "approved": true,
+        "featured": "pluma"
+      },
+      {
+        "file": null,
+        "style": "hero",
+        "title": "Who Is This New Friend? 🤔 Guess in 3 Seconds! #shorts",
+        "slot": "2027-01-09T15:00:00Z",
+        "approved": true,
+        "featured": "zappi"
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "Uku Takes Over All 15 Friends! 😳🎨 #shorts",
+        "slot": "2027-01-10T13:00:00Z",
+        "approved": true,
+        "featured": "uku"
+      },
+      {
+        "file": null,
+        "style": "game",
+        "title": "Build The Perfect Beat With 7 Friends! 🎧 #shorts",
+        "slot": "2027-01-10T15:00:00Z",
+        "approved": true,
+        "members": [
+          "coree",
+          "bloop",
+          "tiko",
+          "uku",
+          "moxi",
+          "saxo",
+          "grimm"
+        ]
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "Wait For The Last One... All Barky! 🎨 #shorts",
+        "slot": "2027-01-11T13:00:00Z",
+        "approved": true,
+        "featured": "barky"
+      },
+      {
+        "file": null,
+        "style": "hero",
+        "title": "Secret Character Revealed... It's Moxi! 😱 #shorts",
+        "slot": "2027-01-11T15:00:00Z",
+        "approved": true,
+        "featured": "moxi"
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "I Turned 15 Friends Into Coree! 🎨 #shorts",
+        "slot": "2027-01-12T13:00:00Z",
+        "approved": true,
+        "featured": "coree"
+      },
+      {
+        "file": null,
+        "style": "mix",
+        "title": "5 Sleepy Friends Make A Song! 😴🎶 #shorts",
+        "slot": "2027-01-12T15:00:00Z",
+        "approved": true,
+        "members": [
+          "leafy",
+          "rexo",
+          "bongo",
+          "nova",
+          "tiko"
+        ]
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "One By One They Become Zappi! 😱 #shorts",
+        "slot": "2027-01-13T13:00:00Z",
+        "approved": true,
+        "featured": "zappi"
+      },
+      {
+        "file": null,
+        "style": "band",
+        "title": "6 Friends Build a Band! 🎸 #shorts",
+        "slot": "2027-01-13T15:00:00Z",
+        "approved": true,
+        "members": [
+          "uku",
+          "barky",
+          "zappi",
+          "mintz",
+          "coree",
+          "moxi"
+        ]
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "15 Colors → 1 Grimm! Watch Till The End 🎨 #shorts",
+        "slot": "2027-01-14T13:00:00Z",
+        "approved": true,
+        "featured": "grimm"
+      },
+      {
+        "file": null,
+        "style": "hero",
+        "title": "Can You Guess Who Is Hiding? 🕵️ 3 Seconds! #shorts",
+        "slot": "2027-01-14T15:00:00Z",
+        "approved": true,
+        "featured": "leafy"
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "Everyone Is Bloop Now?! 🎨😂 #shorts",
+        "slot": "2027-01-15T13:00:00Z",
+        "approved": true,
+        "featured": "bloop"
+      },
+      {
+        "file": null,
+        "style": "shadow",
+        "title": "Guess the Shadow in 3 Seconds! 🕵️ #shorts",
+        "slot": "2027-01-15T15:00:00Z",
+        "approved": true,
+        "featured": "mintz"
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "ALL 15 Turned Into Tiko?! 😱🎨 #shorts",
+        "slot": "2027-01-16T13:00:00Z",
+        "approved": true,
+        "featured": "tiko"
+      },
+      {
+        "file": null,
+        "style": "hero",
+        "title": "Meet Bongo! The New Coree Crew Friend 🎉 #shorts",
+        "slot": "2027-01-16T15:00:00Z",
+        "approved": true,
+        "featured": "bongo"
+      },
+      {
+        "file": null,
         "style": "compilation",
-        "format": "long",
-        "thumbnail": "thumbnails/coree-compilation-1.jpg",
-        "title": "15 Friends Change Color! 🎨 + 50 More Surprises | Coree Crew Compilation #1",
+        "title": "New Year Party! 🎄 15 Santas + 50 Surprises | Coree Crew Compilation #2",
         "slot": "2027-01-02T11:00:00Z",
         "approved": true,
-        "approvedOn": "2026-12-13",
-        "upload_on": "2026-12-17",
-        "title_old": "15 Friends Change Color! 🎨 Color Party, New Characters & Make the Beat | Coree Crew Compilation #1",
-        "note": "fayl yo'qolgan: 01-02 dan oldin qayta yig'ilsin (Yangi yil sahnalari bilan)"
+        "theme": "newyear",
+        "n": 2,
+        "thumbnail": "thumbnails/coree-compilation-2.jpg",
+        "note": "payshanba kuni tayyorla: ~54 sahna CREW_OUTRO=0 CREW_THEME=newyear"
       },
       {
         "file": null,
-        "style": "party",
-        "title": "I Turned 15 Friends Into Uku! 🎨 #shorts",
-        "slot": null,
+        "style": "compilation",
+        "title": "15 Friends Change Color! 🎨 + 50 More Surprises | Coree Crew Compilation #3",
+        "slot": "2027-01-09T11:00:00Z",
         "approved": true,
-        "approvedOn": "2026-12-14",
-        "featured": "uku",
-        "note": "keyin qayta render (newyear)"
+        "n": 3,
+        "thumbnail": "thumbnails/coree-compilation-3.jpg",
+        "note": "payshanba kuni tayyorla: ~54 sahna CREW_OUTRO=0"
       },
       {
         "file": null,
-        "style": "party",
-        "title": "One By One They Become Barky! 😱 #shorts",
-        "slot": null,
+        "style": "compilation",
+        "title": "Every Color Party Ever! 🎨 Best Coree Crew Moments | Compilation #4",
+        "slot": "2027-01-16T11:00:00Z",
         "approved": true,
-        "approvedOn": "2026-12-14",
-        "featured": "barky",
-        "note": "keyin qayta render (newyear)"
+        "n": 4,
+        "thumbnail": "thumbnails/coree-compilation-4.jpg",
+        "note": "payshanba kuni tayyorla: ~54 sahna CREW_OUTRO=0"
       }
     ],
     "hero_featured": [
@@ -669,6 +980,84 @@
         "grimm",
         "brie",
         "nova"
+      ],
+      [
+        "pluma",
+        "moxi",
+        "bongo",
+        "coree"
+      ],
+      [
+        "tiko",
+        "brie",
+        "barky",
+        "uku"
+      ],
+      [
+        "rexo",
+        "leafy",
+        "mintz",
+        "bloop"
+      ],
+      [
+        "uku",
+        "zappi",
+        "barky",
+        "leafy"
+      ],
+      [
+        "nova",
+        "moxi",
+        "bongo",
+        "rexo"
+      ],
+      [
+        "saxo",
+        "pluma",
+        "zappi",
+        "brie"
+      ],
+      [
+        "saxo",
+        "mintz",
+        "grimm",
+        "coree"
+      ],
+      [
+        "barky",
+        "nova",
+        "uku",
+        "grimm"
+      ],
+      [
+        "tiko",
+        "bloop",
+        "mintz",
+        "uku"
+      ],
+      [
+        "brie",
+        "zappi",
+        "pluma",
+        "moxi"
+      ],
+      [
+        "rexo",
+        "bloop",
+        "coree",
+        "leafy"
+      ],
+      [
+        "tiko",
+        "saxo",
+        "pluma",
+        "bongo"
+      ],
+      [
+        "barky",
+        "bloop",
+        "brie",
+        "leafy"
       ]
     ],
     "videos": [
@@ -912,6 +1301,175 @@
         "approved": true,
         "minutes": 6,
         "note": "--minutes 6, render 12-30 da"
+      },
+      {
+        "file": null,
+        "lanes": [
+          "pluma",
+          "moxi",
+          "bongo",
+          "coree"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-17.jpg",
+        "title": "First Race of 2027! 💗 vs 🟣 vs 🥁 vs 🩵 | Race #17 🎆",
+        "slot": "2027-01-02T16:00:00Z",
+        "approved": true
+      },
+      {
+        "file": null,
+        "lanes": [
+          "tiko",
+          "brie",
+          "barky",
+          "uku"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-18.jpg",
+        "title": "New Year Race #18 🎆 🧡 vs 🧀 vs 🌳 vs 🎸 — Pick Yours!",
+        "slot": "2027-01-03T16:00:00Z",
+        "approved": true
+      },
+      {
+        "file": null,
+        "lanes": [
+          "rexo",
+          "leafy",
+          "mintz",
+          "bloop"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-19.jpg",
+        "title": "🔴 vs 🌱 vs 🍬 vs 💙 | Which Color Wins in 2027? Race #19",
+        "slot": "2027-01-04T16:00:00Z",
+        "approved": true
+      },
+      {
+        "file": null,
+        "lanes": [
+          "uku",
+          "zappi",
+          "barky",
+          "leafy"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-20.jpg",
+        "title": "Snow Race! ❄️ 🎸 vs ⚡ vs 🌳 vs 🌱 | Neon Hop #20",
+        "slot": "2027-01-05T16:00:00Z",
+        "approved": true
+      },
+      {
+        "file": null,
+        "lanes": [
+          "nova",
+          "moxi",
+          "bongo",
+          "rexo"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-21.jpg",
+        "title": "⚪ vs 🟣 vs 🥁 vs 🔴 | Only 1 Wins The Holiday Race! #21 🎆",
+        "slot": "2027-01-06T16:00:00Z",
+        "approved": true
+      },
+      {
+        "file": null,
+        "lanes": [
+          "saxo",
+          "pluma",
+          "zappi",
+          "brie"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-22.jpg",
+        "title": "Last Holiday Race! 🎄 🎷 vs 💗 vs ⚡ vs 🧀 | Race #22",
+        "slot": "2027-01-07T16:00:00Z",
+        "approved": true
+      },
+      {
+        "file": null,
+        "lanes": [
+          "saxo",
+          "mintz",
+          "grimm",
+          "coree"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-23.jpg",
+        "title": "Pick Your Color! 🎷 vs 🍬 vs ⚫ vs 🩵 | Neon Hop Race #23 🏁",
+        "slot": "2027-01-09T16:00:00Z",
+        "approved": true
+      },
+      {
+        "file": null,
+        "lanes": [
+          "barky",
+          "nova",
+          "uku",
+          "grimm"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-24.jpg",
+        "title": "Which Ball Wins? 🌳 vs ⚪ vs 🎸 vs ⚫ | Neon Race #24 🏁",
+        "slot": "2027-01-10T16:00:00Z",
+        "approved": true
+      },
+      {
+        "file": null,
+        "lanes": [
+          "tiko",
+          "bloop",
+          "mintz",
+          "uku"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-25.jpg",
+        "title": "🧡 vs 💙 vs 🍬 vs 🎸 | Only 1 Can Win! Neon Hop Race #25",
+        "slot": "2027-01-11T16:00:00Z",
+        "approved": true
+      },
+      {
+        "file": null,
+        "lanes": [
+          "brie",
+          "zappi",
+          "pluma",
+          "moxi"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-26.jpg",
+        "title": "Choose Before The Start! 🧀 vs ⚡ vs 💗 vs 🟣 | Race #26 🏁",
+        "slot": "2027-01-12T16:00:00Z",
+        "approved": true
+      },
+      {
+        "file": null,
+        "lanes": [
+          "rexo",
+          "bloop",
+          "coree",
+          "leafy"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-27.jpg",
+        "title": "Who Finishes First? 🔴 vs 💙 vs 🩵 vs 🌱 | Neon Hop #27 🏆",
+        "slot": "2027-01-13T16:00:00Z",
+        "approved": true
+      },
+      {
+        "file": null,
+        "lanes": [
+          "tiko",
+          "saxo",
+          "pluma",
+          "bongo"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-28.jpg",
+        "title": "Pick Your Color! 🧡 vs 🎷 vs 💗 vs 🥁 | Neon Hop Race #28 🏁",
+        "slot": "2027-01-14T16:00:00Z",
+        "approved": true
+      },
+      {
+        "file": null,
+        "lanes": [
+          "barky",
+          "bloop",
+          "brie",
+          "leafy"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-29.jpg",
+        "title": "Which Ball Wins? 🌳 vs 💙 vs 🧀 vs 🌱 | Neon Race #29 🏁",
+        "slot": "2027-01-16T16:00:00Z",
+        "approved": true
       }
     ],
     "thumbnails_set": [
