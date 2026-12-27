@@ -647,7 +647,7 @@
         ]
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_brie_01-07.mp4",
         "style": "party",
         "title": "Last Christmas Party: All Turn Into Brie! 🧀🎄 #shorts",
         "slot": "2027-01-07T13:00:00Z",
@@ -656,7 +656,7 @@
         "featured": "brie"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/shadow_leafy_01-07.mp4",
         "style": "shadow",
         "title": "Whose Shadow Is Under The Snow? ❄️🕵️ #shorts",
         "slot": "2027-01-07T15:00:00Z",
@@ -665,7 +665,7 @@
         "featured": "leafy"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_rexo_01-08.mp4",
         "style": "party",
         "title": "ALL 15 Turned Into Rexo?! 😱🎨 #shorts",
         "slot": "2027-01-08T13:00:00Z",
@@ -673,7 +673,7 @@
         "featured": "rexo"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/odd_moxi_01-08.mp4",
         "style": "odd",
         "title": "Find the Odd One in 3 Seconds! 👀 #shorts",
         "slot": "2027-01-08T15:00:00Z",
@@ -681,7 +681,7 @@
         "featured": "moxi"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_pluma_01-09.mp4",
         "style": "party",
         "title": "15 Friends Become Pluma... Who's Last? 🎨 #shorts",
         "slot": "2027-01-09T13:00:00Z",
@@ -689,7 +689,7 @@
         "featured": "pluma"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hero_zappi_01-09.mp4",
         "style": "hero",
         "title": "Who Is This New Friend? 🤔 Guess in 3 Seconds! #shorts",
         "slot": "2027-01-09T15:00:00Z",
@@ -859,6 +859,49 @@
         "n": 4,
         "thumbnail": "thumbnails/coree-compilation-4.jpg",
         "note": "payshanba kuni tayyorla: ~54 sahna CREW_OUTRO=0"
+      },
+      {
+        "file": null,
+        "style": "party",
+        "title": "15 Friends Become Mintz... Who's Last? 🎨 #shorts",
+        "slot": "2027-01-10T16:00:00Z",
+        "approved": true,
+        "note": "audit: eng kuchli format, HopNova o'rniga 21:00",
+        "featured": "mintz"
+      },
+      {
+        "file": null,
+        "style": "game",
+        "title": "Which Sound Is Your Favorite? 7 Friends 🎶 #shorts",
+        "slot": "2027-01-11T16:00:00Z",
+        "approved": true,
+        "note": "audit: eng kuchli format, HopNova o'rniga 21:00",
+        "members": [
+          "pluma",
+          "nova",
+          "grimm",
+          "bongo",
+          "zappi",
+          "leafy",
+          "brie"
+        ]
+      },
+      {
+        "file": null,
+        "style": "game",
+        "title": "7 Friends Make 1 Song! Wait For The Drop 🎶 #shorts",
+        "slot": "2027-01-13T16:00:00Z",
+        "approved": true,
+        "note": "audit: eng kuchli format, HopNova o'rniga 21:00",
+        "members": [
+          "rexo",
+          "saxo",
+          "moxi",
+          "tiko",
+          "barky",
+          "coree",
+          "uku"
+        ]
       }
     ],
     "hero_featured": [
@@ -1023,28 +1066,10 @@
         "coree"
       ],
       [
-        "barky",
-        "nova",
-        "uku",
-        "grimm"
-      ],
-      [
-        "tiko",
-        "bloop",
-        "mintz",
-        "uku"
-      ],
-      [
         "brie",
         "zappi",
         "pluma",
         "moxi"
-      ],
-      [
-        "rexo",
-        "bloop",
-        "coree",
-        "leafy"
       ],
       [
         "tiko",
@@ -1353,7 +1378,7 @@
         "approved": true
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_21.mp4",
         "lanes": [
           "nova",
           "moxi",
@@ -1366,7 +1391,7 @@
         "approved": true
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_22.mp4",
         "lanes": [
           "saxo",
           "pluma",
@@ -1379,7 +1404,7 @@
         "approved": true
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_23.mp4",
         "lanes": [
           "saxo",
           "mintz",
@@ -1394,53 +1419,14 @@
       {
         "file": null,
         "lanes": [
-          "barky",
-          "nova",
-          "uku",
-          "grimm"
-        ],
-        "thumbnail": "thumbnails/hopnova-race-24.jpg",
-        "title": "Which Ball Wins? 🌳 vs ⚪ vs 🎸 vs ⚫ | Neon Race #24 🏁",
-        "slot": "2027-01-10T16:00:00Z",
-        "approved": true
-      },
-      {
-        "file": null,
-        "lanes": [
-          "tiko",
-          "bloop",
-          "mintz",
-          "uku"
-        ],
-        "thumbnail": "thumbnails/hopnova-race-25.jpg",
-        "title": "🧡 vs 💙 vs 🍬 vs 🎸 | Only 1 Can Win! Neon Hop Race #25",
-        "slot": "2027-01-11T16:00:00Z",
-        "approved": true
-      },
-      {
-        "file": null,
-        "lanes": [
           "brie",
           "zappi",
           "pluma",
           "moxi"
         ],
-        "thumbnail": "thumbnails/hopnova-race-26.jpg",
-        "title": "Choose Before The Start! 🧀 vs ⚡ vs 💗 vs 🟣 | Race #26 🏁",
+        "thumbnail": "thumbnails/hopnova-race-24.jpg",
+        "title": "🧀 vs ⚡ vs 💗 vs 🟣 | Only 1 Can Win! Neon Hop Race #24",
         "slot": "2027-01-12T16:00:00Z",
-        "approved": true
-      },
-      {
-        "file": null,
-        "lanes": [
-          "rexo",
-          "bloop",
-          "coree",
-          "leafy"
-        ],
-        "thumbnail": "thumbnails/hopnova-race-27.jpg",
-        "title": "Who Finishes First? 🔴 vs 💙 vs 🩵 vs 🌱 | Neon Hop #27 🏆",
-        "slot": "2027-01-13T16:00:00Z",
         "approved": true
       },
       {
@@ -1451,8 +1437,8 @@
           "pluma",
           "bongo"
         ],
-        "thumbnail": "thumbnails/hopnova-race-28.jpg",
-        "title": "Pick Your Color! 🧡 vs 🎷 vs 💗 vs 🥁 | Neon Hop Race #28 🏁",
+        "thumbnail": "thumbnails/hopnova-race-25.jpg",
+        "title": "Choose Before The Start! 🧡 vs 🎷 vs 💗 vs 🥁 | Race #25 🏁",
         "slot": "2027-01-14T16:00:00Z",
         "approved": true
       },
@@ -1464,8 +1450,8 @@
           "brie",
           "leafy"
         ],
-        "thumbnail": "thumbnails/hopnova-race-29.jpg",
-        "title": "Which Ball Wins? 🌳 vs 💙 vs 🧀 vs 🌱 | Neon Race #29 🏁",
+        "thumbnail": "thumbnails/hopnova-race-26.jpg",
+        "title": "Which Ball Wins? 🌳 vs 💙 vs 🧀 vs 🌱 | Neon Race #26 🏁",
         "slot": "2027-01-16T16:00:00Z",
         "approved": true
       }
@@ -1473,7 +1459,7 @@
     "thumbnails_set": [
       "PALdKmbHI2o"
     ],
-    "note": "2026-11-28: Shorts to'xtatildi (audit: 0-6 ko'rish). Seshanba va shanba 21:00 da uzun poyga."
+    "note": "2026-12-27 audit: 3.5-daq. poygalar 0-2 ko'rish oladi. 2027-01-10 dan haftasiga 3 poyga (se, pa, sh 21:00); bo'shagan slotlar Sprunki Core'ga."
   },
   "vidiq_limit_note": "vidIQ bepul tarif: kuniga jami 3 ta YouTube yuklash (ikkala kanal uchun birga), 08:00Z da yangilanadi",
   "hidden_reuploads": [

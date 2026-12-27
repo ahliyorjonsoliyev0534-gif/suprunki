@@ -11,7 +11,7 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 
 ## Kunma-kun jadval (Toshkent vaqti)
 
-| Sana | 16:00 | 18:00 Sprunki Core | 20:00 Sprunki Core | 21:00 HopNova |
+| Sana | 16:00 | 18:00 Sprunki Core | 20:00 Sprunki Core | 21:00 HopNova (yoki Sprunki Core ⭐) |
 |---|---|---|---|---|
 | 12-28 Du |  | ✅ 15 Friends Turn Into Santa Zappi! 🎄 | ✅ Make A Christmas Beat With 7 Friends! 🎄🎧 | ✅ Pick Your Color! 🟣 vs 🔵 vs 🟢 vs 💗 / New Year Race #13 🎆 |
 | 12-29 Se |  | 15 Friends Become Santa Grimm... Who's Last? 🎄 | A New Friend Arrives For Christmas! 🎁 Guess Who? | Nova vs Leafy vs Rexo vs Mintz! Who Wins? / New Year Race #14 🎆 |
@@ -26,20 +26,20 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 | 01-07 Pa |  | Last Christmas Party: All Turn Into Brie! 🧀🎄 | Whose Shadow Is Under The Snow? ❄️🕵️ | Last Holiday Race! 🎄 🎷 vs 💗 vs ⚡ vs 🧀 / Race #22 |
 | 01-08 Ju |  | ALL 15 Turned Into Rexo?! 😱🎨 | Find the Odd One in 3 Seconds! 👀 | — |
 | 01-09 Sh | 15 Friends Change Color! 🎨 + 50 More Surprises / Coree Crew Compilation #3 | 15 Friends Become Pluma... Who's Last? 🎨 | Who Is This New Friend? 🤔 Guess in 3 Seconds! | Pick Your Color! 🎷 vs 🍬 vs ⚫ vs 🩵 / Neon Hop Race #23 🏁 |
-| 01-10 Ya |  | Uku Takes Over All 15 Friends! 😳🎨 | Build The Perfect Beat With 7 Friends! 🎧 | Which Ball Wins? 🌳 vs ⚪ vs 🎸 vs ⚫ / Neon Race #24 🏁 |
-| 01-11 Du |  | Wait For The Last One... All Barky! 🎨 | Secret Character Revealed... It's Moxi! 😱 | 🧡 vs 💙 vs 🍬 vs 🎸 / Only 1 Can Win! Neon Hop Race #25 |
-| 01-12 Se |  | I Turned 15 Friends Into Coree! 🎨 | 5 Sleepy Friends Make A Song! 😴🎶 | Choose Before The Start! 🧀 vs ⚡ vs 💗 vs 🟣 / Race #26 🏁 |
-| 01-13 Ch |  | One By One They Become Zappi! 😱 | 6 Friends Build a Band! 🎸 | Who Finishes First? 🔴 vs 💙 vs 🩵 vs 🌱 / Neon Hop #27 🏆 |
-| 01-14 Pa |  | 15 Colors → 1 Grimm! Watch Till The End 🎨 | Can You Guess Who Is Hiding? 🕵️ 3 Seconds! | Pick Your Color! 🧡 vs 🎷 vs 💗 vs 🥁 / Neon Hop Race #28 🏁 |
+| 01-10 Ya |  | Uku Takes Over All 15 Friends! 😳🎨 | Build The Perfect Beat With 7 Friends! 🎧 | ⭐ 15 Friends Become Mintz... Who's Last? 🎨 |
+| 01-11 Du |  | Wait For The Last One... All Barky! 🎨 | Secret Character Revealed... It's Moxi! 😱 | ⭐ Which Sound Is Your Favorite? 7 Friends 🎶 |
+| 01-12 Se |  | I Turned 15 Friends Into Coree! 🎨 | 5 Sleepy Friends Make A Song! 😴🎶 | 🧀 vs ⚡ vs 💗 vs 🟣 / Only 1 Can Win! Neon Hop Race #24 |
+| 01-13 Ch |  | One By One They Become Zappi! 😱 | 6 Friends Build a Band! 🎸 | ⭐ 7 Friends Make 1 Song! Wait For The Drop 🎶 |
+| 01-14 Pa |  | 15 Colors → 1 Grimm! Watch Till The End 🎨 | Can You Guess Who Is Hiding? 🕵️ 3 Seconds! | Choose Before The Start! 🧡 vs 🎷 vs 💗 vs 🥁 / Race #25 🏁 |
 | 01-15 Ju |  | Everyone Is Bloop Now?! 🎨😂 | Guess the Shadow in 3 Seconds! 🕵️ | — |
-| 01-16 Sh | Best Color Parties! 🎨 Top Coree Crew Moments / Compilation #4 | ALL 15 Turned Into Tiko?! 😱🎨 | Meet Bongo! The New Coree Crew Friend 🎉 | Which Ball Wins? 🌳 vs 💙 vs 🧀 vs 🌱 / Neon Race #29 🏁 |
+| 01-16 Sh | Best Color Parties! 🎨 Top Coree Crew Moments / Compilation #4 | ALL 15 Turned Into Tiko?! 😱🎨 | Meet Bongo! The New Coree Crew Friend 🎉 | Which Ball Wins? 🌳 vs 💙 vs 🧀 vs 🌱 / Neon Race #26 🏁 |
 
 ## Sanali vazifalar
 - [x] 12-27: Yangi yil mavzusi (qor, Santa qalpog'i) va "Countdown to 2027" formati qo'shildi
-- [ ] 12-28 (00:38 dan keyin): vidIQ krediti → Sprunki Core auditi + top videolar/trafik manbalari; natija shu faylga
+- [x] 12-27 19:40Z: audit bajarildi (pastda "Audit xulosasi"); navbat 01-10 dan moslashtirildi
 - [ ] 12-28 (dushanba): haftalik hisobot
 - [ ] 12-30: Mega Race #16 (6 daq.) tayyor bo'lsin
-- [ ] 12-31 (payshanba): kompilyatsiya #2 uchun ~54 ta Yangi yil sahnasini render qil (CREW_OUTRO=0 CREW_THEME=newyear) + muqova
+- [x] 12-27: kompilyatsiya #2 tayyor (8:20, 56 sahna, thumbnails/coree-compilation-2.jpg) — ~54 ta Yangi yil sahnasini render qil (CREW_OUTRO=0 CREW_THEME=newyear) + muqova
 - [ ] 01-04 (dushanba): haftalik hisobot
 - [ ] 01-05: audit natijasiga ko'ra eng yaxshi formatlar ko'paytiriladi, eng ko'p ko'rilgan Short'ning "Part 2" si
 - [ ] 01-07 (payshanba): kompilyatsiya #3 sahnalari (oddiy mavzu)
@@ -47,6 +47,15 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 - [ ] 01-11 (dushanba): haftalik hisobot
 - [ ] 01-14 (payshanba): kompilyatsiya #4 sahnalari; oylik hisobot (docs/plan-2026-12.md)
 - [ ] 01-16: keyingi 20 kunlik reja
+
+## Audit xulosasi (2026-12-27, vidIQ)
+- Sprunki Core Shorts: 30 kunda 25.5K ko'rish (oldingi 30 kun 683), +16 obunachi. Trafikning 94% — Shorts feed.
+- Eng kuchli: Color Party (Nova 7.7K, Brie 2.7K, Saxo 2.1K) va Make the Beat (5.5K, 69× odatiydan). Bongo party: 2.8 obunachi / 1K ko'rish (eng yaxshi konversiya).
+- Kuchsizroq: mix (2.4K, 0 obunachi), hero (1.1K).
+- Ko'rishlar faqat video chiqqan kunlari keladi (12-13…12-16 cho'qqi) → har kuni uzluksiz yuklash eng muhim.
+- Uzun videolar (eski kompilyatsiya/quiz) deyarli 0 ko'rish → shanba kompilyatsiyasi sinov sifatida qoladi, 01-09 natijasiga qarab davom/to'xtatish.
+- HopNova: 30 kunda poygalar 0–2 ko'rish, 0 obunachi. → 01-10 dan haftasiga 3 poyga (se, pa, sh), bo'shagan 21:00 slotlarda Sprunki Core party/game (⭐).
+- YPP: 1K obunachi + 10M Shorts ko'rish (90 kun) yoki 4K soat; 2027-02-01 dan 20M / 8K. Hozir 449 obunachi — asosiy maqsad: obunachi.
 
 ## Natijalar jurnali
 - 2026-12-27: Sprunki Core 449 obunachi / 193 176 ko'rish; HopNova 10 / 7 839
