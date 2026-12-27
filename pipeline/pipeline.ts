@@ -291,6 +291,7 @@ export const makeCrew = async (opts: {
     pickIndex: seed % 3,
     sfx: process.env.CREW_SFX !== "0",
     outroFrames,
+    theme: process.env.CREW_THEME === "newyear" ? "newyear" : undefined,
   };
   if (props.sfx) {
     const { writeSfxLibrary } = await import("./sfx");

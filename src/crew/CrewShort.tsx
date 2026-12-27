@@ -13,7 +13,7 @@ import {
 import { Background } from "../components/Background";
 import { TITLE_FONT } from "../fonts";
 import { CREW, memberById, PARTY_COLORS } from "./characters";
-import { CrewSvg } from "./CrewSvg";
+import { CrewSvg, CrewThemeContext } from "./CrewSvg";
 import { CREW_BEATS, type CrewProps } from "./types";
 
 export { CREW_BEATS, type CrewProps, type CrewStyle } from "./types";
@@ -1389,6 +1389,34 @@ const SubscribeOutro: React.FC<{ featured: string; frames: number; sfx?: boolean
 };
 
 // ------------------------------------------------------------------ root
+/** Yangi yil mavzusi: yog'ayotgan qor (deterministik, har kadrda bir xil) */
+const Snow: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { width, height } = useVideoConfig();
+  const flakes = useMemo(
+    () =>
+      Array.from({ length: 70 }, (_, i) => {
+        const r = (n: number) => ((Math.sin(i * 127.1 + n * 311.7) * 43758.5453) % 1 + 1) % 1;
+        return { x: r(1), y: r(2), size: 6 + r(3) * 14, speed: 1.5 + r(4) * 3, drift: r(5) * 6.28 };
+      }),
+    [],
+  );
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      {flakes.map((f, i) => {
+        const y = ((f.y * height + frame * f.speed) % (height + 40)) - 20;
+        const x = f.x * width + Math.sin(frame / 30 + f.drift) * 24;
+        return (
+          <div
+            key={i}
+            style={{ position: "absolute", left: x, top: y, width: f.size, height: f.size, borderRadius: "50%", background: "white", opacity: 0.85, boxShadow: "0 0 8px rgba(255,255,255,0.8)" }}
+          />
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
 export const CrewShort: React.FC<CrewProps> = (props) => {
   const { durationInFrames, fps } = useVideoConfig();
   const content = useMemo(() => {
@@ -1406,8 +1434,10 @@ export const CrewShort: React.FC<CrewProps> = (props) => {
   }, [props]);
 
   return (
+    <CrewThemeContext.Provider value={props.theme}>
     <AbsoluteFill style={{ backgroundColor: "black" }}>
       {content}
+      {props.theme === "newyear" ? <Snow /> : null}
       {props.sfx
         ? sfxEvents(props.style).map((e, i) => {
             const from = Math.max(0, Math.round(e.beat * ((fps * 60) / props.bpm)));
@@ -1445,6 +1475,7 @@ export const CrewShort: React.FC<CrewProps> = (props) => {
         </Sequence>
       ) : null}
     </AbsoluteFill>
+    </CrewThemeContext.Provider>
   );
 };
 

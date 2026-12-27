@@ -4,6 +4,17 @@ import { InstrumentSvg } from "./InstrumentSvg";
 
 export type CrewLook = "normal" | "horror";
 
+/** CrewShort mavzusi (masalan "newyear") — har bir qahramonga Santa qalpog'i qo'shadi */
+export const CrewThemeContext = React.createContext<string | undefined>(undefined);
+
+const SantaHat: React.FC<{ ink: string }> = ({ ink }) => (
+  <g stroke={ink} strokeWidth={6} strokeLinejoin="round">
+    <path d="M48 96 C52 50 96 18 150 22 C160 24 164 34 156 40 C130 44 150 70 152 96 Z" fill="#E3262E" />
+    <rect x={38} y={82} width={124} height={26} rx={13} fill="#FFFFFF" />
+    <circle cx={160} cy={30} r={15} fill="#FFFFFF" />
+  </g>
+);
+
 type Props = {
   member: CrewMember;
   size: number;
@@ -104,7 +115,9 @@ export const CrewSvg: React.FC<Props> = ({
       <InstrumentSvg member={member} size={size} colorOverride={colorOverride} look={look} mouthOpen={mouthOpen} blink={blink} lookX={lookX} mood={mood} />
     );
   }
+  const theme = React.useContext(CrewThemeContext);
   const horror = look === "horror";
+  const santa = theme === "newyear" && !horror;
   const ink = horror ? "#FF2E2E" : "#111";
   const body = horror ? "#0B0B0B" : colorOverride ?? member.color;
   const accent = horror ? "#0B0B0B" : member.accent;
@@ -149,9 +162,10 @@ export const CrewSvg: React.FC<Props> = ({
 
   return (
     <svg width={size} height={size * 1.3} viewBox="0 0 200 260" style={{ overflow: "visible", display: "block" }}>
-      {member.accessory !== "headphones" ? <AccessoryShape type={member.accessory} accent={accent} ink={ink} body={body} /> : null}
+      {member.accessory !== "headphones" && !santa ? <AccessoryShape type={member.accessory} accent={accent} ink={ink} body={body} /> : null}
       <rect x={40} y={70} width={120} height={184} rx={60} fill={body} stroke={ink} strokeWidth={7} />
       {member.accessory === "headphones" ? <AccessoryShape type="headphones" accent={accent} ink={ink} body={body} /> : null}
+      {santa ? <SantaHat ink={ink} /> : null}
       {!horror ? (
         <g>
           <ellipse cx={64} cy={160} rx={11} ry={6} fill="#FF7AD9" opacity={0.6} />

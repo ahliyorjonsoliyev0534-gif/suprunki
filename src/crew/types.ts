@@ -18,6 +18,8 @@ export type CrewProps = {
   sfx?: boolean;
   /** Oxirgi N kadr: "SUBSCRIBE" chaqiruvi (durationInFrames ichida) */
   outroFrames?: number;
+  /** Bayram mavzusi: "newyear" = qor yog'adi, qahramonlarda Santa qalpog'i */
+  theme?: "newyear";
 };
 
 /** Har bir format necha zarbdan (beat) iborat */
