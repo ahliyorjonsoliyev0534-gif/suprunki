@@ -527,7 +527,7 @@
         "featured": "coree"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_moxi_01-01.mp4",
         "style": "party",
         "title": "Happy New Year! 15 Friends Turn Into Moxi 🎆 #shorts",
         "slot": "2027-01-01T15:00:00Z",
@@ -536,7 +536,7 @@
         "featured": "moxi"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_leafy_01-02.mp4",
         "style": "party",
         "title": "All 15 Santas Become Leafy... Who's Last? 🎄 #shorts",
         "slot": "2027-01-02T13:00:00Z",
@@ -545,7 +545,7 @@
         "featured": "leafy"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/odd_coree_01-02.mp4",
         "style": "odd",
         "title": "Find The Odd Santa in 3 Seconds! 🎅 #shorts",
         "slot": "2027-01-02T15:00:00Z",
@@ -554,7 +554,7 @@
         "featured": "coree"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_mintz_01-03.mp4",
         "style": "party",
         "title": "Mintz Takes Over 15 Santas! 😱🎄 #shorts",
         "slot": "2027-01-03T13:00:00Z",
@@ -563,7 +563,7 @@
         "featured": "mintz"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/band_grp_01-03.mp4",
         "style": "band",
         "title": "Build A New Year Band, One By One! 🎆🥁 #shorts",
         "slot": "2027-01-03T15:00:00Z",
@@ -579,7 +579,7 @@
         ]
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_nova_01-04.mp4",
         "style": "party",
         "title": "Snowy Color Party: All 15 Turn Into Nova! ❄️ #shorts",
         "slot": "2027-01-04T13:00:00Z",
@@ -588,7 +588,7 @@
         "featured": "nova"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/game_grp_01-04.mp4",
         "style": "game",
         "title": "Make The New Year Beat! 7 Sounds 🎆🎧 #shorts",
         "slot": "2027-01-04T15:00:00Z",
@@ -605,7 +605,7 @@
         ]
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_bongo_01-05.mp4",
         "style": "party",
         "title": "15 Friends Turn Into Santa Bongo! 🥁🎄 #shorts",
         "slot": "2027-01-05T13:00:00Z",
@@ -614,7 +614,7 @@
         "featured": "bongo"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hero_coree_01-05.mp4",
         "style": "hero",
         "title": "Guess The Holiday Mystery Friend! 🎁 #shorts",
         "slot": "2027-01-05T15:00:00Z",
@@ -623,7 +623,7 @@
         "featured": "coree"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_saxo_01-06.mp4",
         "style": "party",
         "title": "Wait For It... All 15 Become Saxo! 🎷❄️ #shorts",
         "slot": "2027-01-06T13:00:00Z",
@@ -632,7 +632,7 @@
         "featured": "saxo"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/mix_grp_01-06.mp4",
         "style": "mix",
         "title": "5 Snowy Friends Wake Up And Sing! ❄️🎶 #shorts",
         "slot": "2027-01-06T15:00:00Z",
@@ -830,7 +830,7 @@
         "featured": "bongo"
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/compilation_2.mp4",
         "style": "compilation",
         "title": "New Year Party! 🎄 15 Santas + 50 Surprises | Coree Crew Compilation #2",
         "slot": "2027-01-02T11:00:00Z",
@@ -838,7 +838,7 @@
         "theme": "newyear",
         "n": 2,
         "thumbnail": "thumbnails/coree-compilation-2.jpg",
-        "note": "payshanba kuni tayyorla: ~54 sahna CREW_OUTRO=0 CREW_THEME=newyear"
+        "note": "tayyor (8:20)"
       },
       {
         "file": null,
@@ -1287,7 +1287,7 @@
         "approved": true
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_16.mp4",
         "lanes": [
           "moxi",
           "grimm",
@@ -1298,11 +1298,10 @@
         "title": "New Year Mega Race! 🎆 4 Balls, 6 Minutes, 1 Winner | Race #16",
         "slot": "2026-12-31T16:00:00Z",
         "approved": true,
-        "minutes": 6,
-        "note": "--minutes 6, render 12-30 da"
+        "minutes": 6
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_17.mp4",
         "lanes": [
           "pluma",
           "moxi",
@@ -1315,7 +1314,7 @@
         "approved": true
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_18.mp4",
         "lanes": [
           "tiko",
           "brie",
@@ -1328,7 +1327,7 @@
         "approved": true
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_19.mp4",
         "lanes": [
           "rexo",
           "leafy",
@@ -1341,7 +1340,7 @@
         "approved": true
       },
       {
-        "file": null,
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_20.mp4",
         "lanes": [
           "uku",
           "zappi",
