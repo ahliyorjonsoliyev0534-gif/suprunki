@@ -110,12 +110,12 @@ export const CrewSvg: React.FC<Props> = ({
   lookX = 0,
   mood = "smile",
 }) => {
+  const theme = React.useContext(CrewThemeContext);
   if (member.shape && member.shape !== "capsule") {
     return (
       <InstrumentSvg member={member} size={size} colorOverride={colorOverride} look={look} mouthOpen={mouthOpen} blink={blink} lookX={lookX} mood={mood} />
     );
   }
-  const theme = React.useContext(CrewThemeContext);
   const horror = look === "horror";
   const santa = theme === "newyear" && !horror;
   const ink = horror ? "#FF2E2E" : "#111";

@@ -210,6 +210,7 @@ const crewMeta = (style: CrewStyle, props: CrewProps) => {
     survive: [`Only ONE Survives! Who Will It Be? 😱`, `Last One Standing! Pick Your Winner 👑`, `Who Survives Till the End? Pick Now! 😱`],
     game: [`Make the Beat! Coree Crew Mix 🎶`, `7 Sounds, 1 Beat! Which Is Best? 🎵`, `Drag & Drop Music Mix! 🔥`],
     levels: [`Find the Odd One Out: Level 1 to 3! 🧠`, `Only 1% Can Pass Level 3! Find the Odd One 👀`, `Find the Odd One Out! Easy, Medium, HARD 🔥`],
+    countdown: [`Countdown To 2027 With 15 Friends! 🎆`],
     odd: [`Find the Odd ${star}! 👀`, `Only 1% Can Find the Odd ${star}! 🔍`, `Spot the Different ${star}! 👀`],
   };
   const title = `${pick(titles[style])} #shorts`;

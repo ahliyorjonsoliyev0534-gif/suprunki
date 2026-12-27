@@ -1286,6 +1286,14 @@ const sfxEvents = (style: CrewProps["style"]): SfxEvent[] => {
     add("cheer", reveal + 0.3, 0.45);
   };
   switch (style) {
+    case "countdown":
+      add("whoosh", 0, 0.35);
+      for (let b = CD_START; b < CD_ZERO; b++) add(b === CD_ZERO - 1 ? "tick_hi" : "tick", b, 0.6);
+      add("riser", CD_ZERO - 1.6, 0.35);
+      add("impact", CD_ZERO, 0.7);
+      add("cheer", CD_ZERO + 0.2, 0.55);
+      for (let i = 0; i < 8; i++) add(`pop${i}`, CD_ZERO + 0.45 * i, 0.5);
+      break;
     case "party":
       add("whoosh", 0, 0.35);
       // 15 ta qahramon birin-ketin rang almashtiradi: ohangi ko'tariluvchi "pop"lar
@@ -1389,6 +1397,119 @@ const SubscribeOutro: React.FC<{ featured: string; frames: number; sfx?: boolean
 };
 
 // ------------------------------------------------------------------ root
+// ------------------------------------------------------------------ COUNTDOWN (Yangi yil maxsus)
+// 0-1 zarb: savol; 2..12 zarb: 10 → 0; 12 zarbdan: salyut + "HAPPY NEW YEAR 2027!"
+const CD_START = 2;
+const CD_ZERO = 12;
+const Countdown: React.FC<CrewProps> = ({ members, bpm }) => {
+  const { frame, beatLen, index, bump } = useBeat(bpm);
+  const { width, height } = useVideoConfig();
+  const zeroFrame = CD_ZERO * beatLen;
+  const after = frame >= zeroFrame;
+  const n = Math.max(0, 10 - (index - CD_START));
+  const cols = 5;
+  const rows = 3;
+  const cell = width / cols;
+  const gridTop = height * 0.4;
+  const cellH = (height * 0.56) / rows;
+  const charSize = cell * 0.92;
+  const lit = after ? 15 : Math.max(0, Math.min(15, Math.round(((index - CD_START + 1) / 11) * 15)));
+  const flash = after ? Math.max(0, 1 - (frame - zeroFrame) / 10) : 0;
+  const bursts = useMemo(
+    () =>
+      Array.from({ length: 18 }, (_, i) => ({
+        at: zeroFrame + i * beatLen * 0.45,
+        x: 0.15 + ((i * 0.37) % 0.7),
+        y: 0.08 + ((i * 0.23) % 0.75),
+        color: PARTY_COLORS[i % PARTY_COLORS.length],
+      })),
+    [zeroFrame, beatLen],
+  );
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 30%, #1B2A6B 0%, #0A0F2E 55%, #03040F 100%)" }} />
+      {bursts.map((b, i) => {
+        const t = (frame - b.at) / 32;
+        if (t < 0 || t > 1) return null;
+        return (
+          <AbsoluteFill key={i} style={{ pointerEvents: "none" }}>
+            {Array.from({ length: 22 }, (_, k) => {
+              const a = (k / 22) * Math.PI * 2;
+              const r = Math.sqrt(t) * width * 0.32;
+              return (
+                <div
+                  key={k}
+                  style={{
+                    position: "absolute",
+                    left: b.x * width + Math.cos(a) * r,
+                    top: b.y * height + Math.sin(a) * r + t * t * 60,
+                    width: 24,
+                    height: 24,
+                    borderRadius: "50%",
+                    background: b.color,
+                    opacity: 1 - t,
+                    boxShadow: `0 0 26px ${b.color}`,
+                  }}
+                />
+              );
+            })}
+          </AbsoluteFill>
+        );
+      })}
+      {index < CD_START ? (
+        <>
+          <Title text="COUNTDOWN" top={height * 0.06} size={width * 0.12} />
+          <Title text="TO 2027!" top={height * 0.17} size={width * 0.14} color="#FF4D6D" />
+        </>
+      ) : after ? (
+        <>
+          <Title text="HAPPY NEW YEAR" top={height * 0.1} size={width * 0.1} />
+          <Title text="2027!" top={height * 0.2} size={width * 0.22} color="#FF4D6D" />
+        </>
+      ) : (
+        <div
+          style={{
+            position: "absolute",
+            top: height * 0.03,
+            width: "100%",
+            textAlign: "center",
+            fontFamily: TITLE_FONT,
+            fontSize: width * (0.42 + bump * 0.1),
+            color: n <= 3 ? "#FF4D6D" : "#FFE600",
+            WebkitTextStroke: `${width * 0.012}px black`,
+            paintOrder: "stroke fill",
+            textShadow: "0 14px 0 rgba(0,0,0,0.5)",
+          }}
+        >
+          {n}
+        </div>
+      )}
+      {new Array(cols * rows).fill(0).map((_, i) => {
+        const member = memberById(members[i % members.length]);
+        const on = i < lit;
+        const col = i % cols;
+        const row = Math.floor(i / cols);
+        const jump = after ? Math.abs(Math.sin((frame / beatLen) * Math.PI + i * 0.7)) * 50 : on ? bump * 18 : 0;
+        return (
+          <div
+            key={i}
+            style={{
+              position: "absolute",
+              left: col * cell + (cell - charSize) / 2,
+              top: gridTop + row * cellH + (cellH - charSize * 1.3) / 2 - jump,
+              opacity: on ? 1 : 0.35,
+              filter: on ? "none" : "grayscale(0.8)",
+            }}
+          >
+            <CrewSvg member={member} size={charSize} mouthOpen={on ? (after ? 0.9 : bump * 0.6) : 0} mood={after ? "shock" : "smile"} />
+          </div>
+        );
+      })}
+      <AbsoluteFill style={{ background: "white", opacity: flash, pointerEvents: "none" }} />
+    </AbsoluteFill>
+  );
+};
+
 /** Yangi yil mavzusi: yog'ayotgan qor (deterministik, har kadrda bir xil) */
 const Snow: React.FC = () => {
   const frame = useCurrentFrame();
@@ -1430,6 +1551,7 @@ export const CrewShort: React.FC<CrewProps> = (props) => {
     if (props.style === "levels") return <Levels {...props} />;
     if (props.style === "survive") return <Survive {...props} />;
     if (props.style === "game") return <Game {...props} />;
+    if (props.style === "countdown") return <Countdown {...props} />;
     return <Party {...props} />;
   }, [props]);
 
