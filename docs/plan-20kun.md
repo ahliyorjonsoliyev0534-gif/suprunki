@@ -14,7 +14,7 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 | Sana | 16:00 | 18:00 Sprunki Core | 20:00 Sprunki Core | 21:00 HopNova (yoki Sprunki Core ⭐) |
 |---|---|---|---|---|
 | 12-28 Du |  | ✅ 15 Friends Turn Into Santa Zappi! 🎄 | ✅ Make A Christmas Beat With 7 Friends! 🎄🎧 | ✅ Pick Your Color! 🟣 vs 🔵 vs 🟢 vs 💗 / New Year Race #13 🎆 |
-| 12-29 Se |  | 15 Friends Become Santa Grimm... Who's Last? 🎄 | A New Friend Arrives For Christmas! 🎁 Guess Who? | Nova vs Leafy vs Rexo vs Mintz! Who Wins? / New Year Race #14 🎆 |
+| 12-29 Se |  | ✅ 15 Friends Become Santa Grimm... Who's Last? 🎄 | ✅ A New Friend Arrives For Christmas! 🎁 Guess Who? | ✅ Nova vs Leafy vs Rexo vs Mintz! Who Wins? / New Year Race #14 🎆 |
 | 12-30 Ch |  | Bloop Takes Over All 15 Santas! 😳🎄 | 5 Sleepy Santas Make A Song! 😴🎶 | Coree, Zappi, Bloop or Tiko? 🏁 New Year Race #15 🎆 |
 | 12-31 Pa |  | Countdown To 2027 With 15 Friends! 🎆 | Wait For The Last Santa... All Tiko! 🎄 | New Year Mega Race! 🎆 4 Balls, 6 Minutes, 1 Winner / Race #16 |
 | 01-01 Ju |  | Guess This Christmas Shadow in 3 Seconds! 🎄🕵️ | Happy New Year! 15 Friends Turn Into Moxi 🎆 | — |
@@ -58,4 +58,5 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 - YPP: 1K obunachi + 10M Shorts ko'rish (90 kun) yoki 4K soat; 2027-02-01 dan 20M / 8K. Hozir 449 obunachi — asosiy maqsad: obunachi.
 
 ## Natijalar jurnali
+- 2026-12-28 (dushanba, haftalik): Sprunki Core 449 obunachi / 193,178 ko'rish / 158 video; HopNova 10 / 7,839 / 40. 12-16…12-27 tanaffus tufayli o'sish to'xtagan edi; 12-28 dan kuniga 3 ta yuklash qayta boshlandi.
 - 2026-12-27: Sprunki Core 449 obunachi / 193 176 ko'rish; HopNova 10 / 7 839

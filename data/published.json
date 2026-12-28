@@ -440,6 +440,22 @@
           "pluma"
         ],
         "theme": "newyear"
+      },
+      {
+        "id": "ncxiPugm95c",
+        "title": "15 Friends Become Santa Grimm... Who's Last? 🎄 #shorts",
+        "publishAt": "2026-12-29T13:00:00Z",
+        "style": "party",
+        "featured": "grimm",
+        "theme": "newyear"
+      },
+      {
+        "id": "5f0T5vkedrA",
+        "title": "A New Friend Arrives For Christmas! 🎁 Guess Who? #shorts",
+        "publishAt": "2026-12-29T15:00:00Z",
+        "style": "hero",
+        "featured": "rexo",
+        "theme": "newyear"
       }
     ],
     "pick_pending": [],
@@ -457,24 +473,6 @@
     ],
     "schedule": "har kuni 2 ta Short: 13:00Z (Toshkent 18:00) va 15:00Z (20:00)",
     "ready_videos": [
-      {
-        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_grimm_ny.mp4",
-        "style": "party",
-        "title": "15 Friends Become Santa Grimm... Who's Last? 🎄 #shorts",
-        "slot": "2026-12-29T13:00:00Z",
-        "approved": true,
-        "theme": "newyear",
-        "featured": "grimm"
-      },
-      {
-        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hero_rexo_ny.mp4",
-        "style": "hero",
-        "title": "A New Friend Arrives For Christmas! 🎁 Guess Who? #shorts",
-        "slot": "2026-12-29T15:00:00Z",
-        "approved": true,
-        "theme": "newyear",
-        "featured": "rexo"
-      },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_bloop_ny.mp4",
         "style": "party",
@@ -1221,6 +1219,18 @@
           "grimm"
         ],
         "thumbnail": "thumbnails/hopnova-race-13.jpg"
+      },
+      {
+        "id": "2Wu-9p_mq5c",
+        "title": "Nova vs Leafy vs Rexo vs Mintz! Who Wins? | New Year Race #14 🎆",
+        "publishAt": "2026-12-29T16:00:00Z",
+        "style": "race",
+        "lanes": [
+          "nova",
+          "leafy",
+          "rexo",
+          "mintz"
+        ]
       }
     ],
     "short_pairs": [
@@ -1282,19 +1292,6 @@
       ]
     ],
     "ready_videos": [
-      {
-        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_race14.mp4",
-        "lanes": [
-          "nova",
-          "leafy",
-          "rexo",
-          "mintz"
-        ],
-        "thumbnail": "thumbnails/hopnova-race-14.jpg",
-        "title": "Nova vs Leafy vs Rexo vs Mintz! Who Wins? | New Year Race #14 🎆",
-        "slot": "2026-12-29T16:00:00Z",
-        "approved": true
-      },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_race15.mp4",
         "lanes": [
