@@ -690,10 +690,9 @@
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hero_zappi_01-09.mp4",
         "style": "hero",
         "title": "Who Is This New Friend? 🤔 Guess in 3 Seconds! #shorts",
-        "slot": null,
+        "slot": "2027-01-22T15:00:00Z",
         "approved": true,
-        "featured": "zappi",
-        "note": "keyingi rejaga (o'rniga sleepy/baby sinovi)"
+        "featured": "zappi"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_uku_01-10.mp4",
@@ -748,7 +747,7 @@
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/mix_grp_01-12.mp4",
         "style": "mix",
         "title": "5 Sleepy Friends Make A Song! 😴🎶 #shorts",
-        "slot": null,
+        "slot": "2027-01-19T15:00:00Z",
         "approved": true,
         "members": [
           "leafy",
@@ -756,8 +755,7 @@
           "bongo",
           "nova",
           "tiko"
-        ],
-        "note": "keyingi rejaga (o'rniga VS sinovi)"
+        ]
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_zappi_01-13.mp4",
@@ -794,10 +792,9 @@
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hero_leafy_01-14.mp4",
         "style": "hero",
         "title": "Can You Guess Who Is Hiding? 🕵️ 3 Seconds! #shorts",
-        "slot": null,
+        "slot": "2027-01-18T15:00:00Z",
         "approved": true,
-        "featured": "leafy",
-        "note": "keyingi rejaga (o'rniga VS sinovi)"
+        "featured": "leafy"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_bloop_01-15.mp4",
@@ -995,7 +992,7 @@
           "moxi"
         ],
         "title": "Everyone SAD 💧 VS Everyone HAPPY 😄 Which Is Better? #shorts",
-        "slot": null,
+        "slot": "2027-01-17T15:00:00Z",
         "approved": true,
         "note": "keyingi reja (01-17+); trend: 'ALIVE BUT SAD' (61K/1 kun) original versiyasi; qayta render: --style sad + happy (CREW_OUTRO=0)"
       },
@@ -1013,9 +1010,122 @@
           "moxi"
         ],
         "title": "Everyone TINY 🤏 VS Everyone GIANT 🦖 Which Is Better? #shorts",
-        "slot": null,
+        "slot": "2027-01-20T15:00:00Z",
         "approved": true,
         "note": "keyingi reja (01-17+); trend: 'SMALL VERSION 🆚 3D VERSION' (197K) original versiyasi; qayta render: --style tiny + giant (CREW_OUTRO=0)"
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_nova_0117.mp4",
+        "style": "party",
+        "featured": "nova",
+        "title": "Nova Takes Over All 15 Friends! 😳🎨 #shorts",
+        "slot": "2027-01-17T13:00:00Z",
+        "approved": true
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/game_0118.mp4",
+        "style": "game",
+        "title": "From 1 Sound To Full Song In 15 Seconds! 🎧 #shorts",
+        "slot": "2027-01-18T13:00:00Z",
+        "note": "members tasodifiy",
+        "approved": true
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_leafy_0119.mp4",
+        "style": "party",
+        "featured": "leafy",
+        "title": "One By One They Become Leafy! 😱 #shorts",
+        "slot": "2027-01-19T13:00:00Z",
+        "approved": true
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_zappi_0120.mp4",
+        "style": "party",
+        "featured": "zappi",
+        "title": "15 Colors → 1 Zappi! Watch Till The End 🎨 #shorts",
+        "slot": "2027-01-20T13:00:00Z",
+        "approved": true
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/game_0121.mp4",
+        "style": "game",
+        "title": "7 Friends Make 1 Song! Wait For The Drop 🎶 #shorts",
+        "slot": "2027-01-21T13:00:00Z",
+        "note": "members tasodifiy",
+        "approved": true
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/dizzy_0118.mp4",
+        "style": "dizzy",
+        "members": [
+          "rexo",
+          "moxi",
+          "leafy",
+          "pluma",
+          "coree",
+          "bloop",
+          "zappi",
+          "tiko"
+        ],
+        "title": "Everyone Is DIZZY 😵‍💫 Who Is The Dizziest? #shorts",
+        "slot": "2027-01-21T15:00:00Z",
+        "approved": true
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_bongo_0122.mp4",
+        "style": "party",
+        "featured": "bongo",
+        "title": "I Turned 15 Friends Into Bongo! 🎨 #shorts",
+        "slot": "2027-01-22T13:00:00Z",
+        "approved": true
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/upside_0122.mp4",
+        "style": "upside",
+        "members": [
+          "zappi",
+          "tiko",
+          "bloop",
+          "leafy",
+          "moxi",
+          "coree",
+          "rexo",
+          "pluma"
+        ],
+        "title": "Everyone Is UPSIDE DOWN 🙃 Who Looks Funniest? #shorts",
+        "slot": null,
+        "note": "keyingi haftaga (01-24+)",
+        "approved": true
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_brie_0123.mp4",
+        "style": "party",
+        "featured": "brie",
+        "title": "Wait For The Last One... All Brie! 🎨 #shorts",
+        "slot": "2027-01-23T13:00:00Z",
+        "approved": true
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/vs_moxi_rexo_0123.mp4",
+        "style": "vs",
+        "members": [
+          "moxi",
+          "rexo"
+        ],
+        "title": "Everyone Moxi 🟣 VS Everyone Rexo 🔴 Which Is Better? #shorts",
+        "slot": "2027-01-23T15:00:00Z",
+        "note": "qayta render: party moxi + party rexo (CREW_OUTRO=0)",
+        "approved": true
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/compilation_5.mp4",
+        "style": "compilation",
+        "n": 5,
+        "thumbnail": "thumbnails/coree-compilation-5.jpg",
+        "title": "All 15 Friends Transform! 🎨 Ultimate Coree Crew Compilation #5",
+        "slot": "2027-01-23T11:00:00Z",
+        "note": "yangi formatlar ham bor (sleepy, baby, dizzy, ...); renderda",
+        "approved": true
       }
     ],
     "hero_featured": [
@@ -1539,7 +1649,7 @@
         ],
         "thumbnail": "thumbnails/hopnova-race-24.jpg",
         "title": "🧀 vs ⚡ vs 💗 vs 🟣 | Only 1 Can Win! Neon Hop Race #24",
-        "slot": null,
+        "slot": "2027-01-19T16:00:00Z",
         "approved": true,
         "note": "keyingi 20 kunlik rejaga o'tdi (HopNova Shorts sinovi)"
       },
@@ -1553,7 +1663,7 @@
         ],
         "thumbnail": "thumbnails/hopnova-race-25.jpg",
         "title": "Choose Before The Start! 🧡 vs 🎷 vs 💗 vs 🥁 | Race #25 🏁",
-        "slot": null,
+        "slot": "2027-01-21T16:00:00Z",
         "approved": true,
         "note": "keyingi 20 kunlik rejaga o'tdi (HopNova Shorts sinovi)"
       },
@@ -1567,7 +1677,7 @@
         ],
         "thumbnail": "thumbnails/hopnova-race-26.jpg",
         "title": "Which Ball Wins? 🌳 vs 💙 vs 🧀 vs 🌱 | Neon Race #26 🏁",
-        "slot": null,
+        "slot": "2027-01-23T16:00:00Z",
         "approved": true,
         "note": "keyingi 20 kunlik rejaga o'tdi (HopNova Shorts sinovi)"
       },
@@ -1609,9 +1719,9 @@
           "brie"
         ],
         "title": "Only 1 Ball Wins! ⚪ vs ⚫ vs 🥁 vs 🧀 #shorts",
-        "slot": null,
+        "slot": "2027-01-17T16:00:00Z",
         "approved": true,
-        "note": "keyingi rejaga (o'rniga elimination sinovi)"
+        "note": "01-08 HopNova Shorts xulosasiga bog'liq: Shorts to'xtatilsa slot=None qil"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hopelim_01-06.mp4",

@@ -79,3 +79,16 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 - Yangi Coree Crew formatlari (kod tayyor): sleepy, baby, dizzy, upside, sad, happy, tiny, giant — `--style <nom>`; VS uchun `CREW_OUTRO=0` + `VS_SECONDS=<qisqasi> bash scripts/vs_short.sh`
 - HopNova: `HOP_ELIMINATION=1` — "Which Color Is LAST?" Short
 - AI (Veo 3.1) "loydan Coree" sinovi: kredit yetmadi (5 kr). Coree rasmi vidIQ'da: imageId cb1e4175-e31b-49e4-87e9-7dd156dddef2. 01-27 dan keyin (150 kr).
+
+### Keyingi rejaning 1-haftasi (oldindan tayyor, 2026-12-28 da)
+| Kun | 16:00 Kompilyatsiya | 18:00 Sprunki | 20:00 Sprunki | 21:00 HopNova |
+|---|---|---|---|---|
+| 01-17 Ya |  | Nova Takes Over All 15 Friends! 😳🎨 | 🆚 Everyone SAD 💧 VS Everyone HAPPY 😄 | 📱 Only 1 Ball Wins! (01-08 xulosasiga bog'liq) |
+| 01-18 Du |  | From 1 Sound To Full Song In 15 Seconds! 🎧 | Can You Guess Who Is Hiding? 🕵️ | — (01-08 xulosasi) |
+| 01-19 Se |  | One By One They Become Leafy! 😱 | 5 Sleepy Friends Make A Song! 😴🎶 | Only 1 Can Win! Neon Hop Race #24 |
+| 01-20 Ch |  | 15 Colors → 1 Zappi! Watch Till The End 🎨 | 🆚 Everyone TINY 🤏 VS Everyone GIANT 🦖 | — (01-08 xulosasi) |
+| 01-21 Pa |  | 7 Friends Make 1 Song! Wait For The Drop 🎶 | 😵‍💫 Everyone Is DIZZY — Who Is The Dizziest? | Choose Before The Start! Race #25 🏁 |
+| 01-22 Ju |  | I Turned 15 Friends Into Bongo! 🎨 | Who Is This New Friend? 🤔 | — |
+| 01-23 Sh | All 15 Friends Transform! Compilation #5 | Wait For The Last One... All Brie! 🎨 | 🆚 Everyone Moxi VS Everyone Rexo | Which Ball Wins? Neon Race #26 🏁 |
+
+01-16 dagi reja tuzishda: bu haftani saqla, 01-24 dan davom et (zaxira: Upside Down single, Hero Moxi/Bongo, hopshort'lar 01-08 xulosasiga ko'ra).

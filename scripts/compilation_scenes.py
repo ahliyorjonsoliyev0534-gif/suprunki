@@ -17,6 +17,10 @@ jobs += [["--style", "mix", "--first", ",".join(rnd.sample(CREW, 5))] for _ in r
 jobs += [["--style", "band", "--first", ",".join(rnd.sample(CREW, 6))] for _ in range(3)]
 jobs += [["--style", "shadow", "--featured", c] for c in rnd.sample(CREW, 4)]
 jobs += [["--style", "odd", "--featured", c] for c in rnd.sample(CAPS, 8)]
+if int(N) >= 5:
+    # #5 dan: kuchsiz hero kamroq, yangi trend formatlar (sleepy, baby, dizzy, ...) qo'shiladi
+    jobs = [j for j in jobs if j[1] != "hero"] + [["--style", "hero", "--featured", c] for c in hero[:8]]
+    jobs += [["--style", m, "--first", ",".join(rnd.sample(CAPS, 8))] for m in ("sleepy", "baby", "dizzy", "upside", "sad", "happy", "tiny", "giant")]
 # boshi kuchli bo'lsin: birinchi 3 ta party, qolgani aralash
 head, rest = jobs[:3], jobs[3:]
 rnd.shuffle(rest)
