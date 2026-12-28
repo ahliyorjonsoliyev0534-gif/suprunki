@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import time
 from dataclasses import asdict, dataclass, field
 
@@ -87,9 +88,34 @@ class ScriptWriter:
             raise ValueError(f"AI javobida JSON topilmadi: {text[:200]!r}")
         return json.loads(text[start:end + 1])
 
+    # Bepul Pollinations: "1 reply every 45 seconds per network". GitHub runnerlarida
+    # ketma-ket so'rovlar shu chegaraga uriladi (402/429), shuning uchun oraliq saqlaymiz.
+    FREE_GAP_SECONDS = 47
+
+    _last_free_call = 0.0  # barcha ScriptWriter'lar uchun umumiy (bir ishga tushirishda bir nechta video)
+
+    def _wait_free_slot(self) -> None:
+        last = ScriptWriter._last_free_call
+        if last:
+            pause = self.FREE_GAP_SECONDS - (time.monotonic() - last)
+            if pause > 0:
+                time.sleep(pause)
+        ScriptWriter._last_free_call = time.monotonic()
+
+    def _retry_wait(self, error: Exception, attempt: int) -> float:
+        if not self.free:
+            return 5 * (attempt + 1)
+        match = re.search(r"[Rr]etry after (\d+)", str(error))
+        if match:
+            return int(match.group(1)) + 3
+        return min(15 * (attempt + 1), 60)
+
     def _ask(self, prompt: str, temperature: float = 0.9) -> dict:
         last_error: Exception | None = None
-        for attempt in range(4):
+        attempts = 6 if self.free else 4
+        for attempt in range(attempts):
+            if self.free:
+                self._wait_free_slot()
             try:
                 kwargs = {}
                 if not self.free:
@@ -106,7 +132,7 @@ class ScriptWriter:
                 return self._parse_json(response.choices[0].message.content)
             except Exception as error:  # noqa: BLE001 - tarmoq yoki JSON xatosi: qayta urinamiz
                 last_error = error
-                time.sleep(5 * (attempt + 1))
+                time.sleep(self._retry_wait(error, attempt))
         raise RuntimeError(f"Ssenariy yozib bo'lmadi ({settings.llm_name}): {last_error}")
 
     @staticmethod
