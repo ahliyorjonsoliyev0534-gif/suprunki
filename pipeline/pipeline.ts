@@ -341,7 +341,7 @@ export const makeHop = async (opts: {
   publishAt?: string | null;
 }): Promise<HistoryItem> => {
   const seed = Math.floor(Math.random() * 1_000_000);
-  const laneCount = opts.short ? 2 : 4;
+  const laneCount = opts.short ? Math.min(4, Math.max(2, Number(process.env.HOP_SHORT_LANES || 2))) : 4;
   const members = opts.members?.length ? opts.members.slice(0, laneCount) : shuffle(BAND_IDS).slice(0, laneCount);
   const colors = opts.short ? shuffle(HOP_COLORS).slice(0, laneCount) : HOP_COLORS.slice(0, 4);
   const lanes = members.map((member, i) => ({ member, ...colors[i] }));
@@ -351,7 +351,7 @@ export const makeHop = async (opts: {
   await fs.mkdir(jobDir, { recursive: true });
 
   const { bpm, seconds } = opts.short
-    ? await generateLongTrack(path.join(jobDir, "music.wav"), seed, 40, [122, 130], { intro: false })
+    ? await generateLongTrack(path.join(jobDir, "music.wav"), seed, Number(process.env.HOP_SHORT_SECONDS || 40), [122, 130], { intro: false })
     : await generateLongTrack(path.join(jobDir, "music.wav"), seed, Math.max(30, opts.minutes * 60));
   log(`Neon Hop: ${members.join(", ")} · ${bpm} BPM · ${(seconds / 60).toFixed(1)} daqiqa`);
 

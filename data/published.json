@@ -1342,7 +1342,7 @@
         ],
         "thumbnail": "thumbnails/hopnova-race-18.jpg",
         "title": "New Year Race #18 🎆 🧡 vs 🧀 vs 🌳 vs 🎸 — Pick Yours!",
-        "slot": "2027-01-03T16:00:00Z",
+        "slot": "2027-01-05T16:00:00Z",
         "approved": true
       },
       {
@@ -1355,7 +1355,7 @@
         ],
         "thumbnail": "thumbnails/hopnova-race-19.jpg",
         "title": "🔴 vs 🌱 vs 🍬 vs 💙 | Which Color Wins in 2027? Race #19",
-        "slot": "2027-01-04T16:00:00Z",
+        "slot": "2027-01-07T16:00:00Z",
         "approved": true
       },
       {
@@ -1368,7 +1368,7 @@
         ],
         "thumbnail": "thumbnails/hopnova-race-20.jpg",
         "title": "Snow Race! ❄️ 🎸 vs ⚡ vs 🌳 vs 🌱 | Neon Hop #20",
-        "slot": "2027-01-05T16:00:00Z",
+        "slot": "2027-01-09T16:00:00Z",
         "approved": true
       },
       {
@@ -1380,8 +1380,8 @@
           "rexo"
         ],
         "thumbnail": "thumbnails/hopnova-race-21.jpg",
-        "title": "⚪ vs 🟣 vs 🥁 vs 🔴 | Only 1 Wins The Holiday Race! #21 🎆",
-        "slot": "2027-01-06T16:00:00Z",
+        "title": "⚪ vs 🟣 vs 🥁 vs 🔴 | Who Crosses First? Neon Hop Race #21 🏁",
+        "slot": "2027-01-12T16:00:00Z",
         "approved": true
       },
       {
@@ -1393,8 +1393,8 @@
           "brie"
         ],
         "thumbnail": "thumbnails/hopnova-race-22.jpg",
-        "title": "Last Holiday Race! 🎄 🎷 vs 💗 vs ⚡ vs 🧀 | Race #22",
-        "slot": "2027-01-07T16:00:00Z",
+        "title": "🎷 vs 💗 vs ⚡ vs 🧀 | Fastest Ball Wins! Neon Hop Race #22",
+        "slot": "2027-01-14T16:00:00Z",
         "approved": true
       },
       {
@@ -1407,7 +1407,7 @@
         ],
         "thumbnail": "thumbnails/hopnova-race-23.jpg",
         "title": "Pick Your Color! 🎷 vs 🍬 vs ⚫ vs 🩵 | Neon Hop Race #23 🏁",
-        "slot": "2027-01-09T16:00:00Z",
+        "slot": "2027-01-16T16:00:00Z",
         "approved": true
       },
       {
@@ -1420,8 +1420,9 @@
         ],
         "thumbnail": "thumbnails/hopnova-race-24.jpg",
         "title": "🧀 vs ⚡ vs 💗 vs 🟣 | Only 1 Can Win! Neon Hop Race #24",
-        "slot": "2027-01-12T16:00:00Z",
-        "approved": true
+        "slot": null,
+        "approved": true,
+        "note": "keyingi 20 kunlik rejaga o'tdi (HopNova Shorts sinovi)"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_25.mp4",
@@ -1433,8 +1434,9 @@
         ],
         "thumbnail": "thumbnails/hopnova-race-25.jpg",
         "title": "Choose Before The Start! 🧡 vs 🎷 vs 💗 vs 🥁 | Race #25 🏁",
-        "slot": "2027-01-14T16:00:00Z",
-        "approved": true
+        "slot": null,
+        "approved": true,
+        "note": "keyingi 20 kunlik rejaga o'tdi (HopNova Shorts sinovi)"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_26.mp4",
@@ -1446,8 +1448,51 @@
         ],
         "thumbnail": "thumbnails/hopnova-race-26.jpg",
         "title": "Which Ball Wins? 🌳 vs 💙 vs 🧀 vs 🌱 | Neon Race #26 🏁",
-        "slot": "2027-01-16T16:00:00Z",
-        "approved": true
+        "slot": null,
+        "approved": true,
+        "note": "keyingi 20 kunlik rejaga o'tdi (HopNova Shorts sinovi)"
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hopshort_01-03.mp4",
+        "style": "hopshort",
+        "lanes": [
+          "zappi",
+          "moxi",
+          "leafy",
+          "tiko"
+        ],
+        "title": "4 Balls, 30 Seconds, 1 Winner! ⚡ vs 🟣 vs 🌱 vs 🧡 #shorts",
+        "slot": "2027-01-03T16:00:00Z",
+        "approved": true,
+        "note": "sinov: 4 yo'lakli ~30 s Short (HOP_SHORT_LANES=4 HOP_SHORT_SECONDS=28)"
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hopshort_01-04.mp4",
+        "style": "hopshort",
+        "lanes": [
+          "bloop",
+          "rexo",
+          "pluma",
+          "mintz"
+        ],
+        "title": "Pick Your Ball Fast! 💙 vs 🔴 vs 💗 vs 🍬 Who Wins? #shorts",
+        "slot": "2027-01-04T16:00:00Z",
+        "approved": true,
+        "note": "sinov: 4 yo'lakli ~30 s Short (HOP_SHORT_LANES=4 HOP_SHORT_SECONDS=28)"
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hopshort_01-06.mp4",
+        "style": "hopshort",
+        "lanes": [
+          "nova",
+          "grimm",
+          "bongo",
+          "brie"
+        ],
+        "title": "Only 1 Ball Wins! ⚪ vs ⚫ vs 🥁 vs 🧀 #shorts",
+        "slot": "2027-01-06T16:00:00Z",
+        "approved": true,
+        "note": "sinov: 4 yo'lakli ~30 s Short (HOP_SHORT_LANES=4 HOP_SHORT_SECONDS=28)"
       }
     ],
     "thumbnails_set": [

@@ -11,7 +11,7 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 
 ## Kunma-kun jadval (Toshkent vaqti)
 
-| Sana | 16:00 | 18:00 Sprunki Core | 20:00 Sprunki Core | 21:00 HopNova (yoki Sprunki Core ⭐) |
+| Sana | 16:00 | 18:00 Sprunki Core | 20:00 Sprunki Core | 21:00 HopNova (⭐ = Sprunki Core, 📱 = HopNova Short) |
 |---|---|---|---|---|
 | 12-28 Du |  | ✅ 15 Friends Turn Into Santa Zappi! 🎄 | ✅ Make A Christmas Beat With 7 Friends! 🎄🎧 | ✅ Pick Your Color! 🟣 vs 🔵 vs 🟢 vs 💗 / New Year Race #13 🎆 |
 | 12-29 Se |  | ✅ 15 Friends Become Santa Grimm... Who's Last? 🎄 | ✅ A New Friend Arrives For Christmas! 🎁 Guess Who? | ✅ Nova vs Leafy vs Rexo vs Mintz! Who Wins? / New Year Race #14 🎆 |
@@ -19,22 +19,23 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 | 12-31 Pa |  | Countdown To 2027 With 15 Friends! 🎆 | Wait For The Last Santa... All Tiko! 🎄 | New Year Mega Race! 🎆 4 Balls, 6 Minutes, 1 Winner / Race #16 |
 | 01-01 Ju |  | Guess This Christmas Shadow in 3 Seconds! 🎄🕵️ | Happy New Year! 15 Friends Turn Into Moxi 🎆 | — |
 | 01-02 Sh | New Year Party! 🎄 15 Santas + 50 Surprises / Coree Crew Compilation #2 | All 15 Santas Become Leafy... Who's Last? 🎄 | Find The Odd Santa in 3 Seconds! 🎅 | First Race of 2027! 💗 vs 🟣 vs 🥁 vs 🩵 / Race #17 🎆 |
-| 01-03 Ya |  | Mintz Takes Over 15 Santas! 😱🎄 | Build A New Year Band, One By One! 🎆🥁 | New Year Race #18 🎆 🧡 vs 🧀 vs 🌳 vs 🎸 — Pick Yours! |
-| 01-04 Du |  | Snowy Color Party: All 15 Turn Into Nova! ❄️ | Make The New Year Beat! 7 Sounds 🎆🎧 | 🔴 vs 🌱 vs 🍬 vs 💙 / Which Color Wins in 2027? Race #19 |
-| 01-05 Se |  | 15 Friends Turn Into Santa Bongo! 🥁🎄 | Guess The Holiday Mystery Friend! 🎁 | Snow Race! ❄️ 🎸 vs ⚡ vs 🌳 vs 🌱 / Neon Hop #20 |
-| 01-06 Ch |  | Wait For It... All 15 Become Saxo! 🎷❄️ | 5 Snowy Friends Wake Up And Sing! ❄️🎶 | ⚪ vs 🟣 vs 🥁 vs 🔴 / Only 1 Wins The Holiday Race! #21 🎆 |
-| 01-07 Pa |  | Last Christmas Party: All Turn Into Brie! 🧀🎄 | Whose Shadow Is Under The Snow? ❄️🕵️ | Last Holiday Race! 🎄 🎷 vs 💗 vs ⚡ vs 🧀 / Race #22 |
+| 01-03 Ya |  | Mintz Takes Over 15 Santas! 😱🎄 | Build A New Year Band, One By One! 🎆🥁 | 📱 4 Balls, 30 Seconds, 1 Winner! ⚡ vs 🟣 vs 🌱 vs 🧡 |
+| 01-04 Du |  | Snowy Color Party: All 15 Turn Into Nova! ❄️ | Make The New Year Beat! 7 Sounds 🎆🎧 | 📱 Pick Your Ball Fast! 💙 vs 🔴 vs 💗 vs 🍬 Who Wins? |
+| 01-05 Se |  | 15 Friends Turn Into Santa Bongo! 🥁🎄 | Guess The Holiday Mystery Friend! 🎁 | New Year Race #18 🎆 🧡 vs 🧀 vs 🌳 vs 🎸 — Pick Yours! |
+| 01-06 Ch |  | Wait For It... All 15 Become Saxo! 🎷❄️ | 5 Snowy Friends Wake Up And Sing! ❄️🎶 | 📱 Only 1 Ball Wins! ⚪ vs ⚫ vs 🥁 vs 🧀 |
+| 01-07 Pa |  | Last Christmas Party: All Turn Into Brie! 🧀🎄 | Whose Shadow Is Under The Snow? ❄️🕵️ | 🔴 vs 🌱 vs 🍬 vs 💙 / Which Color Wins in 2027? Race #19 |
 | 01-08 Ju |  | ALL 15 Turned Into Rexo?! 😱🎨 | Find the Odd One in 3 Seconds! 👀 | — |
-| 01-09 Sh | 15 Friends Change Color! 🎨 + 50 More Surprises / Coree Crew Compilation #3 | 15 Friends Become Pluma... Who's Last? 🎨 | Who Is This New Friend? 🤔 Guess in 3 Seconds! | Pick Your Color! 🎷 vs 🍬 vs ⚫ vs 🩵 / Neon Hop Race #23 🏁 |
+| 01-09 Sh | 15 Friends Change Color! 🎨 + 50 More Surprises / Coree Crew Compilation #3 | 15 Friends Become Pluma... Who's Last? 🎨 | Who Is This New Friend? 🤔 Guess in 3 Seconds! | Snow Race! ❄️ 🎸 vs ⚡ vs 🌳 vs 🌱 / Neon Hop #20 |
 | 01-10 Ya |  | Uku Takes Over All 15 Friends! 😳🎨 | Build The Perfect Beat With 7 Friends! 🎧 | ⭐ 15 Friends Become Mintz... Who's Last? 🎨 |
 | 01-11 Du |  | Wait For The Last One... All Barky! 🎨 | Secret Character Revealed... It's Moxi! 😱 | ⭐ Which Sound Is Your Favorite? 7 Friends 🎶 |
-| 01-12 Se |  | I Turned 15 Friends Into Coree! 🎨 | 5 Sleepy Friends Make A Song! 😴🎶 | 🧀 vs ⚡ vs 💗 vs 🟣 / Only 1 Can Win! Neon Hop Race #24 |
+| 01-12 Se |  | I Turned 15 Friends Into Coree! 🎨 | 5 Sleepy Friends Make A Song! 😴🎶 | ⚪ vs 🟣 vs 🥁 vs 🔴 / Who Crosses First? Neon Hop Race #21 🏁 |
 | 01-13 Ch |  | One By One They Become Zappi! 😱 | 6 Friends Build a Band! 🎸 | ⭐ 7 Friends Make 1 Song! Wait For The Drop 🎶 |
-| 01-14 Pa |  | 15 Colors → 1 Grimm! Watch Till The End 🎨 | Can You Guess Who Is Hiding? 🕵️ 3 Seconds! | Choose Before The Start! 🧡 vs 🎷 vs 💗 vs 🥁 / Race #25 🏁 |
+| 01-14 Pa |  | 15 Colors → 1 Grimm! Watch Till The End 🎨 | Can You Guess Who Is Hiding? 🕵️ 3 Seconds! | 🎷 vs 💗 vs ⚡ vs 🧀 / Fastest Ball Wins! Neon Hop Race #22 |
 | 01-15 Ju |  | Everyone Is Bloop Now?! 🎨😂 | Guess the Shadow in 3 Seconds! 🕵️ | — |
-| 01-16 Sh | Best Color Parties! 🎨 Top Coree Crew Moments / Compilation #4 | ALL 15 Turned Into Tiko?! 😱🎨 | Meet Bongo! The New Coree Crew Friend 🎉 | Which Ball Wins? 🌳 vs 💙 vs 🧀 vs 🌱 / Neon Race #26 🏁 |
+| 01-16 Sh | Best Color Parties! 🎨 Top Coree Crew Moments / Compilation #4 | ALL 15 Turned Into Tiko?! 😱🎨 | Meet Bongo! The New Coree Crew Friend 🎉 | Pick Your Color! 🎷 vs 🍬 vs ⚫ vs 🩵 / Neon Hop Race #23 🏁 |
 
 ## Sanali vazifalar
+- [ ] 01-08: HopNova Shorts sinovi natijasi (01-03, 01-04, 01-06 Shorts vs 01-05/01-07 poygalar: ko'rish, obunachi). Yaxshi bo'lsa — 01-10 dan HopNova'da Shorts ko'paytiriladi; yomon bo'lsa — faqat poyga.
 - [x] 12-27: Yangi yil mavzusi (qor, Santa qalpog'i) va "Countdown to 2027" formati qo'shildi
 - [x] 12-27 19:40Z: audit bajarildi (pastda "Audit xulosasi"); navbat 01-10 dan moslashtirildi
 - [ ] 12-28 (dushanba): haftalik hisobot
