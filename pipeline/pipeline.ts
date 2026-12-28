@@ -213,6 +213,8 @@ const crewMeta = (style: CrewStyle, props: CrewProps) => {
     countdown: [`Countdown To 2027 With 15 Friends! 🎆`],
     sleepy: [`Coree Crew But Everyone Is SLEEPY 😴 Who Is The Sleepiest?`],
     baby: [`Coree Crew But Everyone Is a BABY 🍼 Who Is The Cutest?`],
+    dizzy: [`Coree Crew But Everyone Is DIZZY 😵‍💫 Who Is The Dizziest?`],
+    upside: [`Coree Crew But Everyone Is UPSIDE DOWN 🙃`],
     odd: [`Find the Odd ${star}! 👀`, `Only 1% Can Find the Odd ${star}! 🔍`, `Spot the Different ${star}! 👀`],
   };
   const title = `${pick(titles[style])} #shorts`;

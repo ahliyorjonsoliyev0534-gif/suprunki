@@ -32,7 +32,7 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 | 01-13 Ch |  | One By One They Become Zappi! 😱 | 6 Friends Build a Band! 🎸 | ⭐ 7 Friends Make 1 Song! Wait For The Drop 🎶 |
 | 01-14 Pa |  | 15 Colors → 1 Grimm! Watch Till The End 🎨 | 🆚 Everyone Bongo VS Everyone Pluma! 🥁💗 Pick One! | 🎷 vs 💗 vs ⚡ vs 🧀 / Fastest Ball Wins! Neon Hop Race #22 |
 | 01-15 Ju |  | Everyone Is Bloop Now?! 🎨😂 | Guess the Shadow in 3 Seconds! 🕵️ | — |
-| 01-16 Sh | Best Color Parties! 🎨 Top Coree Crew Moments / Compilation #4 | ALL 15 Turned Into Tiko?! 😱🎨 | Meet Bongo! The New Coree Crew Friend 🎉 | Pick Your Color! 🎷 vs 🍬 vs ⚫ vs 🩵 / Neon Hop Race #23 🏁 |
+| 01-16 Sh | Best Color Parties! 🎨 Top Coree Crew Moments / Compilation #4 | ALL 15 Turned Into Tiko?! 😱🎨 | 🆚 Everyone DIZZY 😵‍💫 VS Everyone UPSIDE DOWN 🙃 | Pick Your Color! 🎷 vs 🍬 vs ⚫ vs 🩵 / Neon Hop Race #23 🏁 |
 
 ## Kanal farqi (foydalanuvchi: "ekala kanal vidyolari bir xil bolib qolmasin")
 - Sprunki Core: faqat Coree Crew Shorts (party, game, band, shadow, odd, hero, mix, VS, countdown) + shanba kompilyatsiyasi.
@@ -44,7 +44,7 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 - Poyga Shorts: "Pick One! Marble Race" (735K, 136x), "Which colour is last?" (elimination), 8–30 s qisqa poygalar. → HopNova 30 s Shorts sinovi (01-03/04/06); elimination formati keyingi rejaga.
 
 ## Sanali vazifalar
-- [ ] 01-15: yangi trend formatlar natijasi — Sleepy (01-09), Baby (01-11), VS (01-12, 01-14) — party Shorts bilan solishtir.
+- [ ] 01-15: yangi trend formatlar natijasi — Sleepy (01-09), Baby (01-11), VS (01-12, 01-14, 01-16 Dizzy vs Upside) — party Shorts bilan solishtir.
 - [ ] 01-08: HopNova Shorts sinovi natijasi (01-03, 01-04, 01-06 Shorts vs 01-05/01-07 poygalar: ko'rish, obunachi). Yaxshi bo'lsa — 01-10 dan HopNova'da Shorts ko'paytiriladi; yomon bo'lsa — faqat poyga.
 - [x] 12-27: Yangi yil mavzusi (qor, Santa qalpog'i) va "Countdown to 2027" formati qo'shildi
 - [x] 12-27 19:40Z: audit bajarildi (pastda "Audit xulosasi"); navbat 01-10 dan moslashtirildi

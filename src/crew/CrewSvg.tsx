@@ -25,7 +25,7 @@ type Props = {
   blink?: number;
   /** -1..1: ko'z qorachig'i qaysi tomonga qaraydi */
   lookX?: number;
-  mood?: "smile" | "shock" | "flat" | "sleepy" | "baby";
+  mood?: "smile" | "shock" | "flat" | "sleepy" | "baby" | "dizzy";
 };
 
 const AccessoryShape: React.FC<{ type: Accessory; accent: string; ink: string; body: string }> = ({ type, accent, ink, body }) => {
@@ -113,7 +113,7 @@ export const CrewSvg: React.FC<Props> = ({
   const theme = React.useContext(CrewThemeContext);
   if (member.shape && member.shape !== "capsule") {
     return (
-      <InstrumentSvg member={member} size={size} colorOverride={colorOverride} look={look} mouthOpen={mouthOpen} blink={blink} lookX={lookX} mood={mood === "sleepy" || mood === "baby" ? "smile" : mood} />
+      <InstrumentSvg member={member} size={size} colorOverride={colorOverride} look={look} mouthOpen={mouthOpen} blink={blink} lookX={lookX} mood={mood === "sleepy" || mood === "baby" || mood === "dizzy" ? "smile" : mood} />
     );
   }
   const horror = look === "horror";
@@ -135,6 +135,14 @@ export const CrewSvg: React.FC<Props> = ({
     }
     if (mood === "sleepy") {
       return <path key={cx} d={`M${cx - 17} 126 Q${cx} 142 ${cx + 17} 126`} fill="none" stroke={ink} strokeWidth={7} strokeLinecap="round" />;
+    }
+    if (mood === "dizzy") {
+      return (
+        <g key={cx}>
+          <ellipse cx={cx} cy={128} rx={20} ry={23} fill="#FFF" stroke={ink} strokeWidth={5} />
+          <path d={`M${cx} 128 m-2 0 a2 2 0 1 1 4 0 a5 5 0 1 1 -9 0 a8 8 0 1 1 15 0 a11 11 0 1 1 -21 0`} fill="none" stroke={ink} strokeWidth={3.5} strokeLinecap="round" />
+        </g>
+      );
     }
     if (mood === "baby") {
       return (
@@ -201,7 +209,7 @@ export const CrewSvg: React.FC<Props> = ({
           <ellipse cx={144} cy={164} rx={15} ry={9} fill="#FF7AD9" opacity={0.75} />
         </g>
       ) : null}
-      {member.accessory === "visor" && !horror && mood !== "sleepy" && mood !== "baby" ? (
+      {member.accessory === "visor" && !horror && mood !== "sleepy" && mood !== "baby" && mood !== "dizzy" ? (
         <rect x={46} y={108} width={108} height={36} rx={14} fill="#1E1E1E" stroke={ink} strokeWidth={5} opacity={0.92} />
       ) : null}
       {mouth}

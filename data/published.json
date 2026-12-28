@@ -827,9 +827,10 @@
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hero_bongo_01-16.mp4",
         "style": "hero",
         "title": "Meet Bongo! The New Coree Crew Friend 🎉 #shorts",
-        "slot": "2027-01-16T15:00:00Z",
+        "slot": null,
         "approved": true,
-        "featured": "bongo"
+        "featured": "bongo",
+        "note": "keyingi rejaga (o'rniga Dizzy VS Upside Down)"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/compilation_2.mp4",
@@ -961,6 +962,24 @@
         "slot": "2027-01-11T15:00:00Z",
         "approved": true,
         "note": "trend: 'But Everyone Is a Baby' (49K) original versiyasi"
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/vs_dizzy_upside.mp4",
+        "style": "vs",
+        "members": [
+          "tiko",
+          "pluma",
+          "coree",
+          "zappi",
+          "bloop",
+          "moxi",
+          "rexo",
+          "leafy"
+        ],
+        "title": "Everyone DIZZY 😵‍💫 VS Everyone UPSIDE DOWN 🙃 Which Is Better? #shorts",
+        "slot": "2027-01-16T15:00:00Z",
+        "approved": true,
+        "note": "trend: 'ALIVE BUT FEELING DIZZY 🆚 UPSIDE DOWN' (233K) original versiyasi; CREW_OUTRO=0, VS_SECONDS=8.8"
       }
     ],
     "hero_featured": [

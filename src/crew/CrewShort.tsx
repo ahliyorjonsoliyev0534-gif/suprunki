@@ -1280,10 +1280,20 @@ const MOOD_STEP = 1.4;
 const moodAt = (k: number) => MOOD_START + MOOD_STEP * k;
 const MOOD_END = moodAt(MOOD_SIZE - 1) + 1;
 
+type MoodKind = "sleepy" | "baby" | "dizzy" | "upside";
+const MOOD_CFG: Record<MoodKind, { t1: string; t2: string; c2: string; word: string; wc: string; count: string; bottom: string; sky: string; ground: string }> = {
+  sleepy: { t1: "EVERYONE IS SLEEPY", t2: "WHO IS THE SLEEPIEST?", c2: "#B9FF6B", word: "SLEEPY", wc: "#B9E1FF", count: "ASLEEP", bottom: "WHO IS THE SLEEPIEST? COMMENT!", sky: "linear-gradient(180deg, #0E1240 0%, #2A2A7A 60%, #3D3F96 100%)", ground: "#1B5E3A" },
+  baby: { t1: "EVERYONE IS A BABY", t2: "WHO IS THE CUTEST?", c2: "#FF4FA8", word: "BABY", wc: "#FF4FA8", count: "BABIES", bottom: "WHO IS THE CUTEST? COMMENT!", sky: "linear-gradient(180deg, #8FD8FF 0%, #CDEFFF 55%, #FFE3F1 100%)", ground: "#8EE07A" },
+  dizzy: { t1: "EVERYONE IS DIZZY", t2: "WHO IS THE DIZZIEST?", c2: "#FFE14D", word: "DIZZY", wc: "#FFE14D", count: "DIZZY", bottom: "WHO IS THE DIZZIEST? COMMENT!", sky: "linear-gradient(180deg, #FF7A3D 0%, #FFB04D 55%, #FFE08A 100%)", ground: "#4DB36B" },
+  upside: { t1: "EVERYONE UPSIDE DOWN", t2: "WHO LOOKS FUNNIEST?", c2: "#7DF9FF", word: "FLIP!", wc: "#7DF9FF", count: "FLIPPED", bottom: "WHO LOOKS FUNNIEST? COMMENT!", sky: "linear-gradient(180deg, #3D9BFF 0%, #8FD0FF 60%, #CDEFFF 100%)", ground: "#5BC85B" },
+};
+
 const Mood: React.FC<CrewProps> = ({ style, members, bpm, seed }) => {
   const { frame, beatLen, bump } = useBeat(bpm);
   const { width, height, fps } = useVideoConfig();
-  const sleepy = style === "sleepy";
+  const kind = style as MoodKind;
+  const cfg = MOOD_CFG[kind];
+  const sleepy = kind === "sleepy";
   const crew = members.map(memberById).filter((m) => !m.shape || m.shape === "capsule").slice(0, MOOD_SIZE);
   const beat = frame / beatLen;
   const done = crew.filter((_, k) => beat >= moodAt(k)).length;
@@ -1291,18 +1301,11 @@ const Mood: React.FC<CrewProps> = ({ style, members, bpm, seed }) => {
   const endFrame = Math.round(MOOD_END * beatLen);
   const charSize = width * 0.235;
   const slot = (i: number) => ({ x: (i % 4) * (width / 4) + width / 8, y: i < 4 ? height * 0.22 : height * 0.455 });
-  const word = sleepy ? "SLEEPY" : "BABY";
   const stars = useMemo(() => new Array(40).fill(0).map((_, i) => ({ x: random(`st${seed}${i}`) * width, y: random(`sy${seed}${i}`) * height * 0.6, r: 2 + random(`sr${seed}${i}`) * 4 })), [seed, width, height]);
 
   return (
     <AbsoluteFill>
-      <AbsoluteFill
-        style={{
-          background: sleepy
-            ? "linear-gradient(180deg, #0E1240 0%, #2A2A7A 60%, #3D3F96 100%)"
-            : "linear-gradient(180deg, #8FD8FF 0%, #CDEFFF 55%, #FFE3F1 100%)",
-        }}
-      />
+      <AbsoluteFill style={{ background: cfg.sky }} />
       {sleepy ? (
         <>
           {stars.map((s, i) => (
@@ -1315,27 +1318,31 @@ const Mood: React.FC<CrewProps> = ({ style, members, bpm, seed }) => {
           <div key={i} style={{ position: "absolute", left: ((i * 0.27 + frame / 900) % 1.2) * width - width * 0.1, top: height * (0.16 + 0.05 * (i % 2)), width: width * 0.22, height: width * 0.08, borderRadius: width, background: "#FFF", opacity: 0.85 }} />
         ))
       )}
-      {/* yer */}
-      <div style={{ position: "absolute", left: 0, right: 0, top: height * 0.665, bottom: 0, background: sleepy ? "#1B5E3A" : "#8EE07A", borderTop: "6px solid #111" }} />
-      <Title text={sleepy ? "EVERYONE IS SLEEPY" : "EVERYONE IS A BABY"} top={height * 0.035} size={width * 0.085} color="#FFFFFF" />
-      <Title text={sleepy ? "WHO IS THE SLEEPIEST?" : "WHO IS THE CUTEST?"} top={height * 0.1} size={width * 0.075} color={sleepy ? "#B9FF6B" : "#FF4FA8"} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: height * 0.665, bottom: 0, background: cfg.ground, borderTop: "6px solid #111" }} />
+      <Title text={cfg.t1} top={height * 0.035} size={width * 0.085} color="#FFFFFF" />
+      <Title text={cfg.t2} top={height * 0.1} size={width * 0.075} color={cfg.c2} />
       {crew.map((m, i) => {
         const at = Math.round(moodAt(i) * beatLen);
         const on = frame >= at;
         const pop = on ? spring({ frame: frame - at, fps, config: { damping: 8 } }) : 0;
         const { x, y } = slot(i);
-        const sway = on ? Math.sin(frame / (sleepy ? 22 : 9) + i) * (sleepy ? 6 : 5) : Math.sin(frame / 8 + i) * 2;
-        const nod = on && sleepy ? Math.max(0, Math.sin(frame / 18 + i)) * 10 : 0;
+        let rot = on ? Math.sin(frame / (sleepy ? 22 : 9) + i) * (sleepy ? 6 : 5) : Math.sin(frame / 8 + i) * 2;
+        if (on && sleepy) rot += Math.max(0, Math.sin(frame / 18 + i)) * 10;
+        if (on && kind === "dizzy") rot = Math.sin(frame / 5 + i) * 14;
+        if (kind === "upside" && on) rot = 180 * spring({ frame: frame - at, fps, config: { damping: 11 } }) + Math.sin(frame / 9 + i) * 5;
+        const flip = kind === "upside";
+        const mood = !on ? "smile" : kind === "sleepy" ? "sleepy" : kind === "baby" ? "baby" : kind === "dizzy" ? "dizzy" : "smile";
+        const mouth = !on ? bump * 0.8 : sleepy ? 0.5 + 0.5 * Math.sin(frame / 12 + i) : kind === "upside" ? 0.4 + bump * 0.6 : kind === "dizzy" ? 0.3 + 0.3 * Math.sin(frame / 6 + i) : 0;
         const puff = frame - at;
         return (
           <React.Fragment key={m.id}>
             {on ? (
-              <div style={{ position: "absolute", left: x - charSize * 0.6, top: y - charSize * 0.42, width: charSize * 1.2, textAlign: "center", fontFamily: TITLE_FONT, fontSize: width * 0.042, color: sleepy ? "#B9E1FF" : "#FF4FA8", WebkitTextStroke: "2px black", paintOrder: "stroke fill", transform: `scale(${pop})` }}>
-                {word}
+              <div style={{ position: "absolute", left: x - charSize * 0.6, top: y - charSize * 0.42, width: charSize * 1.2, textAlign: "center", fontFamily: TITLE_FONT, fontSize: width * 0.042, color: cfg.wc, WebkitTextStroke: "2px black", paintOrder: "stroke fill", transform: `scale(${pop})` }}>
+                {cfg.word}
               </div>
             ) : null}
-            <div style={{ position: "absolute", left: x - charSize / 2, top: y, transform: `translateY(${on ? 0 : -bump * 12}px) rotate(${sway + nod}deg) scale(${on ? (sleepy ? 1 : 0.85 + pop * 0.15) : 1})`, transformOrigin: "50% 100%" }}>
-              <CrewSvg member={m} size={charSize} mood={on ? (sleepy ? "sleepy" : "baby") : "smile"} mouthOpen={on ? (sleepy ? 0.5 + 0.5 * Math.sin(frame / 12 + i) : 0) : bump * 0.8} blink={!on && (frame + i * 13) % 80 < 3 ? 1 : 0} />
+            <div style={{ position: "absolute", left: x - charSize / 2, top: y, width: charSize, height: charSize * 1.3, transform: `translateY(${on ? 0 : -bump * 12}px) rotate(${rot}deg) scale(${on && kind === "baby" ? 0.85 + pop * 0.15 : 1})`, transformOrigin: flip ? "50% 50%" : "50% 100%" }}>
+              <CrewSvg member={m} size={charSize} mood={mood} mouthOpen={mouth} blink={!on && (frame + i * 13) % 80 < 3 ? 1 : 0} />
             </div>
             {on && sleepy
               ? [0, 1, 2].map((z) => {
@@ -1345,11 +1352,19 @@ const Mood: React.FC<CrewProps> = ({ style, members, bpm, seed }) => {
                   );
                 })
               : null}
-            {on && !sleepy
+            {on && kind === "baby"
               ? [0, 1].map((h) => {
                   const t = ((frame - at) / fps + h * 0.9) % 1.8;
                   return (
                     <div key={h} style={{ position: "absolute", left: x + charSize * (h ? 0.25 : -0.4), top: y - t * charSize * 0.3, fontSize: width * 0.04, opacity: Math.max(0, 1 - t / 1.8) }}>💗</div>
+                  );
+                })
+              : null}
+            {on && kind === "dizzy"
+              ? [0, 1, 2].map((k) => {
+                  const ang = frame / 6 + (k * Math.PI * 2) / 3;
+                  return (
+                    <div key={k} style={{ position: "absolute", left: x + Math.cos(ang) * charSize * 0.42 - width * 0.018, top: y + charSize * 0.02 + Math.sin(ang) * charSize * 0.1, fontSize: width * 0.036 }}>⭐</div>
                   );
                 })
               : null}
@@ -1359,10 +1374,10 @@ const Mood: React.FC<CrewProps> = ({ style, members, bpm, seed }) => {
           </React.Fragment>
         );
       })}
-      <div style={{ position: "absolute", top: height * 0.69, width: "100%", textAlign: "center", fontFamily: TITLE_FONT, fontSize: width * 0.085, color: sleepy ? "#B9E1FF" : "#FF4FA8", WebkitTextStroke: "4px black", paintOrder: "stroke fill", transform: `scale(${1 + bump * 0.06})` }}>
-        {done}/{crew.length} {sleepy ? "ASLEEP" : "BABIES"}
+      <div style={{ position: "absolute", top: height * 0.69, width: "100%", textAlign: "center", fontFamily: TITLE_FONT, fontSize: width * 0.085, color: cfg.wc, WebkitTextStroke: "4px black", paintOrder: "stroke fill", transform: `scale(${1 + bump * 0.06})` }}>
+        {done}/{crew.length} {cfg.count}
       </div>
-      {all ? <BottomText text={sleepy ? "WHO IS THE SLEEPIEST? COMMENT!" : "WHO IS THE CUTEST? COMMENT!"} from={endFrame} /> : null}
+      {all ? <BottomText text={cfg.bottom} from={endFrame} /> : null}
     </AbsoluteFill>
   );
 };
@@ -1382,6 +1397,8 @@ const sfxEvents = (style: CrewProps["style"]): SfxEvent[] => {
   switch (style) {
     case "sleepy":
     case "baby":
+    case "dizzy":
+    case "upside":
       add("whoosh", 0, 0.35);
       for (let k = 0; k < MOOD_SIZE; k++) add(`pop${k % 11}`, moodAt(k), 0.6);
       add("cheer", MOOD_END, 0.45);
@@ -1652,7 +1669,7 @@ export const CrewShort: React.FC<CrewProps> = (props) => {
     if (props.style === "survive") return <Survive {...props} />;
     if (props.style === "game") return <Game {...props} />;
     if (props.style === "countdown") return <Countdown {...props} />;
-    if (props.style === "sleepy" || props.style === "baby") return <Mood {...props} />;
+    if (props.style === "sleepy" || props.style === "baby" || props.style === "dizzy" || props.style === "upside") return <Mood {...props} />;
     return <Party {...props} />;
   }, [props]);
 
