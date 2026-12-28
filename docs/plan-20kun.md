@@ -45,7 +45,7 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 - [x] 12-28: kompilyatsiya #3 oldindan tayyor (8:07, thumbnails/coree-compilation-3.jpg)
 - [ ] 01-08: Yangi yil mavzusi tugaydi (CREW_THEME o'chiriladi)
 - [ ] 01-11 (dushanba): haftalik hisobot
-- [ ] 01-14 (payshanba): kompilyatsiya #4 sahnalari; oylik hisobot (docs/plan-2026-12.md)
+- [x] 12-28: kompilyatsiya #4 oldindan tayyor (8:04, thumbnails/coree-compilation-4.jpg)
 - [ ] 01-16: keyingi 20 kunlik reja
 
 ## Audit xulosasi (2026-12-27, vidIQ)
