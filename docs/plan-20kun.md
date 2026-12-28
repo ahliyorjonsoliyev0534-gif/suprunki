@@ -34,7 +34,17 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 | 01-15 Ju |  | Everyone Is Bloop Now?! 🎨😂 | Guess the Shadow in 3 Seconds! 🕵️ | — |
 | 01-16 Sh | Best Color Parties! 🎨 Top Coree Crew Moments / Compilation #4 | ALL 15 Turned Into Tiko?! 😱🎨 | Meet Bongo! The New Coree Crew Friend 🎉 | Pick Your Color! 🎷 vs 🍬 vs ⚫ vs 🩵 / Neon Hop Race #23 🏁 |
 
+## Kanal farqi (foydalanuvchi: "ekala kanal vidyolari bir xil bolib qolmasin")
+- Sprunki Core: faqat Coree Crew Shorts (party, game, band, shadow, odd, hero, mix, VS, countdown) + shanba kompilyatsiyasi.
+- HopNova: faqat neon poygalar (uzun) va poyga Shorts (hopshort). Crew formatlari HopNova'ga, poygalar Sprunki Core'ga qo'yilmaydi.
+- Bir kanalda ketma-ket ikki kun bir xil qahramon/format bosh rolda bo'lmasin.
+
+## Trend tahlili (2026-12-28, vidIQ outliers)
+- Sprunki nishi Shorts: "X ALIVE BUT EVERYONE A 🆚 EVERYONE B" (5 s, 200–530K), "But Everyone Is SLEEPY/BABY — Who Is The Cutest?" (49–102K, 35x), "Can you catch…?" challenge. → Original versiya: VS format (01-12, 01-14 sinov); "Everyone Is Sleepy" formati keyingi rejaga.
+- Poyga Shorts: "Pick One! Marble Race" (735K, 136x), "Which colour is last?" (elimination), 8–30 s qisqa poygalar. → HopNova 30 s Shorts sinovi (01-03/04/06); elimination formati keyingi rejaga.
+
 ## Sanali vazifalar
+- [ ] 01-15: VS sinovi natijasi (01-12, 01-14) — party Shorts bilan solishtir.
 - [ ] 01-08: HopNova Shorts sinovi natijasi (01-03, 01-04, 01-06 Shorts vs 01-05/01-07 poygalar: ko'rish, obunachi). Yaxshi bo'lsa — 01-10 dan HopNova'da Shorts ko'paytiriladi; yomon bo'lsa — faqat poyga.
 - [x] 12-27: Yangi yil mavzusi (qor, Santa qalpog'i) va "Countdown to 2027" formati qo'shildi
 - [x] 12-27 19:40Z: audit bajarildi (pastda "Audit xulosasi"); navbat 01-10 dan moslashtirildi

@@ -746,7 +746,7 @@
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/mix_grp_01-12.mp4",
         "style": "mix",
         "title": "5 Sleepy Friends Make A Song! 😴🎶 #shorts",
-        "slot": "2027-01-12T15:00:00Z",
+        "slot": null,
         "approved": true,
         "members": [
           "leafy",
@@ -754,7 +754,8 @@
           "bongo",
           "nova",
           "tiko"
-        ]
+        ],
+        "note": "keyingi rejaga (o'rniga VS sinovi)"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_zappi_01-13.mp4",
@@ -791,9 +792,10 @@
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hero_leafy_01-14.mp4",
         "style": "hero",
         "title": "Can You Guess Who Is Hiding? 🕵️ 3 Seconds! #shorts",
-        "slot": "2027-01-14T15:00:00Z",
+        "slot": null,
         "approved": true,
-        "featured": "leafy"
+        "featured": "leafy",
+        "note": "keyingi rejaga (o'rniga VS sinovi)"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_bloop_01-15.mp4",
@@ -897,6 +899,30 @@
           "coree",
           "uku"
         ]
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/vs_saxo_leafy.mp4",
+        "style": "vs",
+        "members": [
+          "saxo",
+          "leafy"
+        ],
+        "title": "Everyone Saxo VS Everyone Leafy! 🎷🌱 Which Is Better? #shorts",
+        "slot": "2027-01-12T15:00:00Z",
+        "approved": true,
+        "note": "sinov: Sprunki nishidagi 'everyone X vs everyone Y' trendining original versiyasi (scripts/vs_short.sh)"
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/vs_bongo_pluma.mp4",
+        "style": "vs",
+        "members": [
+          "bongo",
+          "pluma"
+        ],
+        "title": "Everyone Bongo VS Everyone Pluma! 🥁💗 Pick One! #shorts",
+        "slot": "2027-01-14T15:00:00Z",
+        "approved": true,
+        "note": "sinov: VS format"
       }
     ],
     "hero_featured": [
