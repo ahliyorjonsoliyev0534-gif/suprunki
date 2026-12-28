@@ -1,9 +1,11 @@
-"""OpenAI yordamida ssenariy, sarlavha, tavsif va teglar yozish."""
+"""OpenAI (yoki bepul Pollinations) yordamida ssenariy, sarlavha, tavsif va teglar yozish."""
 
 from __future__ import annotations
 
 import json
 import math
+import re
+import time
 from dataclasses import asdict, dataclass, field
 
 from openai import OpenAI
@@ -64,22 +66,74 @@ class VideoScript:
 
 class ScriptWriter:
     def __init__(self) -> None:
-        if not settings.openai_api_key:
-            raise RuntimeError("OPENAI_API_KEY topilmadi. .env fayliga yozing.")
-        self.client = OpenAI(api_key=settings.openai_api_key)
+        if settings.openai_api_key:
+            self.client = OpenAI(api_key=settings.openai_api_key)
+            self.model = settings.openai_model
+            self.free = False
+        else:
+            # Bepul rejim: OpenAI bilan bir xil formatdagi Pollinations API, kalit kerak emas
+            self.client = OpenAI(api_key="free", base_url=settings.free_llm_url, timeout=180, max_retries=1)
+            self.model = settings.free_llm_model
+            self.free = True
 
     # ------------------------------------------------------------------ helpers
+    @staticmethod
+    def _parse_json(text: str) -> dict:
+        text = (text or "").strip()
+        if text.startswith("```"):
+            text = text.split("\n", 1)[1] if "\n" in text else ""
+            text = text.rsplit("```", 1)[0]
+        start, end = text.find("{"), text.rfind("}")
+        if start == -1 or end == -1:
+            raise ValueError(f"AI javobida JSON topilmadi: {text[:200]!r}")
+        return json.loads(text[start:end + 1])
+
+    # Bepul Pollinations: "1 reply every 45 seconds per network". GitHub runnerlarida
+    # ketma-ket so'rovlar shu chegaraga uriladi (402/429), shuning uchun oraliq saqlaymiz.
+    FREE_GAP_SECONDS = 47
+
+    _last_free_call = 0.0  # barcha ScriptWriter'lar uchun umumiy (bir ishga tushirishda bir nechta video)
+
+    def _wait_free_slot(self) -> None:
+        last = ScriptWriter._last_free_call
+        if last:
+            pause = self.FREE_GAP_SECONDS - (time.monotonic() - last)
+            if pause > 0:
+                time.sleep(pause)
+        ScriptWriter._last_free_call = time.monotonic()
+
+    def _retry_wait(self, error: Exception, attempt: int) -> float:
+        if not self.free:
+            return 5 * (attempt + 1)
+        match = re.search(r"[Rr]etry after (\d+)", str(error))
+        if match:
+            return int(match.group(1)) + 3
+        return min(15 * (attempt + 1), 60)
+
     def _ask(self, prompt: str, temperature: float = 0.9) -> dict:
-        response = self.client.chat.completions.create(
-            model=settings.openai_model,
-            temperature=temperature,
-            response_format={"type": "json_object"},
-            messages=[
-                {"role": "system", "content": SYSTEM_PROMPT},
-                {"role": "user", "content": prompt},
-            ],
-        )
-        return json.loads(response.choices[0].message.content)
+        last_error: Exception | None = None
+        attempts = 6 if self.free else 4
+        for attempt in range(attempts):
+            if self.free:
+                self._wait_free_slot()
+            try:
+                kwargs = {}
+                if not self.free:
+                    kwargs["temperature"] = temperature  # bepul rejimda model o'z qiymatini ishlatadi
+                response = self.client.chat.completions.create(
+                    model=self.model,
+                    response_format={"type": "json_object"},
+                    messages=[
+                        {"role": "system", "content": SYSTEM_PROMPT},
+                        {"role": "user", "content": prompt},
+                    ],
+                    **kwargs,
+                )
+                return self._parse_json(response.choices[0].message.content)
+            except Exception as error:  # noqa: BLE001 - tarmoq yoki JSON xatosi: qayta urinamiz
+                last_error = error
+                time.sleep(self._retry_wait(error, attempt))
+        raise RuntimeError(f"Ssenariy yozib bo'lmadi ({settings.llm_name}): {last_error}")
 
     @staticmethod
     def _scenes(raw: list[dict]) -> list[Scene]:

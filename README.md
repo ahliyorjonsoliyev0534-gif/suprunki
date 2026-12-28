@@ -9,7 +9,7 @@ Mavzu → Ssenariy (OpenAI) → Ovoz (Edge-TTS) → Rasmlar (sizniki yoki AI) �
 
 | Narsa | Vosita | Narxi |
 |---|---|---|
-| Ssenariy, sarlavha, teglar | OpenAI `gpt-4o-mini` | Bir video taxminan $0.01–0.05 |
+| Ssenariy, sarlavha, teglar | Pollinations AI (kalitsiz) yoki OpenAI `gpt-4o-mini` | Bepul (OpenAI bilan: bir video taxminan $0.01–0.05) |
 | Ovoz | Edge-TTS | Bepul |
 | Rasmlar | `assets/characters` dagi rasmlaringiz va Pollinations.ai | Bepul |
 | Montaj va subtitr | FFmpeg | Bepul |
@@ -32,7 +32,7 @@ Mavzu → Ssenariy (OpenAI) → Ovoz (Edge-TTS) → Rasmlar (sizniki yoki AI) �
    cd suprunki
    pip install -r requirements.txt
    ```
-3. `.env.example` faylini `.env` deb nusxalang va `OPENAI_API_KEY` ni yozing.
+3. `.env.example` faylini `.env` deb nusxalang. `OPENAI_API_KEY` ixtiyoriy: bo'sh qolsa ssenariyni bepul Pollinations AI yozadi.
 
 ## 2. YouTube'ga ulash (bir marta, parol kerak emas)
 
@@ -85,8 +85,8 @@ Natija `output/<sana>-<mavzu>/` papkasiga tushadi. Ichida `video.mp4`, `thumbnai
 ## 4. To'liq avtomatik rejim: GitHub Actions (bepul, kompyuter yoqiq turishi shart emas)
 
 1. GitHub'da repo sahifasini oching: **Settings → Secrets and variables → Actions → New repository secret**. Ikkita secret qo'shing:
-   - `OPENAI_API_KEY`: OpenAI kalitingiz.
-   - `YT_TOKEN_JSON`: `token.json` faylining **butun ichidagi matni**.
+   - `YT_TOKEN_JSON`: `token.json` faylining **butun ichidagi matni** (majburiy).
+   - `OPENAI_API_KEY`: ixtiyoriy. Qo'shmasangiz bepul Pollinations AI ishlatiladi.
 2. Ixtiyoriy: **Variables** bo'limida `YT_PRIVACY` (`public`), `TTS_VOICE`, `MADE_FOR_KIDS` ni sozlashingiz mumkin.
 3. Bu kod `main` branchiga qo'shilgach, tizim har kuni 19:23 da (Toshkent vaqti) 2 ta Short yasab yuklaydi. Qo'lda ishga tushirish: **Actions → Sprunki Autopilot → Run workflow**.
 4. Tayyor videolarni Actions sahifasidan 3 kun davomida yuklab olib ko'rishingiz mumkin.

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import asyncio
+import os
 import time
 from dataclasses import dataclass
 from pathlib import Path
@@ -28,6 +29,8 @@ async def _synthesize(text: str, out_file: Path) -> list[Word]:
         rate=settings.voice_rate,
         pitch=settings.voice_pitch,
         boundary="WordBoundary",
+        # Proksi orqali ishlaydigan muhitlar uchun (oddiy kompyuterda bo'sh bo'ladi)
+        proxy=os.getenv("HTTPS_PROXY") or os.getenv("https_proxy") or None,
     )
     words: list[Word] = []
     with open(out_file, "wb") as audio:

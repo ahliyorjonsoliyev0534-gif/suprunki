@@ -125,7 +125,7 @@ def make(topic: str | None, fmt: str, minutes: float, upload: bool = False,
     work_dir = settings.output_dir / f"{stamp}-{fmt}-{_slug(topic)}"
     work_dir.mkdir(parents=True, exist_ok=True)
 
-    log("Ssenariy yozilmoqda (OpenAI)")
+    log(f"Ssenariy yozilmoqda ({settings.llm_name})")
     script = writer.write(topic, fmt, minutes)
     if not script.scenes:
         raise RuntimeError("Ssenariy bo'sh qaytdi")

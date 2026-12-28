@@ -40,7 +40,7 @@ def cmd_check(_: argparse.Namespace) -> None:
 
     print("Tekshiruv:")
     line("FFmpeg", bool(shutil.which("ffmpeg")), "https://ffmpeg.org/download.html dan o'rnating")
-    line("OPENAI_API_KEY", bool(settings.openai_api_key), ".env fayliga yozing")
+    print(f"  [i] Ssenariy yozuvchi AI: {settings.llm_name}")
     from .visuals import character_library
 
     chars = character_library()
