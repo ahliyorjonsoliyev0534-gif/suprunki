@@ -42,7 +42,7 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 - [x] 12-27: kompilyatsiya #2 tayyor (8:20, 56 sahna, thumbnails/coree-compilation-2.jpg) — ~54 ta Yangi yil sahnasini render qil (CREW_OUTRO=0 CREW_THEME=newyear) + muqova
 - [ ] 01-04 (dushanba): haftalik hisobot
 - [ ] 01-05: audit natijasiga ko'ra eng yaxshi formatlar ko'paytiriladi, eng ko'p ko'rilgan Short'ning "Part 2" si
-- [ ] 01-07 (payshanba): kompilyatsiya #3 sahnalari (oddiy mavzu)
+- [x] 12-28: kompilyatsiya #3 oldindan tayyor (8:07, thumbnails/coree-compilation-3.jpg)
 - [ ] 01-08: Yangi yil mavzusi tugaydi (CREW_THEME o'chiriladi)
 - [ ] 01-11 (dushanba): haftalik hisobot
 - [ ] 01-14 (payshanba): kompilyatsiya #4 sahnalari; oylik hisobot (docs/plan-2026-12.md)
