@@ -913,7 +913,7 @@
         "title": "Everyone Saxo VS Everyone Leafy! 🎷🌱 Which Is Better? #shorts",
         "slot": "2027-01-12T15:00:00Z",
         "approved": true,
-        "note": "sinov: Sprunki nishidagi 'everyone X vs everyone Y' trendining original versiyasi (scripts/vs_short.sh)"
+        "note": "sinov: Sprunki nishidagi 'everyone X vs everyone Y' trendining original versiyasi (scripts/vs_short.sh); qayta render: --style party saxo + party leafy (CREW_OUTRO=0)"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/vs_bongo_pluma.mp4",
@@ -925,7 +925,7 @@
         "title": "Everyone Bongo VS Everyone Pluma! 🥁💗 Pick One! #shorts",
         "slot": "2027-01-14T15:00:00Z",
         "approved": true,
-        "note": "sinov: VS format"
+        "note": "sinov: VS format; qayta render: --style party bongo + party pluma (CREW_OUTRO=0)"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/sleepy_01-09.mp4",
@@ -979,7 +979,7 @@
         "title": "Everyone DIZZY 😵‍💫 VS Everyone UPSIDE DOWN 🙃 Which Is Better? #shorts",
         "slot": "2027-01-16T15:00:00Z",
         "approved": true,
-        "note": "trend: 'ALIVE BUT FEELING DIZZY 🆚 UPSIDE DOWN' (233K) original versiyasi; CREW_OUTRO=0, VS_SECONDS=8.8"
+        "note": "trend: 'ALIVE BUT FEELING DIZZY 🆚 UPSIDE DOWN' (233K) original versiyasi; CREW_OUTRO=0, VS_SECONDS=8.8; qayta render: --style dizzy + upside (CREW_OUTRO=0)"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/vs_sad_happy.mp4",
@@ -997,7 +997,7 @@
         "title": "Everyone SAD 💧 VS Everyone HAPPY 😄 Which Is Better? #shorts",
         "slot": null,
         "approved": true,
-        "note": "keyingi reja (01-17+); trend: 'ALIVE BUT SAD' (61K/1 kun) original versiyasi"
+        "note": "keyingi reja (01-17+); trend: 'ALIVE BUT SAD' (61K/1 kun) original versiyasi; qayta render: --style sad + happy (CREW_OUTRO=0)"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/vs_tiny_giant.mp4",
@@ -1015,7 +1015,7 @@
         "title": "Everyone TINY 🤏 VS Everyone GIANT 🦖 Which Is Better? #shorts",
         "slot": null,
         "approved": true,
-        "note": "keyingi reja (01-17+); trend: 'SMALL VERSION 🆚 3D VERSION' (197K) original versiyasi"
+        "note": "keyingi reja (01-17+); trend: 'SMALL VERSION 🆚 3D VERSION' (197K) original versiyasi; qayta render: --style tiny + giant (CREW_OUTRO=0)"
       }
     ],
     "hero_featured": [
