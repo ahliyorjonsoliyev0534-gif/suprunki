@@ -980,6 +980,42 @@
         "slot": "2027-01-16T15:00:00Z",
         "approved": true,
         "note": "trend: 'ALIVE BUT FEELING DIZZY 🆚 UPSIDE DOWN' (233K) original versiyasi; CREW_OUTRO=0, VS_SECONDS=8.8"
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/vs_sad_happy.mp4",
+        "style": "vs",
+        "members": [
+          "bloop",
+          "leafy",
+          "rexo",
+          "coree",
+          "pluma",
+          "zappi",
+          "tiko",
+          "moxi"
+        ],
+        "title": "Everyone SAD 💧 VS Everyone HAPPY 😄 Which Is Better? #shorts",
+        "slot": null,
+        "approved": true,
+        "note": "keyingi reja (01-17+); trend: 'ALIVE BUT SAD' (61K/1 kun) original versiyasi"
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/vs_tiny_giant.mp4",
+        "style": "vs",
+        "members": [
+          "bloop",
+          "leafy",
+          "rexo",
+          "coree",
+          "pluma",
+          "zappi",
+          "tiko",
+          "moxi"
+        ],
+        "title": "Everyone TINY 🤏 VS Everyone GIANT 🦖 Which Is Better? #shorts",
+        "slot": null,
+        "approved": true,
+        "note": "keyingi reja (01-17+); trend: 'SMALL VERSION 🆚 3D VERSION' (197K) original versiyasi"
       }
     ],
     "hero_featured": [

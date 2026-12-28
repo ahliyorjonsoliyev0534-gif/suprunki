@@ -72,3 +72,10 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 - 2026-12-28 tahlil: Sprunki Core kunlik ko'rish 12-13…12-16 da 5–7.4K, video to'xtagach 12-19 dan kuniga 4–37 ga tushdi → uzluksizlik eng muhim omil. Qidiruv so'zlari: sprunki core, nova, sprunki friends, sprunki crew, bongo, tiko. HopNova: 30 kunda 175 ko'rish, 0 obunachi; eski avgust poygalari (1.2–1.7K) ko'rishni "tavsiya etilgan" orqali olgan; nishdagi o'sayotgan videolar asosan Shorts (lekin ko'pi begona personajlar — bizga mumkin emas).
 - 2026-12-28 (dushanba, haftalik): Sprunki Core 449 obunachi / 193,178 ko'rish / 158 video; HopNova 10 / 7,839 / 40. 12-16…12-27 tanaffus tufayli o'sish to'xtagan edi; 12-28 dan kuniga 3 ta yuklash qayta boshlandi.
 - 2026-12-27: Sprunki Core 449 obunachi / 193 176 ko'rish; HopNova 10 / 7 839
+
+### Keyingi reja uchun tayyor (01-17 dan)
+- 🆚 Everyone SAD 💧 VS Everyone HAPPY 😄 (fayl tayyor)
+- 🆚 Everyone TINY 🤏 VS Everyone GIANT 🦖 (fayl tayyor)
+- Yangi Coree Crew formatlari (kod tayyor): sleepy, baby, dizzy, upside, sad, happy, tiny, giant — `--style <nom>`; VS uchun `CREW_OUTRO=0` + `VS_SECONDS=<qisqasi> bash scripts/vs_short.sh`
+- HopNova: `HOP_ELIMINATION=1` — "Which Color Is LAST?" Short
+- AI (Veo 3.1) "loydan Coree" sinovi: kredit yetmadi (5 kr). Coree rasmi vidIQ'da: imageId cb1e4175-e31b-49e4-87e9-7dd156dddef2. 01-27 dan keyin (150 kr).

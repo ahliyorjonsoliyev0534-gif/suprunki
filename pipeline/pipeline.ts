@@ -215,6 +215,10 @@ const crewMeta = (style: CrewStyle, props: CrewProps) => {
     baby: [`Coree Crew But Everyone Is a BABY 🍼 Who Is The Cutest?`],
     dizzy: [`Coree Crew But Everyone Is DIZZY 😵‍💫 Who Is The Dizziest?`],
     upside: [`Coree Crew But Everyone Is UPSIDE DOWN 🙃`],
+    sad: [`Coree Crew But Everyone Is SAD 💧 Who Is The Saddest?`],
+    happy: [`Coree Crew But Everyone Is HAPPY 😄 Who Is The Happiest?`],
+    tiny: [`Coree Crew But Everyone Is TINY 🤏 Who Is The Cutest?`],
+    giant: [`Coree Crew But Everyone Is GIANT 🦖 Who Is The Biggest?`],
     odd: [`Find the Odd ${star}! 👀`, `Only 1% Can Find the Odd ${star}! 🔍`, `Spot the Different ${star}! 👀`],
   };
   const title = `${pick(titles[style])} #shorts`;

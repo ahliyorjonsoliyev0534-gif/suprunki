@@ -25,7 +25,7 @@ type Props = {
   blink?: number;
   /** -1..1: ko'z qorachig'i qaysi tomonga qaraydi */
   lookX?: number;
-  mood?: "smile" | "shock" | "flat" | "sleepy" | "baby" | "dizzy";
+  mood?: "smile" | "shock" | "flat" | "sleepy" | "baby" | "dizzy" | "sad" | "happy";
 };
 
 const AccessoryShape: React.FC<{ type: Accessory; accent: string; ink: string; body: string }> = ({ type, accent, ink, body }) => {
@@ -113,7 +113,7 @@ export const CrewSvg: React.FC<Props> = ({
   const theme = React.useContext(CrewThemeContext);
   if (member.shape && member.shape !== "capsule") {
     return (
-      <InstrumentSvg member={member} size={size} colorOverride={colorOverride} look={look} mouthOpen={mouthOpen} blink={blink} lookX={lookX} mood={mood === "sleepy" || mood === "baby" || mood === "dizzy" ? "smile" : mood} />
+      <InstrumentSvg member={member} size={size} colorOverride={colorOverride} look={look} mouthOpen={mouthOpen} blink={blink} lookX={lookX} mood={mood === "sleepy" || mood === "baby" || mood === "dizzy" || mood === "sad" || mood === "happy" ? "smile" : mood} />
     );
   }
   const horror = look === "horror";
@@ -135,6 +135,21 @@ export const CrewSvg: React.FC<Props> = ({
     }
     if (mood === "sleepy") {
       return <path key={cx} d={`M${cx - 17} 126 Q${cx} 142 ${cx + 17} 126`} fill="none" stroke={ink} strokeWidth={7} strokeLinecap="round" />;
+    }
+    if (mood === "happy") {
+      return <path key={cx} d={`M${cx - 17} 134 Q${cx} 108 ${cx + 17} 134`} fill="none" stroke={ink} strokeWidth={8} strokeLinecap="round" />;
+    }
+    if (mood === "sad") {
+      const inner = cx < 100 ? 1 : -1;
+      return (
+        <g key={cx}>
+          <ellipse cx={cx} cy={130} rx={18} ry={20} fill="#FFF" stroke={ink} strokeWidth={5} />
+          <circle cx={cx + 1 + px} cy={137} r={8} fill="#111" />
+          <circle cx={cx + 4 + px} cy={133} r={2.5} fill="#FFF" />
+          <path d={`M${cx - 20 * inner} 104 L${cx + 18 * inner} 96`} stroke={ink} strokeWidth={6} strokeLinecap="round" />
+          <path d={`M${cx - 6} 150 q-6 12 0 18 q6 -6 0 -18 Z`} fill="#5BC8FF" stroke={ink} strokeWidth={2.5} />
+        </g>
+      );
     }
     if (mood === "dizzy") {
       return (
@@ -171,7 +186,11 @@ export const CrewSvg: React.FC<Props> = ({
 
   const mouthY = 182;
   const mouthRy = 3 + mouthOpen * 16;
-  const mouth = !horror && mood === "sleepy" ? (
+  const mouth = !horror && mood === "sad" ? (
+    <path d={`M82 ${mouthY + 8} Q100 ${mouthY - 10} 118 ${mouthY + 8}`} fill="none" stroke={ink} strokeWidth={6} strokeLinecap="round" />
+  ) : !horror && mood === "happy" ? (
+    <path d={`M76 ${mouthY - 8} Q100 ${mouthY + 26 + mouthOpen * 6} 124 ${mouthY - 8} Z`} fill="#2A0012" stroke={ink} strokeWidth={5} strokeLinejoin="round" />
+  ) : !horror && mood === "sleepy" ? (
     <ellipse cx={100} cy={mouthY + 2} rx={7} ry={5 + mouthOpen * 5} fill="#2A0012" stroke={ink} strokeWidth={4} />
   ) : !horror && mood === "baby" ? (
     <g stroke={ink} strokeWidth={4}>
@@ -209,7 +228,7 @@ export const CrewSvg: React.FC<Props> = ({
           <ellipse cx={144} cy={164} rx={15} ry={9} fill="#FF7AD9" opacity={0.75} />
         </g>
       ) : null}
-      {member.accessory === "visor" && !horror && mood !== "sleepy" && mood !== "baby" && mood !== "dizzy" ? (
+      {member.accessory === "visor" && !horror && mood !== "sleepy" && mood !== "baby" && mood !== "dizzy" && mood !== "sad" && mood !== "happy" ? (
         <rect x={46} y={108} width={108} height={36} rx={14} fill="#1E1E1E" stroke={ink} strokeWidth={5} opacity={0.92} />
       ) : null}
       {mouth}

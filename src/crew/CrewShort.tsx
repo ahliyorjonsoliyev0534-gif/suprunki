@@ -1280,11 +1280,15 @@ const MOOD_STEP = 1.4;
 const moodAt = (k: number) => MOOD_START + MOOD_STEP * k;
 const MOOD_END = moodAt(MOOD_SIZE - 1) + 1;
 
-type MoodKind = "sleepy" | "baby" | "dizzy" | "upside";
+type MoodKind = "sleepy" | "baby" | "dizzy" | "upside" | "sad" | "happy" | "tiny" | "giant";
 const MOOD_CFG: Record<MoodKind, { t1: string; t2: string; c2: string; word: string; wc: string; count: string; bottom: string; sky: string; ground: string }> = {
   sleepy: { t1: "EVERYONE IS SLEEPY", t2: "WHO IS THE SLEEPIEST?", c2: "#B9FF6B", word: "SLEEPY", wc: "#B9E1FF", count: "ASLEEP", bottom: "WHO IS THE SLEEPIEST? COMMENT!", sky: "linear-gradient(180deg, #0E1240 0%, #2A2A7A 60%, #3D3F96 100%)", ground: "#1B5E3A" },
   baby: { t1: "EVERYONE IS A BABY", t2: "WHO IS THE CUTEST?", c2: "#FF4FA8", word: "BABY", wc: "#FF4FA8", count: "BABIES", bottom: "WHO IS THE CUTEST? COMMENT!", sky: "linear-gradient(180deg, #8FD8FF 0%, #CDEFFF 55%, #FFE3F1 100%)", ground: "#8EE07A" },
   dizzy: { t1: "EVERYONE IS DIZZY", t2: "WHO IS THE DIZZIEST?", c2: "#FFE14D", word: "DIZZY", wc: "#FFE14D", count: "DIZZY", bottom: "WHO IS THE DIZZIEST? COMMENT!", sky: "linear-gradient(180deg, #FF7A3D 0%, #FFB04D 55%, #FFE08A 100%)", ground: "#4DB36B" },
+  sad: { t1: "EVERYONE IS SAD", t2: "WHO IS THE SADDEST?", c2: "#7FC8FF", word: "SAD", wc: "#7FC8FF", count: "SAD", bottom: "WHO IS THE SADDEST? COMMENT!", sky: "linear-gradient(180deg, #4A5568 0%, #718096 60%, #A0AEC0 100%)", ground: "#3E6B52" },
+  happy: { t1: "EVERYONE IS HAPPY", t2: "WHO IS THE HAPPIEST?", c2: "#FFE14D", word: "HAPPY", wc: "#FFE14D", count: "HAPPY", bottom: "WHO IS THE HAPPIEST? COMMENT!", sky: "linear-gradient(180deg, #FFD23F 0%, #FFE98A 55%, #FFF6CC 100%)", ground: "#6BD86B" },
+  tiny: { t1: "EVERYONE IS TINY", t2: "WHO IS THE SMALLEST?", c2: "#B9FF6B", word: "TINY", wc: "#B9FF6B", count: "TINY", bottom: "WHO IS THE CUTEST? COMMENT!", sky: "linear-gradient(180deg, #9B7BFF 0%, #C4B1FF 60%, #E8E0FF 100%)", ground: "#5BC85B" },
+  giant: { t1: "EVERYONE IS GIANT", t2: "WHO IS THE BIGGEST?", c2: "#FF7A3D", word: "GIANT", wc: "#FF7A3D", count: "GIANT", bottom: "WHO IS THE BIGGEST? COMMENT!", sky: "linear-gradient(180deg, #FF8A5B 0%, #FFB88A 60%, #FFE3CC 100%)", ground: "#4DB36B" },
   upside: { t1: "EVERYONE UPSIDE DOWN", t2: "WHO LOOKS FUNNIEST?", c2: "#7DF9FF", word: "FLIP!", wc: "#7DF9FF", count: "FLIPPED", bottom: "WHO LOOKS FUNNIEST? COMMENT!", sky: "linear-gradient(180deg, #3D9BFF 0%, #8FD0FF 60%, #CDEFFF 100%)", ground: "#5BC85B" },
 };
 
@@ -1318,6 +1322,13 @@ const Mood: React.FC<CrewProps> = ({ style, members, bpm, seed }) => {
           <div key={i} style={{ position: "absolute", left: ((i * 0.27 + frame / 900) % 1.2) * width - width * 0.1, top: height * (0.16 + 0.05 * (i % 2)), width: width * 0.22, height: width * 0.08, borderRadius: width, background: "#FFF", opacity: 0.85 }} />
         ))
       )}
+      {kind === "sad"
+        ? new Array(36).fill(0).map((_, i) => {
+            const rx = random(`rx${seed}${i}`) * width;
+            const ry = ((random(`ry${seed}${i}`) * height + frame * 22) % (height * 0.67));
+            return <div key={`r${i}`} style={{ position: "absolute", left: rx, top: ry, width: 4, height: 26, borderRadius: 2, background: "rgba(200,230,255,0.7)" }} />;
+          })
+        : null}
       <div style={{ position: "absolute", left: 0, right: 0, top: height * 0.665, bottom: 0, background: cfg.ground, borderTop: "6px solid #111" }} />
       <Title text={cfg.t1} top={height * 0.035} size={width * 0.085} color="#FFFFFF" />
       <Title text={cfg.t2} top={height * 0.1} size={width * 0.075} color={cfg.c2} />
@@ -1331,8 +1342,11 @@ const Mood: React.FC<CrewProps> = ({ style, members, bpm, seed }) => {
         if (on && kind === "dizzy") rot = Math.sin(frame / 5 + i) * 14;
         if (kind === "upside" && on) rot = 180 * spring({ frame: frame - at, fps, config: { damping: 11 } }) + Math.sin(frame / 9 + i) * 5;
         const flip = kind === "upside";
-        const mood = !on ? "smile" : kind === "sleepy" ? "sleepy" : kind === "baby" ? "baby" : kind === "dizzy" ? "dizzy" : "smile";
-        const mouth = !on ? bump * 0.8 : sleepy ? 0.5 + 0.5 * Math.sin(frame / 12 + i) : kind === "upside" ? 0.4 + bump * 0.6 : kind === "dizzy" ? 0.3 + 0.3 * Math.sin(frame / 6 + i) : 0;
+        if (on && kind === "sad") rot = Math.sin(frame / 30 + i) * 3;
+        const hop = on && kind === "happy" ? -Math.abs(Math.sin((frame / beatLen) * Math.PI + i)) * charSize * 0.18 : 0;
+        const grow = on && kind === "tiny" ? 1 - 0.55 * pop : on && kind === "giant" ? 1 + 0.35 * pop : 1;
+        const mood = !on ? "smile" : kind === "sleepy" || kind === "baby" || kind === "dizzy" || kind === "sad" || kind === "happy" ? kind : "smile";
+        const mouth = !on ? bump * 0.8 : kind === "happy" ? bump : kind === "tiny" || kind === "giant" ? bump * 0.8 : sleepy ? 0.5 + 0.5 * Math.sin(frame / 12 + i) : kind === "upside" ? 0.4 + bump * 0.6 : kind === "dizzy" ? 0.3 + 0.3 * Math.sin(frame / 6 + i) : 0;
         const puff = frame - at;
         return (
           <React.Fragment key={m.id}>
@@ -1341,7 +1355,7 @@ const Mood: React.FC<CrewProps> = ({ style, members, bpm, seed }) => {
                 {cfg.word}
               </div>
             ) : null}
-            <div style={{ position: "absolute", left: x - charSize / 2, top: y, width: charSize, height: charSize * 1.3, transform: `translateY(${on ? 0 : -bump * 12}px) rotate(${rot}deg) scale(${on && kind === "baby" ? 0.85 + pop * 0.15 : 1})`, transformOrigin: flip ? "50% 50%" : "50% 100%" }}>
+            <div style={{ position: "absolute", left: x - charSize / 2, top: y, width: charSize, height: charSize * 1.3, transform: `translateY(${on ? hop : -bump * 12}px) rotate(${rot}deg) scale(${on && kind === "baby" ? 0.85 + pop * 0.15 : grow})`, transformOrigin: flip ? "50% 50%" : "50% 100%" }}>
               <CrewSvg member={m} size={charSize} mood={mood} mouthOpen={mouth} blink={!on && (frame + i * 13) % 80 < 3 ? 1 : 0} />
             </div>
             {on && sleepy
@@ -1399,6 +1413,10 @@ const sfxEvents = (style: CrewProps["style"]): SfxEvent[] => {
     case "baby":
     case "dizzy":
     case "upside":
+    case "sad":
+    case "happy":
+    case "tiny":
+    case "giant":
       add("whoosh", 0, 0.35);
       for (let k = 0; k < MOOD_SIZE; k++) add(`pop${k % 11}`, moodAt(k), 0.6);
       add("cheer", MOOD_END, 0.45);
@@ -1669,7 +1687,7 @@ export const CrewShort: React.FC<CrewProps> = (props) => {
     if (props.style === "survive") return <Survive {...props} />;
     if (props.style === "game") return <Game {...props} />;
     if (props.style === "countdown") return <Countdown {...props} />;
-    if (props.style === "sleepy" || props.style === "baby" || props.style === "dizzy" || props.style === "upside") return <Mood {...props} />;
+    if (props.style === "sleepy" || props.style === "baby" || props.style === "dizzy" || props.style === "upside" || props.style === "sad" || props.style === "happy" || props.style === "tiny" || props.style === "giant") return <Mood {...props} />;
     return <Party {...props} />;
   }, [props]);
 
