@@ -28,9 +28,9 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 | 01-09 Sh | 15 Friends Change Color! 🎨 + 50 More Surprises / Coree Crew Compilation #3 | 15 Friends Become Pluma... Who's Last? 🎨 | Who Is This New Friend? 🤔 Guess in 3 Seconds! | Snow Race! ❄️ 🎸 vs ⚡ vs 🌳 vs 🌱 / Neon Hop #20 |
 | 01-10 Ya |  | Uku Takes Over All 15 Friends! 😳🎨 | Build The Perfect Beat With 7 Friends! 🎧 | ⭐ 15 Friends Become Mintz... Who's Last? 🎨 |
 | 01-11 Du |  | Wait For The Last One... All Barky! 🎨 | Secret Character Revealed... It's Moxi! 😱 | ⭐ Which Sound Is Your Favorite? 7 Friends 🎶 |
-| 01-12 Se |  | I Turned 15 Friends Into Coree! 🎨 | 5 Sleepy Friends Make A Song! 😴🎶 | ⚪ vs 🟣 vs 🥁 vs 🔴 / Who Crosses First? Neon Hop Race #21 🏁 |
+| 01-12 Se |  | I Turned 15 Friends Into Coree! 🎨 | 🆚 Everyone Saxo VS Everyone Leafy! 🎷🌱 Which Is Better? | ⚪ vs 🟣 vs 🥁 vs 🔴 / Who Crosses First? Neon Hop Race #21 🏁 |
 | 01-13 Ch |  | One By One They Become Zappi! 😱 | 6 Friends Build a Band! 🎸 | ⭐ 7 Friends Make 1 Song! Wait For The Drop 🎶 |
-| 01-14 Pa |  | 15 Colors → 1 Grimm! Watch Till The End 🎨 | Can You Guess Who Is Hiding? 🕵️ 3 Seconds! | 🎷 vs 💗 vs ⚡ vs 🧀 / Fastest Ball Wins! Neon Hop Race #22 |
+| 01-14 Pa |  | 15 Colors → 1 Grimm! Watch Till The End 🎨 | 🆚 Everyone Bongo VS Everyone Pluma! 🥁💗 Pick One! | 🎷 vs 💗 vs ⚡ vs 🧀 / Fastest Ball Wins! Neon Hop Race #22 |
 | 01-15 Ju |  | Everyone Is Bloop Now?! 🎨😂 | Guess the Shadow in 3 Seconds! 🕵️ | — |
 | 01-16 Sh | Best Color Parties! 🎨 Top Coree Crew Moments / Compilation #4 | ALL 15 Turned Into Tiko?! 😱🎨 | Meet Bongo! The New Coree Crew Friend 🎉 | Pick Your Color! 🎷 vs 🍬 vs ⚫ vs 🩵 / Neon Hop Race #23 🏁 |
 
