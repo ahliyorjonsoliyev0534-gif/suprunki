@@ -368,6 +368,7 @@ export const makeHop = async (opts: {
     music: "music.wav",
     durationInFrames: Math.ceil(seconds * FPS),
     channelName: settings.hopChannelName,
+    elimination: opts.short && process.env.HOP_ELIMINATION === "1" ? true : undefined,
   };
 
   const names = lanes.map((l) => memberById(l.member).name);

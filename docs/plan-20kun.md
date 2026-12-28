@@ -22,7 +22,7 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 | 01-03 Ya |  | Mintz Takes Over 15 Santas! 😱🎄 | Build A New Year Band, One By One! 🎆🥁 | 📱 4 Balls, 30 Seconds, 1 Winner! ⚡ vs 🟣 vs 🌱 vs 🧡 |
 | 01-04 Du |  | Snowy Color Party: All 15 Turn Into Nova! ❄️ | Make The New Year Beat! 7 Sounds 🎆🎧 | 📱 Pick Your Ball Fast! 💙 vs 🔴 vs 💗 vs 🍬 Who Wins? |
 | 01-05 Se |  | 15 Friends Turn Into Santa Bongo! 🥁🎄 | Guess The Holiday Mystery Friend! 🎁 | New Year Race #18 🎆 🧡 vs 🧀 vs 🌳 vs 🎸 — Pick Yours! |
-| 01-06 Ch |  | Wait For It... All 15 Become Saxo! 🎷❄️ | 5 Snowy Friends Wake Up And Sing! ❄️🎶 | 📱 Only 1 Ball Wins! ⚪ vs ⚫ vs 🥁 vs 🧀 |
+| 01-06 Ch |  | Wait For It... All 15 Become Saxo! 🎷❄️ | 5 Snowy Friends Wake Up And Sing! ❄️🎶 | 📱 Which Color Is LAST? ⚪ vs ⚫ vs 🥁 vs 🧀 Pick One! |
 | 01-07 Pa |  | Last Christmas Party: All Turn Into Brie! 🧀🎄 | Whose Shadow Is Under The Snow? ❄️🕵️ | 🔴 vs 🌱 vs 🍬 vs 💙 / Which Color Wins in 2027? Race #19 |
 | 01-08 Ju |  | ALL 15 Turned Into Rexo?! 😱🎨 | Find the Odd One in 3 Seconds! 👀 | — |
 | 01-09 Sh | 15 Friends Change Color! 🎨 + 50 More Surprises / Coree Crew Compilation #3 | 15 Friends Become Pluma... Who's Last? 🎨 | 😴 Everyone Is SLEEPY 😴 Who Is The Sleepiest? | Snow Race! ❄️ 🎸 vs ⚡ vs 🌳 vs 🌱 / Neon Hop #20 |

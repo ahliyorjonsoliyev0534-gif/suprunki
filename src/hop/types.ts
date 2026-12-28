@@ -16,6 +16,8 @@ export type HopProps = {
   music: string | null;
   durationInFrames: number;
   channelName: string;
+  /** "Who is last?": har bosqichda eng kam yulduzli yo'lak chiqib ketadi */
+  elimination?: boolean;
 };
 
 export const HOP_COLORS: { color: string; colorName: string }[] = [

@@ -127,7 +127,8 @@ const Lane: React.FC<{
   bpm: number;
   winner: boolean;
   finale: number;
-}> = ({ lane, index, width, height, seed, bpm, winner, finale }) => {
+  out?: number;
+}> = ({ lane, index, width, height, seed, bpm, winner, finale, out = 0 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const member = memberById(lane.member);
@@ -325,12 +326,17 @@ const Lane: React.FC<{
       {finale > 0 && winner ? (
         <div style={{ position: "absolute", inset: 0, border: "10px solid #FFE600", boxShadow: "inset 0 0 60px #FFE600", opacity: finale }} />
       ) : null}
+      {out > 0 ? (
+        <div style={{ position: "absolute", inset: 0, background: "rgba(0,0,0,0.72)", opacity: out, display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <div style={{ fontFamily: TITLE_FONT, fontSize: Math.min(90, width * 0.32), color: "#FF3B3B", WebkitTextStroke: "5px black", paintOrder: "stroke fill", transform: `rotate(-12deg) scale(${0.6 + out * 0.4})` }}>OUT!</div>
+        </div>
+      ) : null}
       {index > 0 ? <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: 4, background: "#000" }} /> : null}
     </div>
   );
 };
 
-export const NeonHop: React.FC<HopProps> = ({ lanes, bpm, seed, music, channelName }) => {
+export const NeonHop: React.FC<HopProps> = ({ lanes, bpm, seed, music, channelName, elimination }) => {
   const frame = useCurrentFrame();
   const { width, height, durationInFrames, fps } = useVideoConfig();
   const laneW = width / lanes.length;
@@ -345,13 +351,50 @@ export const NeonHop: React.FC<HopProps> = ({ lanes, bpm, seed, music, channelNa
 
   const finaleStart = durationInFrames - fps * 5;
   const finale = interpolate(frame, [finaleStart, finaleStart + fps * 0.6], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const winnerName = memberById(lanes[winnerIndex].member).name.toUpperCase();
+
+  // "Who is last?": har bosqichda shu paytgacha eng kam yulduz yig'gan (hali o'yindagi) yo'lak chiqib ketadi
+  const outs = useMemo(() => {
+    if (!elimination) return [] as { lane: number; frame: number }[];
+    const res: { lane: number; frame: number }[] = [];
+    const alive = lanes.map((_, i) => i);
+    const n = lanes.length - 1;
+    for (let k = 0; k < n; k++) {
+      const f = Math.round(fps * 3 + ((finaleStart - fps * 4) * (k + 1)) / (n + 0.5));
+      const b = Math.floor(f / beatLen);
+      let worst = alive[0];
+      for (const i of alive) if (starsUpTo(seed, i, b) < starsUpTo(seed, worst, b)) worst = i;
+      res.push({ lane: worst, frame: f });
+      alive.splice(alive.indexOf(worst), 1);
+    }
+    return res;
+  }, [elimination, lanes, seed, fps, finaleStart, beatLen]);
+  const lastIndex = elimination ? lanes.findIndex((_, i) => !outs.some((o) => o.lane === i)) : winnerIndex;
+  const winnerName = memberById(lanes[lastIndex].member).name.toUpperCase();
+  const outOf = (i: number) => {
+    const o = outs.find((x) => x.lane === i);
+    return o ? interpolate(frame, [o.frame, o.frame + fps * 0.4], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 0;
+  };
+  const banner = outs.find((o) => frame >= o.frame && frame < o.frame + fps * 1.6);
+  const intro = elimination ? interpolate(frame, [0, fps * 0.3, fps * 3, fps * 3.4], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 0;
 
   return (
     <AbsoluteFill style={{ backgroundColor: "black" }}>
       {lanes.map((lane, i) => (
-        <Lane key={i} lane={lane} index={i} width={laneW} height={height} seed={seed} bpm={bpm} winner={i === winnerIndex} finale={finale} />
+        <Lane key={i} lane={lane} index={i} width={laneW} height={height} seed={seed} bpm={bpm} winner={i === lastIndex} finale={finale} out={finale > 0 ? 0 : outOf(i)} />
       ))}
+      {intro > 0 ? (
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", opacity: intro, background: "rgba(0,0,0,0.35)" }}>
+          <div style={{ fontFamily: TITLE_FONT, fontSize: 96, color: "#FFFFFF", WebkitTextStroke: "8px black", paintOrder: "stroke fill", textAlign: "center", lineHeight: 1.1 }}>
+            WHO IS LAST?
+          </div>
+          <div style={{ fontFamily: TITLE_FONT, fontSize: 64, color: "#FFE600", WebkitTextStroke: "6px black", paintOrder: "stroke fill", marginTop: 16 }}>PICK A COLOR!</div>
+        </AbsoluteFill>
+      ) : null}
+      {banner && finale === 0 ? (
+        <div style={{ position: "absolute", top: height * 0.2, width: "100%", textAlign: "center", fontFamily: TITLE_FONT, fontSize: 84, color: lanes[banner.lane].color, WebkitTextStroke: "7px black", paintOrder: "stroke fill", transform: `scale(${1 + Math.exp(-(frame - banner.frame) / 5) * 0.4})` }}>
+          {memberById(lanes[banner.lane].member).name.toUpperCase()} IS OUT!
+        </div>
+      ) : null}
       {finale > 0 ? (
         <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", opacity: finale }}>
           <div
@@ -365,7 +408,7 @@ export const NeonHop: React.FC<HopProps> = ({ lanes, bpm, seed, music, channelNa
               transform: `scale(${0.7 + finale * 0.3})`,
             }}
           >
-            WINNER: {winnerName}!
+            {elimination ? `LAST ONE: ${winnerName}!` : `WINNER: ${winnerName}!`}
           </div>
           <div
             style={{
