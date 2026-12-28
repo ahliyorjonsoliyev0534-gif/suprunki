@@ -25,9 +25,9 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 | 01-06 Ch |  | Wait For It... All 15 Become Saxo! 🎷❄️ | 5 Snowy Friends Wake Up And Sing! ❄️🎶 | 📱 Only 1 Ball Wins! ⚪ vs ⚫ vs 🥁 vs 🧀 |
 | 01-07 Pa |  | Last Christmas Party: All Turn Into Brie! 🧀🎄 | Whose Shadow Is Under The Snow? ❄️🕵️ | 🔴 vs 🌱 vs 🍬 vs 💙 / Which Color Wins in 2027? Race #19 |
 | 01-08 Ju |  | ALL 15 Turned Into Rexo?! 😱🎨 | Find the Odd One in 3 Seconds! 👀 | — |
-| 01-09 Sh | 15 Friends Change Color! 🎨 + 50 More Surprises / Coree Crew Compilation #3 | 15 Friends Become Pluma... Who's Last? 🎨 | Who Is This New Friend? 🤔 Guess in 3 Seconds! | Snow Race! ❄️ 🎸 vs ⚡ vs 🌳 vs 🌱 / Neon Hop #20 |
+| 01-09 Sh | 15 Friends Change Color! 🎨 + 50 More Surprises / Coree Crew Compilation #3 | 15 Friends Become Pluma... Who's Last? 🎨 | 😴 Everyone Is SLEEPY 😴 Who Is The Sleepiest? | Snow Race! ❄️ 🎸 vs ⚡ vs 🌳 vs 🌱 / Neon Hop #20 |
 | 01-10 Ya |  | Uku Takes Over All 15 Friends! 😳🎨 | Build The Perfect Beat With 7 Friends! 🎧 | ⭐ 15 Friends Become Mintz... Who's Last? 🎨 |
-| 01-11 Du |  | Wait For The Last One... All Barky! 🎨 | Secret Character Revealed... It's Moxi! 😱 | ⭐ Which Sound Is Your Favorite? 7 Friends 🎶 |
+| 01-11 Du |  | Wait For The Last One... All Barky! 🎨 | 🍼 Everyone Is a BABY 🍼 Who Is The Cutest? | ⭐ Which Sound Is Your Favorite? 7 Friends 🎶 |
 | 01-12 Se |  | I Turned 15 Friends Into Coree! 🎨 | 🆚 Everyone Saxo VS Everyone Leafy! 🎷🌱 Which Is Better? | ⚪ vs 🟣 vs 🥁 vs 🔴 / Who Crosses First? Neon Hop Race #21 🏁 |
 | 01-13 Ch |  | One By One They Become Zappi! 😱 | 6 Friends Build a Band! 🎸 | ⭐ 7 Friends Make 1 Song! Wait For The Drop 🎶 |
 | 01-14 Pa |  | 15 Colors → 1 Grimm! Watch Till The End 🎨 | 🆚 Everyone Bongo VS Everyone Pluma! 🥁💗 Pick One! | 🎷 vs 💗 vs ⚡ vs 🧀 / Fastest Ball Wins! Neon Hop Race #22 |
@@ -44,7 +44,7 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 - Poyga Shorts: "Pick One! Marble Race" (735K, 136x), "Which colour is last?" (elimination), 8–30 s qisqa poygalar. → HopNova 30 s Shorts sinovi (01-03/04/06); elimination formati keyingi rejaga.
 
 ## Sanali vazifalar
-- [ ] 01-15: VS sinovi natijasi (01-12, 01-14) — party Shorts bilan solishtir.
+- [ ] 01-15: yangi trend formatlar natijasi — Sleepy (01-09), Baby (01-11), VS (01-12, 01-14) — party Shorts bilan solishtir.
 - [ ] 01-08: HopNova Shorts sinovi natijasi (01-03, 01-04, 01-06 Shorts vs 01-05/01-07 poygalar: ko'rish, obunachi). Yaxshi bo'lsa — 01-10 dan HopNova'da Shorts ko'paytiriladi; yomon bo'lsa — faqat poyga.
 - [x] 12-27: Yangi yil mavzusi (qor, Santa qalpog'i) va "Countdown to 2027" formati qo'shildi
 - [x] 12-27 19:40Z: audit bajarildi (pastda "Audit xulosasi"); navbat 01-10 dan moslashtirildi

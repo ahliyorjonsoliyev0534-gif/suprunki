@@ -690,9 +690,10 @@
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hero_zappi_01-09.mp4",
         "style": "hero",
         "title": "Who Is This New Friend? 🤔 Guess in 3 Seconds! #shorts",
-        "slot": "2027-01-09T15:00:00Z",
+        "slot": null,
         "approved": true,
-        "featured": "zappi"
+        "featured": "zappi",
+        "note": "keyingi rejaga (o'rniga sleepy/baby sinovi)"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_uku_01-10.mp4",
@@ -730,9 +731,10 @@
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hero_moxi_01-11.mp4",
         "style": "hero",
         "title": "Secret Character Revealed... It's Moxi! 😱 #shorts",
-        "slot": "2027-01-11T15:00:00Z",
+        "slot": null,
         "approved": true,
-        "featured": "moxi"
+        "featured": "moxi",
+        "note": "keyingi rejaga (o'rniga sleepy/baby sinovi)"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_coree_01-12.mp4",
@@ -923,6 +925,42 @@
         "slot": "2027-01-14T15:00:00Z",
         "approved": true,
         "note": "sinov: VS format"
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/sleepy_01-09.mp4",
+        "style": "sleepy",
+        "members": [
+          "coree",
+          "zappi",
+          "moxi",
+          "leafy",
+          "bloop",
+          "rexo",
+          "tiko",
+          "pluma"
+        ],
+        "title": "Everyone Is SLEEPY 😴 Who Is The Sleepiest? #shorts",
+        "slot": "2027-01-09T15:00:00Z",
+        "approved": true,
+        "note": "trend: 'But Everyone Is Sleepy' (102K) original versiyasi"
+      },
+      {
+        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/baby_01-11.mp4",
+        "style": "baby",
+        "members": [
+          "coree",
+          "zappi",
+          "moxi",
+          "leafy",
+          "bloop",
+          "rexo",
+          "tiko",
+          "pluma"
+        ],
+        "title": "Everyone Is a BABY 🍼 Who Is The Cutest? #shorts",
+        "slot": "2027-01-11T15:00:00Z",
+        "approved": true,
+        "note": "trend: 'But Everyone Is a Baby' (49K) original versiyasi"
       }
     ],
     "hero_featured": [

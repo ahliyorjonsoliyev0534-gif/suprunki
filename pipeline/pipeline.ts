@@ -211,6 +211,8 @@ const crewMeta = (style: CrewStyle, props: CrewProps) => {
     game: [`Make the Beat! Coree Crew Mix 🎶`, `7 Sounds, 1 Beat! Which Is Best? 🎵`, `Drag & Drop Music Mix! 🔥`],
     levels: [`Find the Odd One Out: Level 1 to 3! 🧠`, `Only 1% Can Pass Level 3! Find the Odd One 👀`, `Find the Odd One Out! Easy, Medium, HARD 🔥`],
     countdown: [`Countdown To 2027 With 15 Friends! 🎆`],
+    sleepy: [`Coree Crew But Everyone Is SLEEPY 😴 Who Is The Sleepiest?`],
+    baby: [`Coree Crew But Everyone Is a BABY 🍼 Who Is The Cutest?`],
     odd: [`Find the Odd ${star}! 👀`, `Only 1% Can Find the Odd ${star}! 🔍`, `Spot the Different ${star}! 👀`],
   };
   const title = `${pick(titles[style])} #shorts`;
@@ -220,6 +222,10 @@ const crewMeta = (style: CrewStyle, props: CrewProps) => {
       ? `Watch everyone turn into ${star}. Which color is your favorite?`
       : style === "horror"
         ? "Normal or horror version, which one do you like more?"
+        : style === "sleepy"
+        ? `One by one, the Coree Crew falls asleep... Who is the sleepiest? Comment below! 😴`
+        : style === "baby"
+        ? `What if the whole Coree Crew were babies? Who is the cutest? Comment below! 🍼`
         : style === "game"
         ? `Drag each Coree Crew member onto the stage and listen to the beat grow, one sound at a time! Which sound is your favorite? Comment below!`
         : style === "survive"
