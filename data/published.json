@@ -451,7 +451,7 @@
       },
       {
         "id": "5f0T5vkedrA",
-        "title": "A New Friend Arrives For Christmas! 🎁 Guess Who? #shorts",
+        "title": "A New Friend Arrives For New Year! 🎆 Guess Who? #shorts",
         "publishAt": "2026-12-29T15:00:00Z",
         "style": "hero",
         "featured": "rexo",
@@ -476,7 +476,7 @@
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_bloop_ny.mp4",
         "style": "party",
-        "title": "Bloop Takes Over All 15 Santas! 😳🎄 #shorts",
+        "title": "Bloop Takes Over All 15 Friends! 😳🎆 #shorts",
         "slot": "2026-12-30T13:00:00Z",
         "approved": true,
         "theme": "newyear",
@@ -485,7 +485,7 @@
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/mix_3_ny.mp4",
         "style": "mix",
-        "title": "5 Sleepy Santas Make A Song! 😴🎶 #shorts",
+        "title": "5 Sleepy Friends Make A New Year Song! 😴🎶 #shorts",
         "slot": "2026-12-30T15:00:00Z",
         "approved": true,
         "theme": "newyear",
@@ -500,7 +500,7 @@
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_tiko_ny.mp4",
         "style": "party",
-        "title": "Wait For The Last Santa... All Tiko! 🎄 #shorts",
+        "title": "Wait For The Last One... All Tiko! 🎆 #shorts",
         "slot": "2026-12-31T15:00:00Z",
         "approved": true,
         "theme": "newyear",
@@ -509,7 +509,7 @@
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/shadow_pluma_ny.mp4",
         "style": "shadow",
-        "title": "Guess This Christmas Shadow in 3 Seconds! 🎄🕵️ #shorts",
+        "title": "Guess This Shadow in 3 Seconds! 🎆🕵️ #shorts",
         "slot": "2027-01-01T13:00:00Z",
         "approved": true,
         "theme": "newyear",
@@ -536,7 +536,7 @@
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_leafy_01-02.mp4",
         "style": "party",
-        "title": "All 15 Santas Become Leafy... Who's Last? 🎄 #shorts",
+        "title": "All 15 Friends Become Leafy... Who's Last? 🎆 #shorts",
         "slot": "2027-01-02T13:00:00Z",
         "approved": true,
         "theme": "newyear",
@@ -545,7 +545,7 @@
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/odd_coree_01-02.mp4",
         "style": "odd",
-        "title": "Find The Odd Santa in 3 Seconds! 🎅 #shorts",
+        "title": "Find The Odd One in 3 Seconds! 🎆 #shorts",
         "slot": "2027-01-02T15:00:00Z",
         "approved": true,
         "theme": "newyear",
@@ -554,7 +554,7 @@
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_mintz_01-03.mp4",
         "style": "party",
-        "title": "Mintz Takes Over 15 Santas! 😱🎄 #shorts",
+        "title": "Mintz Takes Over 15 Friends! 😱🎆 #shorts",
         "slot": "2027-01-03T13:00:00Z",
         "approved": true,
         "theme": "newyear",
@@ -605,7 +605,7 @@
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_bongo_01-05.mp4",
         "style": "party",
-        "title": "15 Friends Turn Into Santa Bongo! 🥁🎄 #shorts",
+        "title": "Everyone Becomes Bongo For New Year! 🥁🎆 #shorts",
         "slot": "2027-01-05T13:00:00Z",
         "approved": true,
         "theme": "newyear",
@@ -832,7 +832,7 @@
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/compilation_2.mp4",
         "style": "compilation",
-        "title": "New Year Party! 🎄 15 Santas + 50 Surprises | Coree Crew Compilation #2",
+        "title": "New Year Party! 🎆 15 Friends + 50 Surprises | Coree Crew Compilation #2",
         "slot": "2027-01-02T11:00:00Z",
         "approved": true,
         "theme": "newyear",
@@ -1146,7 +1146,8 @@
         "moxi",
         "bloop"
       ]
-    ]
+    ],
+    "notes": []
   },
   "hopnova": {
     "channelId": "UCvmMDLhG63Qia9mKUs5-6XA",

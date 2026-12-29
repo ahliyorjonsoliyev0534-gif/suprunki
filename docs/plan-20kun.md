@@ -14,14 +14,14 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 | Sana | 16:00 | 18:00 Sprunki Core | 20:00 Sprunki Core | 21:00 HopNova (⭐ = Sprunki Core, 📱 = HopNova Short) |
 |---|---|---|---|---|
 | 12-28 Du |  | ✅ 15 Friends Turn Into Santa Zappi! 🎄 | ✅ Make A Christmas Beat With 7 Friends! 🎄🎧 | ✅ Pick Your Color! 🟣 vs 🔵 vs 🟢 vs 💗 / New Year Race #13 🎆 |
-| 12-29 Se |  | ✅ 15 Friends Become Santa Grimm... Who's Last? 🎄 | ✅ A New Friend Arrives For Christmas! 🎁 Guess Who? | ✅ Nova vs Leafy vs Rexo vs Mintz! Who Wins? / New Year Race #14 🎆 |
-| 12-30 Ch |  | Bloop Takes Over All 15 Santas! 😳🎄 | 5 Sleepy Santas Make A Song! 😴🎶 | Coree, Zappi, Bloop or Tiko? 🏁 New Year Race #15 🎆 |
-| 12-31 Pa |  | Countdown To 2027 With 15 Friends! 🎆 | Wait For The Last Santa... All Tiko! 🎄 | New Year Mega Race! 🎆 4 Balls, 6 Minutes, 1 Winner / Race #16 |
-| 01-01 Ju |  | Guess This Christmas Shadow in 3 Seconds! 🎄🕵️ | Happy New Year! 15 Friends Turn Into Moxi 🎆 | — |
-| 01-02 Sh | New Year Party! 🎄 15 Santas + 50 Surprises / Coree Crew Compilation #2 | All 15 Santas Become Leafy... Who's Last? 🎄 | Find The Odd Santa in 3 Seconds! 🎅 | First Race of 2027! 💗 vs 🟣 vs 🥁 vs 🩵 / Race #17 🎆 |
-| 01-03 Ya |  | Mintz Takes Over 15 Santas! 😱🎄 | Build A New Year Band, One By One! 🎆🥁 | 📱 4 Balls, 30 Seconds, 1 Winner! ⚡ vs 🟣 vs 🌱 vs 🧡 |
+| 12-29 Se |  | ✅ 15 Friends Become Santa Grimm... Who's Last? 🎄 | ✅ A New Friend Arrives For New Year! 🎆 Guess Who? | ✅ Nova vs Leafy vs Rexo vs Mintz! Who Wins? / New Year Race #14 🎆 |
+| 12-30 Ch |  | Bloop Takes Over All 15 Friends! 😳🎆 | 5 Sleepy Friends Make A New Year Song! 😴🎶 | Coree, Zappi, Bloop or Tiko? 🏁 New Year Race #15 🎆 |
+| 12-31 Pa |  | Countdown To 2027 With 15 Friends! 🎆 | Wait For The Last One... All Tiko! 🎆 | New Year Mega Race! 🎆 4 Balls, 6 Minutes, 1 Winner / Race #16 |
+| 01-01 Ju |  | Guess This Shadow in 3 Seconds! 🎆🕵️ | Happy New Year! 15 Friends Turn Into Moxi 🎆 | — |
+| 01-02 Sh | New Year Party! 🎆 15 Friends + 50 Surprises / Coree Crew Compilation #2 | All 15 Friends Become Leafy... Who's Last? 🎆 | Find The Odd One in 3 Seconds! 🎆 | First Race of 2027! 💗 vs 🟣 vs 🥁 vs 🩵 / Race #17 🎆 |
+| 01-03 Ya |  | Mintz Takes Over 15 Friends! 😱🎆 | Build A New Year Band, One By One! 🎆🥁 | 📱 4 Balls, 30 Seconds, 1 Winner! ⚡ vs 🟣 vs 🌱 vs 🧡 |
 | 01-04 Du |  | Snowy Color Party: All 15 Turn Into Nova! ❄️ | Make The New Year Beat! 7 Sounds 🎆🎧 | 📱 Pick Your Ball Fast! 💙 vs 🔴 vs 💗 vs 🍬 Who Wins? |
-| 01-05 Se |  | 15 Friends Turn Into Santa Bongo! 🥁🎄 | Guess The Holiday Mystery Friend! 🎁 | New Year Race #18 🎆 🧡 vs 🧀 vs 🌳 vs 🎸 — Pick Yours! |
+| 01-05 Se |  | Everyone Becomes Bongo For New Year! 🥁🎆 | Guess The Holiday Mystery Friend! 🎁 | New Year Race #18 🎆 🧡 vs 🧀 vs 🌳 vs 🎸 — Pick Yours! |
 | 01-06 Ch |  | Wait For It... All 15 Become Saxo! 🎷❄️ | 5 Snowy Friends Wake Up And Sing! ❄️🎶 | 📱 Which Color Is LAST? ⚪ vs ⚫ vs 🥁 vs 🧀 Pick One! |
 | 01-07 Pa |  | Last Christmas Party: All Turn Into Brie! 🧀🎄 | Whose Shadow Is Under The Snow? ❄️🕵️ | 🔴 vs 🌱 vs 🍬 vs 💙 / Which Color Wins in 2027? Race #19 |
 | 01-08 Ju |  | ALL 15 Turned Into Rexo?! 😱🎨 | Find the Odd One in 3 Seconds! 👀 | — |
@@ -92,3 +92,11 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 | 01-23 Sh | All 15 Friends Transform! Compilation #5 | Wait For The Last One... All Brie! 🎨 | 🆚 Everyone Moxi VS Everyone Rexo | Which Ball Wins? Neon Race #26 🏁 |
 
 01-16 dagi reja tuzishda: bu haftani saqla, 01-24 dan davom et (zaxira: Upside Down single, Hero Moxi/Bongo, hopshort'lar 01-08 xulosasiga ko'ra).
+
+### 2026-12-29 analiz: nega ko'rishlar tushdi (Sprunki Core)
+- 12-13…16: kuniga 5–7.4K ko'rish (Shorts lentasi 23 969 / 25 450 = 94%). 12-17 dan keyin 263 → 37 → 4–10/kun.
+- ASOSIY SABAB: 12-17 … 12-27 orasida 11 kun bitta ham video chiqmagan. Shorts'da ko'rish faqat yangi videoga keladi (eski Shorts 2–3 kunda o'ladi). → Tuzatildi: 01-23 gacha har kuni 2 ta + shanba kompilyatsiya navbatda.
+- 12-28 da chiqqan 2 ta video (Santa Zappi, Christmas Beat) ~15 soatda 1 tadan ko'rish: (1) 11 kunlik tanaffusdan keyin YouTube kanalni qayta "sinaydi" — 3–5 kun muntazam yuklash kerak; (2) Rojdestvo (12-25) o'tib ketgan, "Christmas/Santa" so'zlari endi qidirilmaydi. → Navbatdagi 9 ta sarlavha va 12-29 dagi bitta video sarlavhasi "New Year 🎆" ga o'zgartirildi; teglarda christmas/santa ishlatilmaydi (faqat 01-07).
+- Bir xil shablon xavfi: "15 Friends Turn Into X" ko'p takrorlangan; YouTube takroriy kontentni kamroq ko'rsatadi va monetizatsiyada "repetitious content" deb baholashi mumkin. → Yangi formatlar qo'shildi (VS, Sleepy, Baby, Dizzy, Sad/Happy, Tiny/Giant), sarlavhalar har xil.
+- Yaxshi tomonlar: o'rtacha ko'rish 140–160% (video qayta-qayta ko'riladi), shikoyat/strike belgisi yo'q.
+- Kuzatish: 01-01 da 12-29…31 videolari ko'rishini tekshir; 3 kundan keyin ham <50 bo'lsa, birinchi kadrga kuchliroq "hook" qo'sh.
