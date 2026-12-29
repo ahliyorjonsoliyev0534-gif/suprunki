@@ -456,6 +456,28 @@
         "style": "hero",
         "featured": "rexo",
         "theme": "newyear"
+      },
+      {
+        "id": "lqDDQpXRHqA",
+        "title": "Bloop Takes Over All 15 Friends! 😳🎆 #shorts",
+        "publishAt": "2026-12-30T13:00:00Z",
+        "style": "party",
+        "featured": "bloop",
+        "theme": "newyear"
+      },
+      {
+        "id": "FpBGWRIfpUk",
+        "title": "5 Sleepy Friends Make A New Year Song! 😴🎶 #shorts",
+        "publishAt": "2026-12-30T15:00:00Z",
+        "style": "mix",
+        "members": [
+          "coree",
+          "nova",
+          "barky",
+          "mintz",
+          "saxo"
+        ],
+        "theme": "newyear"
       }
     ],
     "pick_pending": [],
@@ -473,30 +495,6 @@
     ],
     "schedule": "har kuni 2 ta Short: 13:00Z (Toshkent 18:00) va 15:00Z (20:00)",
     "ready_videos": [
-      {
-        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_bloop_ny.mp4",
-        "style": "party",
-        "title": "Bloop Takes Over All 15 Friends! 😳🎆 #shorts",
-        "slot": "2026-12-30T13:00:00Z",
-        "approved": true,
-        "theme": "newyear",
-        "featured": "bloop"
-      },
-      {
-        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/mix_3_ny.mp4",
-        "style": "mix",
-        "title": "5 Sleepy Friends Make A New Year Song! 😴🎶 #shorts",
-        "slot": "2026-12-30T15:00:00Z",
-        "approved": true,
-        "theme": "newyear",
-        "members": [
-          "coree",
-          "nova",
-          "barky",
-          "mintz",
-          "saxo"
-        ]
-      },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_tiko_ny.mp4",
         "style": "party",
@@ -1533,7 +1531,8 @@
         "thumbnail": "thumbnails/hopnova-race-15.jpg",
         "title": "Coree, Zappi, Bloop or Tiko? 🏁 New Year Race #15 🎆",
         "slot": "2026-12-30T16:00:00Z",
-        "approved": true
+        "approved": true,
+        "note": "vidIQ post 05da7b63-315c-4b9b-b33d-bd884a6256fe yuborildi (YouTube limit, qayta urinmoqda) — postUrl tekshir, QAYTA YUKLAMA"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_16.mp4",

@@ -15,7 +15,7 @@ Foydalanuvchi 2026-12-27 da: "20 kunli reja vidyolardi tayorlab vazifa qil ozing
 |---|---|---|---|---|
 | 12-28 Du |  | ✅ 15 Friends Turn Into Santa Zappi! 🎄 | ✅ Make A Christmas Beat With 7 Friends! 🎄🎧 | ✅ Pick Your Color! 🟣 vs 🔵 vs 🟢 vs 💗 / New Year Race #13 🎆 |
 | 12-29 Se |  | ✅ 15 Friends Become Santa Grimm... Who's Last? 🎄 | ✅ A New Friend Arrives For New Year! 🎆 Guess Who? | ✅ Nova vs Leafy vs Rexo vs Mintz! Who Wins? / New Year Race #14 🎆 |
-| 12-30 Ch |  | Bloop Takes Over All 15 Friends! 😳🎆 | 5 Sleepy Friends Make A New Year Song! 😴🎶 | Coree, Zappi, Bloop or Tiko? 🏁 New Year Race #15 🎆 |
+| 12-30 Ch |  | ✅ Bloop Takes Over All 15 Friends! 😳🎆 | ✅ 5 Sleepy Friends Make A New Year Song! 😴🎶 | Coree, Zappi, Bloop or Tiko? 🏁 New Year Race #15 🎆 |
 | 12-31 Pa |  | Countdown To 2027 With 15 Friends! 🎆 | Wait For The Last One... All Tiko! 🎆 | New Year Mega Race! 🎆 4 Balls, 6 Minutes, 1 Winner / Race #16 |
 | 01-01 Ju |  | Guess This Shadow in 3 Seconds! 🎆🕵️ | Happy New Year! 15 Friends Turn Into Moxi 🎆 | — |
 | 01-02 Sh | New Year Party! 🎆 15 Friends + 50 Surprises / Coree Crew Compilation #2 | All 15 Friends Become Leafy... Who's Last? 🎆 | Find The Odd One in 3 Seconds! 🎆 | First Race of 2027! 💗 vs 🟣 vs 🥁 vs 🩵 / Race #17 🎆 |
