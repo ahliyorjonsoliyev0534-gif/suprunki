@@ -1459,6 +1459,18 @@
           "rexo",
           "mintz"
         ]
+      },
+      {
+        "id": "VOzm4u5hk-A",
+        "title": "Coree, Zappi, Bloop or Tiko? 🏁 New Year Race #15 🎆",
+        "publishAt": "2026-12-30T16:00:00Z",
+        "lanes": [
+          "coree",
+          "zappi",
+          "bloop",
+          "tiko"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-15.jpg"
       }
     ],
     "short_pairs": [
@@ -1520,20 +1532,6 @@
       ]
     ],
     "ready_videos": [
-      {
-        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_race15.mp4",
-        "lanes": [
-          "coree",
-          "zappi",
-          "bloop",
-          "tiko"
-        ],
-        "thumbnail": "thumbnails/hopnova-race-15.jpg",
-        "title": "Coree, Zappi, Bloop or Tiko? 🏁 New Year Race #15 🎆",
-        "slot": "2026-12-30T16:00:00Z",
-        "approved": true,
-        "note": "vidIQ post 05da7b63-315c-4b9b-b33d-bd884a6256fe yuborildi (YouTube limit, qayta urinmoqda) — postUrl tekshir, QAYTA YUKLAMA"
-      },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_16.mp4",
         "lanes": [
