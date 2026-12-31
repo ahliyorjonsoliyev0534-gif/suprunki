@@ -1,0 +1,69 @@
+{
+  "_note": "Sarlavha banki. {Name} = qahramon, {N} = raqam, {colors} = poyga ranglari. scripts/titles.py oxirgi ishlatilganlarni takrorlamasdan tanlaydi. Shorts uchun ' #shorts' avtomatik qo'shiladi. Har sarlavha: qiziqish (savol/sir), raqam, 1-2 emoji, 60 belgidan qisqa.",
+  "party": [
+    "ALL 15 Turned Into {Name}?! 😱🎨",
+    "15 Friends Become {Name}... Who's Last? 🎨",
+    "{Name} Takes Over All 15 Friends! 😳🎨",
+    "Wait For The Last One... All {Name}! 🎨",
+    "I Turned 15 Friends Into {Name}! 🎨",
+    "One By One They Become {Name}! 😱",
+    "15 Colors → 1 {Name}! Watch Till The End 🎨",
+    "Everyone Is {Name} Now?! 🎨😂"
+  ],
+  "hero": [
+    "New Character: {Name}! Guess in 3 Seconds 😱",
+    "Who Is This New Friend? 🤔 Guess in 3 Seconds!",
+    "Secret Character Revealed... It's {Name}! 😱",
+    "Can You Guess Who Is Hiding? 🕵️ 3 Seconds!",
+    "Meet {Name}! The New Coree Crew Friend 🎉"
+  ],
+  "game": [
+    "7 Sounds, 1 Beat! Make the Mix 🎶",
+    "Build The Perfect Beat With 7 Friends! 🎧",
+    "Which Sound Is Your Favorite? 7 Friends 🎶",
+    "7 Friends Make 1 Song! Wait For The Drop 🎶",
+    "From 1 Sound To Full Song In 15 Seconds! 🎧"
+  ],
+  "mix": [
+    "5 Sounds Wake Up! Which Is Best? 🎶",
+    "5 Sleepy Friends Make A Song! 😴🎶",
+    "Wake Them Up One By One... 😴➡️🎶",
+    "Which Of These 5 Sounds Is Best? 🎧"
+  ],
+  "shadow": [
+    "Guess the Shadow in 3 Seconds! 🕵️",
+    "Can You Guess This Shadow? 🕵️ 3 Seconds!",
+    "Whose Shadow Is This? 🤔 Most Get It Wrong!",
+    "Shadow Quiz! Guess Before Time Runs Out ⏱️"
+  ],
+  "odd": [
+    "Find the Odd One in 3 Seconds! 👀",
+    "Only Sharp Eyes Find The Odd {Name}! 👀",
+    "1 Is Different! Can You Spot It? 👀",
+    "Spot The Odd One Before 3... 2... 1! 👀"
+  ],
+  "band": [
+    "6 Friends Build a Band! 🎸",
+    "From Silence To Full Band In 10 Seconds! 🎸",
+    "6 Friends, 1 Band! Who Plays Best? 🥁",
+    "Build The Band One Friend At A Time! 🎸"
+  ],
+  "race": [
+    "Pick Your Color! {colors} | Neon Hop Race #{N} 🏁",
+    "Which Ball Wins? {colors} | Neon Race #{N} 🏁",
+    "{colors} | Only 1 Can Win! Neon Hop Race #{N}",
+    "Choose Before The Start! {colors} | Race #{N} 🏁",
+    "Who Finishes First? {colors} | Neon Hop #{N} 🏆"
+  ],
+  "compilation": [
+    "15 Friends Change Color! 🎨 + 50 More Surprises | Coree Crew Compilation #{N}",
+    "Every Color Party Ever! 🎨 Best Coree Crew Moments | Compilation #{N}",
+    "8 Minutes Of Color Parties, Secrets & Beats 🎶 | Coree Crew Compilation #{N}",
+    "All 15 Friends Transform! 🎨 Ultimate Coree Crew Compilation #{N}"
+  ],
+  "description": {
+    "shorts": "{hook}\nWho should be next? 👇 Comment your favorite!\n\n🔔 Subscribe — a new Coree Crew video every day at 18:00 and 20:00!\nOriginal characters & original music by Sprunki Core.\n\n#shorts #coreecrew #{tag} #music #animation #satisfying",
+    "race": "{hook}\nPick your color before the start and comment who won! 🏁\n\n🔔 Subscribe — a new Neon Hop race every day at 21:00!\nOriginal animation & original music by HopNova.\n\n#neonhop #marblerace #ballrace #satisfying #whowins",
+    "compilation": "{hook}\n\n⏱️ Color Parties, New Characters, Make the Beat, Guess the Shadow, Find the Odd One — all in one video!\nWho is your favorite? Comment below 👇\n\n🔔 Subscribe for new Coree Crew videos every day!\nOriginal characters & original music by Sprunki Core.\n\n#coreecrew #colorparty #compilation #music #animation"
+  }
+}
