@@ -478,6 +478,22 @@
           "saxo"
         ],
         "theme": "newyear"
+      },
+      {
+        "id": "u_AiA_MInRI",
+        "title": "Wait For The Last One... All Tiko! 🎆 #shorts",
+        "publishAt": "2026-12-31T23:00:00Z",
+        "style": "party",
+        "featured": "tiko",
+        "theme": "newyear"
+      },
+      {
+        "id": "w-Ce5Qs6cM4",
+        "title": "Countdown To 2027 With 15 Friends! 🎆 #shorts",
+        "publishAt": "2026-12-31T20:15:00Z",
+        "style": "countdown",
+        "featured": "coree",
+        "theme": "newyear"
       }
     ],
     "pick_pending": [],
@@ -496,15 +512,6 @@
     "schedule": "har kuni 2 ta Short: 13:00Z (Toshkent 18:00) va 15:00Z (20:00)",
     "ready_videos": [
       {
-        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_tiko_ny.mp4",
-        "style": "party",
-        "title": "Wait For The Last One... All Tiko! 🎆 #shorts",
-        "slot": "2026-12-31T15:00:00Z",
-        "approved": true,
-        "theme": "newyear",
-        "featured": "tiko"
-      },
-      {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/shadow_pluma_ny.mp4",
         "style": "shadow",
         "title": "Guess This Shadow in 3 Seconds! 🎆🕵️ #shorts",
@@ -512,15 +519,6 @@
         "approved": true,
         "theme": "newyear",
         "featured": "pluma"
-      },
-      {
-        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/countdown_2027.mp4",
-        "style": "countdown",
-        "title": "Countdown To 2027 With 15 Friends! 🎆 #shorts",
-        "slot": "2026-12-31T13:00:00Z",
-        "approved": true,
-        "theme": "newyear",
-        "featured": "coree"
       },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/party_moxi_01-01.mp4",
@@ -1471,6 +1469,19 @@
           "tiko"
         ],
         "thumbnail": "thumbnails/hopnova-race-15.jpg"
+      },
+      {
+        "id": "KjzKJETYFWY",
+        "title": "New Year Mega Race! 🎆 4 Balls, 6 Minutes, 1 Winner | Race #16",
+        "publishAt": "2027-01-01T16:00:00Z",
+        "lanes": [
+          "moxi",
+          "grimm",
+          "brie",
+          "nova"
+        ],
+        "thumbnail": "thumbnails/hopnova-race-16.jpg",
+        "minutes": 6
       }
     ],
     "short_pairs": [
@@ -1532,20 +1543,6 @@
       ]
     ],
     "ready_videos": [
-      {
-        "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_16.mp4",
-        "lanes": [
-          "moxi",
-          "grimm",
-          "brie",
-          "nova"
-        ],
-        "thumbnail": "thumbnails/hopnova-race-16.jpg",
-        "title": "New Year Mega Race! 🎆 4 Balls, 6 Minutes, 1 Winner | Race #16",
-        "slot": "2026-12-31T16:00:00Z",
-        "approved": true,
-        "minutes": 6
-      },
       {
         "file": "/tmp/claude-0/s/372934856459/scratchpad/ready/hop_17.mp4",
         "lanes": [
